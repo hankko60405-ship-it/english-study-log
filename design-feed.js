@@ -21,6 +21,105 @@ window.DESIGN_FEED = {
    "image": "https://64.media.tumblr.com/e8fae9ed1a0cdbce39ca1bdfd11b82f3/tumblr_pp13p3IssF1qaz1ado1_500.jpg"
   },
   {
+   "source": "Spoon & Tamago",
+   "topic": "日本平面設計（英文）",
+   "region": "jp",
+   "title": "Illustrator Kota Imagines Hiragana as a Series of Miniature Cities",
+   "link": "https://spoon-tamago.com/kota-hiragana-miniature-cities/?utm_source=rss&utm_medium=rss&utm_campaign=kota-hiragana-miniature-cities",
+   "date": "2026-12-05",
+   "image": "https://spoon-tamago.com/wp-content/uploads/2026/12/kota-hiragana-cities-12-1.jpeg"
+  },
+  {
+   "source": "PRINT · Poster Design",
+   "topic": "海報設計",
+   "region": "west",
+   "title": "The Daily Heller: Das Plakat From Germany and Switzerland",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-das-plakat-in-germany-and-switzerland/",
+   "date": "2026-07-19",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/07/IMG_2286.jpg?resize=1000%2C750&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "PRINT · Typography",
+   "topic": "字體與排印",
+   "region": "west",
+   "title": "The Daily Heller: Everyday Design From Everywhere in Forest Hills and Beyond",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-6/",
+   "date": "2026-11-10",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/99-typeobjt-TDC-party.jpeg?resize=1000%2C526&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "Grafik",
+   "topic": "平面設計",
+   "region": "west",
+   "title": "Celebrating a Century: RAL K5 Colour Fan Receives a Centenary Redesign",
+   "link": "https://www.grafik.net/celebrating-a-century-ral-k5-colour-fan-receives-a-centenary-redesign/",
+   "date": "2025-05-22",
+   "image": "https://storage.ghost.io/c/f9/9b/f99be44b-1513-48cb-a1ee-84aa342901cb/content/images/2025/05/IMG_2747.jpg"
+  },
+  {
+   "source": "People of Print",
+   "topic": "印刷與平面",
+   "region": "west",
+   "title": "That Design Thing: How Shrewsbury Got Its First Design Festival",
+   "link": "https://peopleofprint.com/editorial/features/that-design-thing-how-shrewsbury-got-its-first-design-festival/",
+   "date": "2026-12-09",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/That-Design-Thing-71-1920.jpg?resize=1024%2C656&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "Slanted",
+   "topic": "字體與編排",
+   "region": "west",
+   "title": "Mourn",
+   "link": "https://www.slanted.de/mourn/",
+   "date": "2026-12-09",
+   "image": ""
+  },
+  {
+   "source": "Mindsparkle Mag",
+   "topic": "品牌與平面",
+   "region": "west",
+   "title": "A carabiner drawn from the letter F anchors Founders Future's new identity",
+   "link": "https://mindsparklemag.com/designs/a-carabiner-drawn-from-the-letter-f-anchors-founders-futures-new-identity",
+   "date": "2026-12-09",
+   "image": "https://mindsparklemag.com/storage/media/33886/founders-future-carabiner-logo-blue-rope-brand-identity-anagram-mindsparkle-mag-1.jpg"
+  },
+  {
+   "source": "Typewolf",
+   "topic": "字體搭配",
+   "region": "west",
+   "title": "Daylight",
+   "link": "https://www.typewolf.com/site-of-the-day/daylight-health",
+   "date": "",
+   "image": "https://www.typewolf.com/assets/img/sotd/2025-12-14.png"
+  },
+  {
+   "source": "BP&O",
+   "topic": "品牌識別評論",
+   "region": "west",
+   "title": "DXD Studio’s MAOWOO cat food packaging turns a brand name into a cat face, because cats rule",
+   "link": "https://bpando.org/2026/12/09/welcome-to-the-meowtrix-maowoo-cat-food-packaging/",
+   "date": "2026-12-09",
+   "image": "https://bpando.org/wp-content/uploads/maowoo-cat-food-packaging-dxd-studio-bpo-review-cat-box.jpg"
+  },
+  {
+   "source": "Creative Boom",
+   "topic": "平面、插畫、品牌",
+   "region": "west",
+   "title": "What happens when you put The Shining in the world of Virtual Insanity? Lisett Ledón’s illustrations might have some answers",
+   "link": "https://www.creativeboom.com/inspiration/what-happens-when-you-put-the-shining-in-the-world-of-virtual-insanity-lisett-ledons-illustrations-might-have-some-answers/",
+   "date": "2026-12-09",
+   "image": "https://media.creativeboom.com/015dcd8b-01d3-4206-b970-f094c6334653/conversions/236254c32a900e83952cb2697898208031e3aaa3-medium.webp"
+  },
+  {
+   "source": "Abduzeedo",
+   "topic": "平面與視覺靈感",
+   "region": "west",
+   "title": "Book Design: Bedow’s Wraparound Cover for Ha en nice dag",
+   "link": "https://abduzeedo.com/book-design-bedows-wraparound-cover-ha-en-nice-dag/",
+   "date": "2026-12-10",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_mikael-yvesand-www-bedow-se.jpg"
+  },
+  {
    "source": "IDEA Magazine",
    "topic": "日本平面設計與字體雜誌",
    "region": "jp",
@@ -37,6 +136,105 @@ window.DESIGN_FEED = {
    "link": "https://gurafiku.tumblr.com/post/180788805799",
    "date": "2018-12-04",
    "image": "https://64.media.tumblr.com/6ff555a74792bf04f3def42802e35db8/tumblr_pj76o5BQn11qaz1ado1_500.jpg"
+  },
+  {
+   "source": "Spoon & Tamago",
+   "topic": "日本平面設計（英文）",
+   "region": "jp",
+   "title": "Winners of Japan’s 2027 Packaging Design Awards",
+   "link": "https://spoon-tamago.com/japan-2027-packaging-design-awards/?utm_source=rss&utm_medium=rss&utm_campaign=japan-2027-packaging-design-awards",
+   "date": "2026-09-20",
+   "image": "https://spoon-tamago.com/wp-content/uploads/2026/09/japan-packaging-design-awards-2027-top-prize.jpg"
+  },
+  {
+   "source": "PRINT · Poster Design",
+   "topic": "海報設計",
+   "region": "west",
+   "title": "The Daily Heller: Posters Were Holland’s Secret Passion",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-posters-were-hollands-secret-passion/",
+   "date": "2026-04-10",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/04/IMG_51231.jpg?resize=1000%2C1000&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "PRINT · Typography",
+   "topic": "字體與排印",
+   "region": "west",
+   "title": "The Daily Heller: Findings of a Monogrammarian",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-findings-of-a-monogrammarian/",
+   "date": "2026-10-14",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/10/Screen-Shot-2026-10-13-at-10.00.30-AM.png?resize=721%2C1024&#038;quality=80&#038;ssl=1"
+  },
+  {
+   "source": "Grafik",
+   "topic": "平面設計",
+   "region": "west",
+   "title": "The Clearing's Latest Project With Robes",
+   "link": "https://www.grafik.net/the-clearings-latest-project-with-robes/",
+   "date": "2025-05-22",
+   "image": "https://storage.ghost.io/c/f9/9b/f99be44b-1513-48cb-a1ee-84aa342901cb/content/images/2025/05/6-1.jpg"
+  },
+  {
+   "source": "People of Print",
+   "topic": "印刷與平面",
+   "region": "west",
+   "title": "Building Luke Skywalker Out of Magic: The Gathering Cards",
+   "link": "https://peopleofprint.com/editorial/features/building-luke-skywalker-out-of-magic-the-gathering-cards/",
+   "date": "2026-12-09",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/StarWarsMTG1.png?resize=1024%2C557&#038;quality=80&#038;ssl=1"
+  },
+  {
+   "source": "Slanted",
+   "topic": "字體與編排",
+   "region": "west",
+   "title": "FEAR OF FRICTION",
+   "link": "https://www.slanted.de/fear-of-friction/",
+   "date": "2026-12-08",
+   "image": ""
+  },
+  {
+   "source": "Mindsparkle Mag",
+   "topic": "品牌與平面",
+   "region": "west",
+   "title": "Grilli Type",
+   "link": "https://mindsparklemag.com/website/grilli-type",
+   "date": "2026-12-09",
+   "image": "https://mindsparklemag.com/storage/media/33984/grilli-type-swiss-type-foundry-website-grand-opening-homepage-mindsparkle-mag-1.jpg"
+  },
+  {
+   "source": "Typewolf",
+   "topic": "字體搭配",
+   "region": "west",
+   "title": "Heart & Soil",
+   "link": "https://www.typewolf.com/site-of-the-day/heart-and-soil",
+   "date": "",
+   "image": "https://www.typewolf.com/assets/img/sotd/2025-12-13.png"
+  },
+  {
+   "source": "BP&O",
+   "topic": "品牌識別評論",
+   "region": "west",
+   "title": "Auge’s new identity for smash burger chain Burgez is brash, bro-ish, and blingy – that’s why it’s brilliant",
+   "link": "https://bpando.org/2026/12/08/auge-smash-burger-burgez-brand-identity/",
+   "date": "2026-12-08",
+   "image": "https://bpando.org/wp-content/uploads/burgez-auge-branding-identity-design-bpo-review-art-direction-photography.jpeg"
+  },
+  {
+   "source": "Creative Boom",
+   "topic": "平面、插畫、品牌",
+   "region": "west",
+   "title": "New York Philharmonic swaps its tilted monogram for a brand that belongs to the street",
+   "link": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/",
+   "date": "2026-12-09",
+   "image": "https://media.creativeboom.com/dc195c9f-d2da-4b74-92e8-f05e02014dfd/conversions/349479705c9557965310ae73c24d52eb0f900a84-medium.webp"
+  },
+  {
+   "source": "Abduzeedo",
+   "topic": "平面與視覺靈感",
+   "region": "west",
+   "title": "Pentagram’s Radial Taxonomy Web Design for Climate Tech Map",
+   "link": "https://abduzeedo.com/pentagrams-radial-taxonomy-web-design-climate-tech-map/",
+   "date": "2026-12-09",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_climate-tech-map-pentagram.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -57,6 +255,105 @@ window.DESIGN_FEED = {
    "image": "https://64.media.tumblr.com/7d4809cf7907ea4aebacf4c80e98098f/tumblr_pb16vpsznP1qaz1ado1_500.jpg"
   },
   {
+   "source": "Spoon & Tamago",
+   "topic": "日本平面設計（英文）",
+   "region": "jp",
+   "title": "Shizuoka Aims to Reclaim Top Tea Status With New Branding Project",
+   "link": "https://spoon-tamago.com/japan-tea-shizuoka-branding-project/?utm_source=rss&utm_medium=rss&utm_campaign=japan-tea-shizuoka-branding-project",
+   "date": "2026-04-19",
+   "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/japan-tea-shizuoka-goods.jpg"
+  },
+  {
+   "source": "PRINT · Poster Design",
+   "topic": "海報設計",
+   "region": "west",
+   "title": "The Daily Heller: From Parody to Pride",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-from-parody-to-pride/",
+   "date": "2026-03-19",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/03/BSS_002.jpg?resize=749%2C1024&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "PRINT · Typography",
+   "topic": "字體與排印",
+   "region": "west",
+   "title": "The Lettering Artist Snooze is a Master of Type Experimentation and Process",
+   "link": "https://www.printmag.com/typography/snooze-lettering-and-calligraffiti-artist/",
+   "date": "2026-10-06",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/09/Screenshot-2026-09-29-at-12.28.53-PM.png?resize=1000%2C567&#038;quality=80&#038;ssl=1"
+  },
+  {
+   "source": "Grafik",
+   "topic": "平面設計",
+   "region": "west",
+   "title": "SNASK: Design with Conviction and Character",
+   "link": "https://www.grafik.net/snask/",
+   "date": "2025-05-21",
+   "image": "https://storage.ghost.io/c/f9/9b/f99be44b-1513-48cb-a1ee-84aa342901cb/content/images/2025/05/B0002678_bw.jpg"
+  },
+  {
+   "source": "People of Print",
+   "topic": "印刷與平面",
+   "region": "west",
+   "title": "Printing on Glass: Shani McLane and the World Inside a Seed",
+   "link": "https://peopleofprint.com/printmaking/screen-printing/printing-on-glass-shani-mclane-and-the-world-inside-a-seed/",
+   "date": "2026-12-08",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/ShaniGlass5.jpeg?resize=685%2C1024&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "Slanted",
+   "topic": "字體與編排",
+   "region": "west",
+   "title": "MONOFORM",
+   "link": "https://www.slanted.de/monoform/",
+   "date": "2026-12-07",
+   "image": ""
+  },
+  {
+   "source": "Mindsparkle Mag",
+   "topic": "品牌與平面",
+   "region": "west",
+   "title": "Pangea Mono gives the typewriter grid two optical sizes",
+   "link": "https://mindsparklemag.com/designs/pangea-mono-gives-the-typewriter-grid-two-optical-sizes",
+   "date": "2026-12-08",
+   "image": "https://mindsparklemag.com/storage/media/33677/pangea-mono-monospaced-typeface-cover-fontwerk-type-design-mindsparkle-mag-1.jpg"
+  },
+  {
+   "source": "Typewolf",
+   "topic": "字體搭配",
+   "region": "west",
+   "title": "Dirty Vine",
+   "link": "https://www.typewolf.com/site-of-the-day/dirty-vine",
+   "date": "",
+   "image": "https://www.typewolf.com/assets/img/sotd/2025-12-12.png"
+  },
+  {
+   "source": "BP&O",
+   "topic": "品牌識別評論",
+   "region": "west",
+   "title": "What’s new on BP&O: studios, guides, typefaces and more",
+   "link": "https://bpando.org/2026/12/07/whats-new-on-bpo-studios-guides-typefaces-and-more/",
+   "date": "2026-12-07",
+   "image": "https://bpando.org/wp-content/uploads/bpando-whats-new-on-bpando.jpg"
+  },
+  {
+   "source": "Creative Boom",
+   "topic": "平面、插畫、品牌",
+   "region": "west",
+   "title": "Schwartz swaps the fairytale gingerbread house for a very British street",
+   "link": "https://www.creativeboom.com/news/schwartz-swaps-the-fairytale-gingerbread-house-for-a-very-british-street/",
+   "date": "2026-12-09",
+   "image": "https://media.creativeboom.com/2a871002-8c6e-4702-94bf-72c6b64c06d9/conversions/e9a10781d8bf6d34d9f945b7e445ce71191dd80b-medium.webp"
+  },
+  {
+   "source": "Abduzeedo",
+   "topic": "平面與視覺靈感",
+   "region": "west",
+   "title": "Exhibition: Creative Growth Holiday Show & Shop 2026",
+   "link": "https://abduzeedo.com/exhibition-creative-growth-holiday-show-shop-2026/",
+   "date": "2026-12-09",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_holiday-show-shop-creativegrowth-org_1.jpg"
+  },
+  {
    "source": "IDEA Magazine",
    "topic": "日本平面設計與字體雜誌",
    "region": "jp",
@@ -73,6 +370,105 @@ window.DESIGN_FEED = {
    "link": "https://gurafiku.tumblr.com/post/179890374197",
    "date": "2018-11-08",
    "image": "https://64.media.tumblr.com/35f8c43abe0f4acb15ca5ce82576179e/tumblr_pdlsbq1JFu1qaz1ado1_500.jpg"
+  },
+  {
+   "source": "Spoon & Tamago",
+   "topic": "日本平面設計（英文）",
+   "region": "jp",
+   "title": "Japanese Aquarium Drops 2026 Version of Flowchart Illustrating Their Penguin Relationships. This Year There’s an English Version.",
+   "link": "https://spoon-tamago.com/japanese-aquarium-penguin-relationship-flowchart/?utm_source=rss&utm_medium=rss&utm_campaign=japanese-aquarium-penguin-relationship-flowchart",
+   "date": "2026-04-15",
+   "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/kyoto_sokanzu_2026_en.jpeg"
+  },
+  {
+   "source": "PRINT · Poster Design",
+   "topic": "海報設計",
+   "region": "west",
+   "title": "The Daily Heller: Can (Typographic) Design Emote Kindness?",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-can-typographic-design-emote-kindness/",
+   "date": "2026-02-25",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/annual-FFK-2025.gif?resize=1000%2C707&#038;ssl=1"
+  },
+  {
+   "source": "PRINT · Typography",
+   "topic": "字體與排印",
+   "region": "west",
+   "title": "Lost in Translation? A Designer’s Guide to Japanese Type",
+   "link": "https://www.printmag.com/type-tuesday/lost-in-translation-a-designers-guide-to-japanese-type/",
+   "date": "2026-09-08",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/09/J-Type-101-2.jpg?resize=1000%2C750&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "Grafik",
+   "topic": "平面設計",
+   "region": "west",
+   "title": "Behind the Design of the Swiss Passport",
+   "link": "https://www.grafik.net/behind-the-design-of-the-swiss-passport/",
+   "date": "2025-03-18",
+   "image": "https://storage.ghost.io/c/f9/9b/f99be44b-1513-48cb-a1ee-84aa342901cb/content/images/2025/03/hero-imageSWISS.jpeg"
+  },
+  {
+   "source": "People of Print",
+   "topic": "印刷與平面",
+   "region": "west",
+   "title": "People of print’s top 2027 Calendars From Independent Designers and Creatives",
+   "link": "https://peopleofprint.com/editorial/features/people-of-prints-top-2027-calendars-from-independent-designers-and-creatives/",
+   "date": "2026-12-08",
+   "image": "https://peopleofprint.com/wp-content/uploads/2026/12/c64ea0fbea8517b5c3918dec85bdcee8_original.avif"
+  },
+  {
+   "source": "Slanted",
+   "topic": "字體與編排",
+   "region": "west",
+   "title": "The Elements of Brand Design",
+   "link": "https://www.slanted.de/the-elements-of-brand-design/",
+   "date": "2026-12-05",
+   "image": ""
+  },
+  {
+   "source": "Mindsparkle Mag",
+   "topic": "品牌與平面",
+   "region": "west",
+   "title": "DISC™ Archive",
+   "link": "https://mindsparklemag.com/website/disc-archive",
+   "date": "2026-12-08",
+   "image": "https://mindsparklemag.com/storage/media/33915/disc-archive-interactive-webgl-3d-cd-jewel-case-website-mindsparkle-mag-1.jpg"
+  },
+  {
+   "source": "Typewolf",
+   "topic": "字體搭配",
+   "region": "west",
+   "title": "Muse",
+   "link": "https://www.typewolf.com/site-of-the-day/muse-paris",
+   "date": "",
+   "image": "https://www.typewolf.com/assets/img/sotd/2025-12-11.png"
+  },
+  {
+   "source": "BP&O",
+   "topic": "品牌識別評論",
+   "region": "west",
+   "title": "Saint Urbain’s identity for Masani Pizza is unashamedly retro and unapologetically pilfered – and is all the more brilliant because of it",
+   "link": "https://bpando.org/2026/12/03/masani-pizza-new-york-saint-urbain-retro-design/",
+   "date": "2026-12-03",
+   "image": "https://bpando.org/wp-content/uploads/madani-pizza-saint-urbain-brand-identity-design-bpo-review-wordmark.jpeg"
+  },
+  {
+   "source": "Creative Boom",
+   "topic": "平面、插畫、品牌",
+   "region": "west",
+   "title": "Why are people shaping their beards like the Heinz logo?",
+   "link": "https://www.creativeboom.com/news/why-are-brazilians-wearing-beards-inspired-by-the-heinz-logo/",
+   "date": "2026-12-09",
+   "image": "https://media.creativeboom.com/49f0020f-d9e8-4db5-9205-04f64c690ab1/conversions/348e4f816962f32c8fa9bc052737234ef58a914e-medium.webp"
+  },
+  {
+   "source": "Abduzeedo",
+   "topic": "平面與視覺靈感",
+   "region": "west",
+   "title": "SurrealScapes: Anti-Greenwashing Brand Identity by Mude",
+   "link": "https://abduzeedo.com/surrealscapes-anti-greenwashing-brand-identity-mude/",
+   "date": "2026-12-09",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_mude-s-identity-surrealscapes-made-tribe-plant-brand-identity.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -93,6 +489,105 @@ window.DESIGN_FEED = {
    "image": "https://64.media.tumblr.com/f327a40b1cf34e627072ddbea37bbac5/tumblr_pb16n6Pxx01qaz1ado1_500.jpg"
   },
   {
+   "source": "Spoon & Tamago",
+   "topic": "日本平面設計（英文）",
+   "region": "jp",
+   "title": "Winners of the 2026 Kokuyo Design Awards",
+   "link": "https://spoon-tamago.com/winners-of-the-2026-kokuyo-design-awards/?utm_source=rss&utm_medium=rss&utm_campaign=winners-of-the-2026-kokuyo-design-awards",
+   "date": "2026-04-05",
+   "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/kokuyo-design-award-winners-20265.jpg"
+  },
+  {
+   "source": "PRINT · Poster Design",
+   "topic": "海報設計",
+   "region": "west",
+   "title": "The Daily Heller: Bringing the Old(est) Slavic Alphabet to Virtual Life",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-laze-tripkov/",
+   "date": "2026-02-02",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/8a46b3db-cb93-4891-a3e7-df20f0af8ec6.jpg?resize=1000%2C468&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "PRINT · Typography",
+   "topic": "字體與排印",
+   "region": "west",
+   "title": "Gotham Variable and the Art of Evolution",
+   "link": "https://www.printmag.com/type-tuesday/gotham-variable-and-the-art-of-evolution/",
+   "date": "2026-08-18",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/08/FINAL_2677.jpg?resize=1000%2C563&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "Grafik",
+   "topic": "平面設計",
+   "region": "west",
+   "title": "Brand Identity for Edu Carrillo by Mubien",
+   "link": "https://www.grafik.net/brand-identity-for-edu-carrillo-by-mubien/",
+   "date": "2025-02-25",
+   "image": "https://storage.ghost.io/c/f9/9b/f99be44b-1513-48cb-a1ee-84aa342901cb/content/images/2025/02/EC-Editorial-Cards.jpg"
+  },
+  {
+   "source": "People of Print",
+   "topic": "印刷與平面",
+   "region": "west",
+   "title": "James Cropper turns The Glenrothes Estate into a sculptural moulded fibre wrap",
+   "link": "https://peopleofprint.com/disciplines/product-design/james-cropper-turns-the-glenrothes-estate-into-a-sculptural-moulded-fibre-wrap/",
+   "date": "2026-12-08",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/JCP-169-The-Glenrothes-_4-800x1200-1.jpg?resize=683%2C1024&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "Slanted",
+   "topic": "字體與編排",
+   "region": "west",
+   "title": "Vasavi Bubna Translates the Ozone Hole Into Variable Typography",
+   "link": "https://www.slanted.de/vasavi-bubna-translates-the-ozone-hole-into-variable-typography/",
+   "date": "2026-12-04",
+   "image": ""
+  },
+  {
+   "source": "Mindsparkle Mag",
+   "topic": "品牌與平面",
+   "region": "west",
+   "title": "Two capsules steer animation studio Hornet from dreamy to design-forward",
+   "link": "https://mindsparklemag.com/designs/two-capsules-steer-animation-studio-hornet-from-dreamy-to-design-forward",
+   "date": "2026-12-07",
+   "image": "https://mindsparklemag.com/storage/media/33876/hornet-animation-studio-capsule-logo-construction-grid-visual-identity-refresh-mindsparkle-mag-1.jpg"
+  },
+  {
+   "source": "Typewolf",
+   "topic": "字體搭配",
+   "region": "west",
+   "title": "Board",
+   "link": "https://www.typewolf.com/site-of-the-day/board",
+   "date": "",
+   "image": "https://www.typewolf.com/assets/img/sotd/2025-12-10.jpg"
+  },
+  {
+   "source": "BP&O",
+   "topic": "品牌識別評論",
+   "region": "west",
+   "title": "Smörgåsbord’s LOT61 rebrand finds a coffee roaster’s identity in Amsterdam’s brickwork",
+   "link": "https://bpando.org/2026/12/02/roots-before-rockets-lot61-coffee-packaging/",
+   "date": "2026-12-02",
+   "image": "https://bpando.org/wp-content/uploads/lot61-smorgasbord-bpo-review-01.jpg"
+  },
+  {
+   "source": "Creative Boom",
+   "topic": "平面、插畫、品牌",
+   "region": "west",
+   "title": "Bug funerals, anime eyes and traditional Korean paper: step inside Hyeon O’s tender painted worlds",
+   "link": "https://www.creativeboom.com/inspiration/bug-funerals-anime-eyes-and-traditional-korean-paper-step-inside-hyeon-os-tender-painted-worlds/",
+   "date": "2026-12-08",
+   "image": "https://media.creativeboom.com/0f180277-3ee2-407d-afca-2d0809ae2443/conversions/c2081f983c47b777be90f22af4e40485800ec8ec-medium.webp"
+  },
+  {
+   "source": "Abduzeedo",
+   "topic": "平面與視覺靈感",
+   "region": "west",
+   "title": "Typography: Zetafonts Marks 25 Years with David Carson",
+   "link": "https://abduzeedo.com/typography-zetafonts-marks-25-years-david-carson/",
+   "date": "2026-12-09",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_zetafonts-25-years-david-carson.jpg"
+  },
+  {
    "source": "IDEA Magazine",
    "topic": "日本平面設計與字體雜誌",
    "region": "jp",
@@ -109,6 +604,15 @@ window.DESIGN_FEED = {
    "link": "https://gurafiku.tumblr.com/post/178945261189",
    "date": "2018-10-11",
    "image": "https://64.media.tumblr.com/a29b27aa2ab79284632d136fc6218929/tumblr_p0ftjwmHJO1qaz1ado1_500.jpg"
+  },
+  {
+   "source": "Spoon & Tamago",
+   "topic": "日本平面設計（英文）",
+   "region": "jp",
+   "title": "In Rare Exhibition, Kenya Hara Offers a Look Into His Design Process",
+   "link": "https://spoon-tamago.com/kenya-hara-draw-exhibition/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-hara-draw-exhibition",
+   "date": "2026-03-27",
+   "image": "https://spoon-tamago.com/wp-content/uploads/2026/03/draw_editing_02.webp"
   },
   {
    "source": "IDEA Magazine",
@@ -129,6 +633,15 @@ window.DESIGN_FEED = {
    "image": "https://64.media.tumblr.com/ccf7105e47f600aead9ddd90ca9eef09/tumblr_pdls6i67di1qaz1ado1_500.jpg"
   },
   {
+   "source": "Spoon & Tamago",
+   "topic": "日本平面設計（英文）",
+   "region": "jp",
+   "title": "Japanese Designer New Year’s Cards of 2026",
+   "link": "https://spoon-tamago.com/japanese-designer-new-years-cards-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=japanese-designer-new-years-cards-of-2026",
+   "date": "2026-01-04",
+   "image": "https://spoon-tamago.com/wp-content/uploads/2026/01/2026-new-years-cards-IG-top-1.jpg"
+  },
+  {
    "source": "IDEA Magazine",
    "topic": "日本平面設計與字體雜誌",
    "region": "jp",
@@ -145,6 +658,15 @@ window.DESIGN_FEED = {
    "link": "https://gurafiku.tumblr.com/post/178443162241",
    "date": "2018-09-25",
    "image": "https://64.media.tumblr.com/20fe22cd6e0e0e60fd309bcfbd706e04/tumblr_pb16gq35Cw1qaz1ado1_500.jpg"
+  },
+  {
+   "source": "Spoon & Tamago",
+   "topic": "日本平面設計（英文）",
+   "region": "jp",
+   "title": "Duct-Tape Typographer Shuetsu Sato Honored With Design Award",
+   "link": "https://spoon-tamago.com/duct-tape-typographer-shuetsu-sato-honored-with-design-award/?utm_source=rss&utm_medium=rss&utm_campaign=duct-tape-typographer-shuetsu-sato-honored-with-design-award",
+   "date": "2025-12-21",
+   "image": "https://spoon-tamago.com/wp-content/uploads/2025/12/shuetsu-sato-1.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -165,6 +687,15 @@ window.DESIGN_FEED = {
    "image": "https://64.media.tumblr.com/8eddaec20d23a9685e97684ec338c04a/tumblr_pdls0cZJTj1qaz1ado1_500.jpg"
   },
   {
+   "source": "Spoon & Tamago",
+   "topic": "日本平面設計（英文）",
+   "region": "jp",
+   "title": "Family Mart Designed Teary-Eyed Stickers to Combat Food Loss. They Worked So Well Now They’re Giving Them Out for Free",
+   "link": "https://spoon-tamago.com/family-mart-food-loss-stickers/?utm_source=rss&utm_medium=rss&utm_campaign=family-mart-food-loss-stickers",
+   "date": "2025-10-24",
+   "image": "https://spoon-tamago.com/wp-content/uploads/2025/10/family-mart-food-loss-stickers-4.jpeg"
+  },
+  {
    "source": "IDEA Magazine",
    "topic": "日本平面設計與字體雜誌",
    "region": "jp",
@@ -181,6 +712,15 @@ window.DESIGN_FEED = {
    "link": "https://gurafiku.tumblr.com/post/177512966841",
    "date": "2018-08-29",
    "image": "https://64.media.tumblr.com/3e1a0233e6787ebf17e6e414e42fba03/tumblr_pciw2sNYRL1qaz1ado1_500.jpg"
+  },
+  {
+   "source": "Spoon & Tamago",
+   "topic": "日本平面設計（英文）",
+   "region": "jp",
+   "title": "A Garden on Rails: Mitone Design Transforms Train Car into Monet Museum",
+   "link": "https://spoon-tamago.com/monet-garden-train/?utm_source=rss&utm_medium=rss&utm_campaign=monet-garden-train",
+   "date": "2025-06-30",
+   "image": "https://spoon-tamago.com/wp-content/uploads/2025/06/monet-train-1.jpeg"
   },
   {
    "source": "Gurafiku",
