@@ -1,7 +1,25 @@
 // 由 update_design.py 產生，請勿手動編輯
 window.DESIGN_FEED = {
- "updated": "2026-11-24",
+ "updated": "2026-12-10",
  "items": [
+  {
+   "source": "IDEA Magazine",
+   "topic": "日本平面設計與字體雜誌",
+   "region": "jp",
+   "title": "idea No. 416",
+   "link": "https://www.idea-mag.com/en/idea_magazine/idea416/",
+   "date": "2026-12-08",
+   "image": "https://www.idea-mag.com/wp/wp-content/uploads/2026/12/88d27c6fd49ef9a2e6ea93ec30836d3f.webp"
+  },
+  {
+   "source": "Gurafiku",
+   "topic": "日本平面設計海報檔案",
+   "region": "jp",
+   "title": "Album Cover: Lullatone - Music for Museum Gift Shops. Naoko...",
+   "link": "https://gurafiku.tumblr.com/post/183864098474",
+   "date": "2019-04-01",
+   "image": "https://64.media.tumblr.com/e8fae9ed1a0cdbce39ca1bdfd11b82f3/tumblr_pp13p3IssF1qaz1ado1_500.jpg"
+  },
   {
    "source": "IDEA Magazine",
    "topic": "日本平面設計與字體雜誌",
@@ -15,100 +33,10 @@ window.DESIGN_FEED = {
    "source": "Gurafiku",
    "topic": "日本平面設計海報檔案",
    "region": "jp",
-   "title": "Album Cover: Lullatone - Music for Museum Gift Shops. Naoko...",
-   "link": "https://gurafiku.tumblr.com/post/183864098474",
-   "date": "2019-04-01",
-   "image": "https://64.media.tumblr.com/e8fae9ed1a0cdbce39ca1bdfd11b82f3/tumblr_pp13p3IssF1qaz1ado1_500.jpg"
-  },
-  {
-   "source": "Spoon & Tamago",
-   "topic": "日本平面設計（英文）",
-   "region": "jp",
-   "title": "Winners of Japan’s 2027 Packaging Design Awards",
-   "link": "https://spoon-tamago.com/japan-2027-packaging-design-awards/?utm_source=rss&utm_medium=rss&utm_campaign=japan-2027-packaging-design-awards",
-   "date": "2026-09-20",
-   "image": "https://spoon-tamago.com/wp-content/uploads/2026/09/japan-packaging-design-awards-2027-top-prize.jpg"
-  },
-  {
-   "source": "Grafik",
-   "topic": "平面設計",
-   "region": "west",
-   "title": "Celebrating a Century: RAL K5 Colour Fan Receives a Centenary Redesign",
-   "link": "https://www.grafik.net/celebrating-a-century-ral-k5-colour-fan-receives-a-centenary-redesign/",
-   "date": "2025-05-22",
-   "image": "https://storage.ghost.io/c/f9/9b/f99be44b-1513-48cb-a1ee-84aa342901cb/content/images/2025/05/IMG_2747.jpg"
-  },
-  {
-   "source": "People of Print",
-   "topic": "印刷與平面",
-   "region": "west",
-   "title": "Finding Something Tender in What You Almost Threw Away: Ya Wen Li’s Papillon",
-   "link": "https://peopleofprint.com/publishing/finding-something-tender-in-what-you-almost-threw-away-ya-wen-lis-papillon/",
-   "date": "2026-11-23",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/11/YaWenLi2.png?resize=1024%2C1024&#038;quality=80&#038;ssl=1"
-  },
-  {
-   "source": "Slanted",
-   "topic": "字體與編排",
-   "region": "west",
-   "title": "Se Micro",
-   "link": "https://www.slanted.de/se-micro/",
-   "date": "2026-11-23",
-   "image": ""
-  },
-  {
-   "source": "Mindsparkle Mag",
-   "topic": "品牌與平面",
-   "region": "west",
-   "title": "OpenTrade’s halftone cube gives stablecoin yield a calm, human face",
-   "link": "https://mindsparklemag.com/website/opentrade",
-   "date": "2026-11-22",
-   "image": "https://mindsparklemag.com/storage/media/33082/opentrade-stablecoin-fintech-brand-identity-website-design-mindsparkle-mag-1.jpg"
-  },
-  {
-   "source": "Typewolf",
-   "topic": "字體搭配",
-   "region": "west",
-   "title": "Daylight",
-   "link": "https://www.typewolf.com/site-of-the-day/daylight-health",
-   "date": "",
-   "image": "https://www.typewolf.com/assets/img/sotd/2025-12-14.png"
-  },
-  {
-   "source": "Creative Review",
-   "topic": "廣告與視覺文化",
-   "region": "west",
-   "title": "DNCO designs wayfinding system for the Natural History Museum",
-   "link": "https://www.creativereview.co.uk/dnco-wayfinding-natural-history-museum/",
-   "date": "2026-11-23",
-   "image": "https://d3e341ktepti6g.cloudfront.net/uploads/2026/11/MixCollage-19-Nov-2026-02-49-PM-6856.jpg"
-  },
-  {
-   "source": "BP&O",
-   "topic": "品牌識別評論",
-   "region": "west",
-   "title": "Order creates a history-steeped but pastiche-free identity for new Brooklyn bar Sonny’s Corner",
-   "link": "https://bpando.org/2026/11/19/sonnys-corner-bar-brooklyn-brand-identity-design-by-order/",
-   "date": "2026-11-19",
-   "image": "https://bpando.org/wp-content/uploads/sonnys-corner-order-brand-identity-design-bpo-review-wordmark-1024x683.avif"
-  },
-  {
-   "source": "Creative Boom",
-   "topic": "平面、插畫、品牌",
-   "region": "west",
-   "title": "This year's holiday ads have one thing in common, and it's good news for creatives",
-   "link": "https://www.creativeboom.com/insight/this-years-holiday-ads-have-one-thing-in-common-and-its-good-news-for-creatives/",
-   "date": "2026-11-23",
-   "image": "https://media.creativeboom.com/86ec19f7-f0bf-4461-93c3-92922353426c/conversions/c809071de68df73bc4b89baa154bc88079c6cff1-medium.webp"
-  },
-  {
-   "source": "Abduzeedo",
-   "topic": "平面與視覺靈感",
-   "region": "west",
-   "title": "STOW: Precision Coffee Packaging Design by .raw",
-   "link": "https://abduzeedo.com/stow-precision-coffee-packaging-design-raw/",
-   "date": "2026-11-23",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_how-raw-reworked-stow-s-identity-make-brand-identity.jpg"
+   "title": "Japanese Exhibition Poster: WEEK. Sho Shibuya. 2018",
+   "link": "https://gurafiku.tumblr.com/post/180788805799",
+   "date": "2018-12-04",
+   "image": "https://64.media.tumblr.com/6ff555a74792bf04f3def42802e35db8/tumblr_pj76o5BQn11qaz1ado1_500.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -123,100 +51,10 @@ window.DESIGN_FEED = {
    "source": "Gurafiku",
    "topic": "日本平面設計海報檔案",
    "region": "jp",
-   "title": "Japanese Exhibition Poster: WEEK. Sho Shibuya. 2018",
-   "link": "https://gurafiku.tumblr.com/post/180788805799",
-   "date": "2018-12-04",
-   "image": "https://64.media.tumblr.com/6ff555a74792bf04f3def42802e35db8/tumblr_pj76o5BQn11qaz1ado1_500.jpg"
-  },
-  {
-   "source": "Spoon & Tamago",
-   "topic": "日本平面設計（英文）",
-   "region": "jp",
-   "title": "Shizuoka Aims to Reclaim Top Tea Status With New Branding Project",
-   "link": "https://spoon-tamago.com/japan-tea-shizuoka-branding-project/?utm_source=rss&utm_medium=rss&utm_campaign=japan-tea-shizuoka-branding-project",
-   "date": "2026-04-19",
-   "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/japan-tea-shizuoka-goods.jpg"
-  },
-  {
-   "source": "Grafik",
-   "topic": "平面設計",
-   "region": "west",
-   "title": "The Clearing's Latest Project With Robes",
-   "link": "https://www.grafik.net/the-clearings-latest-project-with-robes/",
-   "date": "2025-05-22",
-   "image": "https://storage.ghost.io/c/f9/9b/f99be44b-1513-48cb-a1ee-84aa342901cb/content/images/2025/05/6-1.jpg"
-  },
-  {
-   "source": "People of Print",
-   "topic": "印刷與平面",
-   "region": "west",
-   "title": "Print Scotland Apprentice of the Year Awards 2026",
-   "link": "https://peopleofprint.com/industry/print-scotland-apprentice-of-the-year-awards-2026/",
-   "date": "2026-11-23",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/11/Print-Apprentice-Awards-2026-Aidan-McQuade-with-Michiel-Molenaar-Print-Scotland-President.jpg?resize=1024%2C731&#038;quality=89&#038;ssl=1"
-  },
-  {
-   "source": "Slanted",
-   "topic": "字體與編排",
-   "region": "west",
-   "title": "Slanted Open House / Seoul Release Party",
-   "link": "https://www.slanted.de/slanted-open-house-seoul-release-party-recap/",
-   "date": "2026-11-20",
-   "image": "https://s.w.org/images/core/emoji/15.0.3/72x72/2764.png"
-  },
-  {
-   "source": "Mindsparkle Mag",
-   "topic": "品牌與平面",
-   "region": "west",
-   "title": "Papier’s open-book logo invites a little magic into stationery",
-   "link": "https://mindsparklemag.com/designs/papiers-open-book-logo-invites-a-little-magic-into-stationery",
-   "date": "2026-11-20",
-   "image": "https://mindsparklemag.com/storage/media/33338/papier-tote-bag-with-open-book-logo-cover-brand-identity-ragged-edge-mindsparkle-mag-1.jpg"
-  },
-  {
-   "source": "Typewolf",
-   "topic": "字體搭配",
-   "region": "west",
-   "title": "Heart & Soil",
-   "link": "https://www.typewolf.com/site-of-the-day/heart-and-soil",
-   "date": "",
-   "image": "https://www.typewolf.com/assets/img/sotd/2025-12-13.png"
-  },
-  {
-   "source": "Creative Review",
-   "topic": "廣告與視覺文化",
-   "region": "west",
-   "title": "KitKat Vietnam sneaks break reminders into developers’ code",
-   "link": "https://www.creativereview.co.uk/kitkat-code-leo-vietnam-campaign/",
-   "date": "2026-11-23",
-   "image": "https://d3e341ktepti6g.cloudfront.net/uploads/2026/11/MixCollage-18-Nov-2026-04-15-PM-923.jpg"
-  },
-  {
-   "source": "BP&O",
-   "topic": "品牌識別評論",
-   "region": "west",
-   "title": "Less Loaded",
-   "link": "https://bpando.org/2026/11/18/less-loaded/",
-   "date": "2026-11-18",
-   "image": "https://bpando.org/wp-content/uploads/back-to-nature-love-wall-wide.jpg"
-  },
-  {
-   "source": "Creative Boom",
-   "topic": "平面、插畫、品牌",
-   "region": "west",
-   "title": "Luke McConkey on spreading a pandemic of joy and working with Uniqlo",
-   "link": "https://www.creativeboom.com/insight/luke-mcconkey-on-spreading-a-pandemic-of-joy-and-working-with-uniqlo/",
-   "date": "2026-11-23",
-   "image": "https://media.creativeboom.com/b2580a03-b7a8-48c4-b9d0-ee4616d959bd/conversions/d58177b2e9387d38ee4468bccf934b343de1dc64-medium.webp"
-  },
-  {
-   "source": "Abduzeedo",
-   "topic": "平面與視覺靈感",
-   "region": "west",
-   "title": "Base Design Unveils The Huntington Brand Identity",
-   "link": "https://abduzeedo.com/base-design-unveils-huntington-brand-identity/",
-   "date": "2026-11-23",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_1600_55.jpg"
+   "title": "Japanese Poster: Kobo Abe - Starving Unions. Yu Miyazaki. 2009",
+   "link": "https://gurafiku.tumblr.com/post/180548807114",
+   "date": "2018-11-27",
+   "image": "https://64.media.tumblr.com/7d4809cf7907ea4aebacf4c80e98098f/tumblr_pb16vpsznP1qaz1ado1_500.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -231,100 +69,10 @@ window.DESIGN_FEED = {
    "source": "Gurafiku",
    "topic": "日本平面設計海報檔案",
    "region": "jp",
-   "title": "Japanese Poster: Kobo Abe - Starving Unions. Yu Miyazaki. 2009",
-   "link": "https://gurafiku.tumblr.com/post/180548807114",
-   "date": "2018-11-27",
-   "image": "https://64.media.tumblr.com/7d4809cf7907ea4aebacf4c80e98098f/tumblr_pb16vpsznP1qaz1ado1_500.jpg"
-  },
-  {
-   "source": "Spoon & Tamago",
-   "topic": "日本平面設計（英文）",
-   "region": "jp",
-   "title": "Japanese Aquarium Drops 2026 Version of Flowchart Illustrating Their Penguin Relationships. This Year There’s an English Version.",
-   "link": "https://spoon-tamago.com/japanese-aquarium-penguin-relationship-flowchart/?utm_source=rss&utm_medium=rss&utm_campaign=japanese-aquarium-penguin-relationship-flowchart",
-   "date": "2026-04-15",
-   "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/kyoto_sokanzu_2026_en.jpeg"
-  },
-  {
-   "source": "Grafik",
-   "topic": "平面設計",
-   "region": "west",
-   "title": "SNASK: Design with Conviction and Character",
-   "link": "https://www.grafik.net/snask/",
-   "date": "2025-05-21",
-   "image": "https://storage.ghost.io/c/f9/9b/f99be44b-1513-48cb-a1ee-84aa342901cb/content/images/2025/05/B0002678_bw.jpg"
-  },
-  {
-   "source": "People of Print",
-   "topic": "印刷與平面",
-   "region": "west",
-   "title": "Where Feeling Is a Criminal Violation: Nabil Mendes’s Inert City",
-   "link": "https://peopleofprint.com/disciplines/photography/where-feeling-is-a-criminal-violation-nabil-mendess-inert-city/",
-   "date": "2026-11-23",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/11/NabilMendes1.jpg?resize=1024%2C774&#038;quality=89&#038;ssl=1"
-  },
-  {
-   "source": "Slanted",
-   "topic": "字體與編排",
-   "region": "west",
-   "title": "Typography as Spacial Intervention",
-   "link": "https://www.slanted.de/typography-as-spacial-intervention/",
-   "date": "2026-11-19",
-   "image": ""
-  },
-  {
-   "source": "Mindsparkle Mag",
-   "topic": "品牌與平面",
-   "region": "west",
-   "title": "Poets’ own lines become the artwork in the Poetry Foundation’s new identity",
-   "link": "https://mindsparklemag.com/designs/poets-own-lines-become-the-artwork-in-the-poetry-foundations-new-identity",
-   "date": "2026-11-20",
-   "image": "https://mindsparklemag.com/storage/media/33274/poetry-foundation-brand-identity-collage-cover-brand-identity-pentagram-mindsparkle-mag-1.jpg"
-  },
-  {
-   "source": "Typewolf",
-   "topic": "字體搭配",
-   "region": "west",
-   "title": "Dirty Vine",
-   "link": "https://www.typewolf.com/site-of-the-day/dirty-vine",
-   "date": "",
-   "image": "https://www.typewolf.com/assets/img/sotd/2025-12-12.png"
-  },
-  {
-   "source": "Creative Review",
-   "topic": "廣告與視覺文化",
-   "region": "west",
-   "title": "Should creatives care more about advertising history?",
-   "link": "https://www.creativereview.co.uk/creatives-advertising-history-does-it-matter/",
-   "date": "2026-11-23",
-   "image": "https://d3e341ktepti6g.cloudfront.net/uploads/2026/11/Guinness-Surfer.png"
-  },
-  {
-   "source": "BP&O",
-   "topic": "品牌識別評論",
-   "region": "west",
-   "title": "M/OTG brings a bold, timeless visual identity to heritage kosher brand J&J Dairy",
-   "link": "https://bpando.org/2026/11/17/m-otg-visual-identity-packaging-heritage-kosher-brand-jj-dairy/",
-   "date": "2026-11-17",
-   "image": "https://bpando.org/wp-content/uploads/M-OTG-JandJ-brand-identity-design-bpo-review-logo-wordmark-packaging3.jpeg"
-  },
-  {
-   "source": "Creative Boom",
-   "topic": "平面、插畫、品牌",
-   "region": "west",
-   "title": "Why are football clubs launching Christmas campaigns (and do John Lewis and M&S have anything to worry about?)",
-   "link": "https://www.creativeboom.com/insight/why-are-football-clubs-launching-christmas-campaigns-and-do-john-lewis-and-ms-have-anything-to-worry-about/",
-   "date": "2026-11-23",
-   "image": "https://media.creativeboom.com/7f435004-44be-47af-9135-2feeb5d8b74f/conversions/4374c168a5446bc68a10f07d8bc9284a3810f811-medium.webp"
-  },
-  {
-   "source": "Abduzeedo",
-   "topic": "平面與視覺靈感",
-   "region": "west",
-   "title": "Typography: ABC Areal by Dinamo Reimagines Arial for Are.na",
-   "link": "https://abduzeedo.com/typography-abc-areal-dinamo-reimagines-arial-arena/",
-   "date": "2026-11-23",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_areal-refresh-arial-na-you-dinamo-typefaces.jpg"
+   "title": "Japanese Poster: Peace - Love, Peace, and Happiness. Shin...",
+   "link": "https://gurafiku.tumblr.com/post/179890374197",
+   "date": "2018-11-08",
+   "image": "https://64.media.tumblr.com/35f8c43abe0f4acb15ca5ce82576179e/tumblr_pdlsbq1JFu1qaz1ado1_500.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -339,100 +87,10 @@ window.DESIGN_FEED = {
    "source": "Gurafiku",
    "topic": "日本平面設計海報檔案",
    "region": "jp",
-   "title": "Japanese Poster: Peace - Love, Peace, and Happiness. Shin...",
-   "link": "https://gurafiku.tumblr.com/post/179890374197",
-   "date": "2018-11-08",
-   "image": "https://64.media.tumblr.com/35f8c43abe0f4acb15ca5ce82576179e/tumblr_pdlsbq1JFu1qaz1ado1_500.jpg"
-  },
-  {
-   "source": "Spoon & Tamago",
-   "topic": "日本平面設計（英文）",
-   "region": "jp",
-   "title": "Winners of the 2026 Kokuyo Design Awards",
-   "link": "https://spoon-tamago.com/winners-of-the-2026-kokuyo-design-awards/?utm_source=rss&utm_medium=rss&utm_campaign=winners-of-the-2026-kokuyo-design-awards",
-   "date": "2026-04-05",
-   "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/kokuyo-design-award-winners-20265.jpg"
-  },
-  {
-   "source": "Grafik",
-   "topic": "平面設計",
-   "region": "west",
-   "title": "Behind the Design of the Swiss Passport",
-   "link": "https://www.grafik.net/behind-the-design-of-the-swiss-passport/",
-   "date": "2025-03-18",
-   "image": "https://storage.ghost.io/c/f9/9b/f99be44b-1513-48cb-a1ee-84aa342901cb/content/images/2025/03/hero-imageSWISS.jpeg"
-  },
-  {
-   "source": "People of Print",
-   "topic": "印刷與平面",
-   "region": "west",
-   "title": "Is It the Work, the Process, or the Labour We Choose to Value? Hagar Ezzeldin’s Hands Wrapped in Silk",
-   "link": "https://peopleofprint.com/editorial/features/is-it-the-work-the-process-or-the-labour-we-choose-to-value-hagar-ezzeldins-hands-wrapped-in-silk/",
-   "date": "2026-11-23",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/11/HagarEzzeldin1.jpg?resize=1024%2C819&#038;quality=89&#038;ssl=1"
-  },
-  {
-   "source": "Slanted",
-   "topic": "字體與編排",
-   "region": "west",
-   "title": "MECCHA KIREI. GRAPHIC DESIGN IN JAPAN",
-   "link": "https://www.slanted.de/meccha-kirei-graphic-design-in-japan/",
-   "date": "2026-11-19",
-   "image": ""
-  },
-  {
-   "source": "Mindsparkle Mag",
-   "topic": "品牌與平面",
-   "region": "west",
-   "title": "Botanical plates meet plant-ID scans in SurrealScapes' native garden brand",
-   "link": "https://mindsparklemag.com/designs/botanical-plates-meet-plant-id-scans-in-surrealscapes-native-garden-brand",
-   "date": "2026-11-20",
-   "image": "https://mindsparklemag.com/storage/media/33036/surrealscapes-sydney-native-landscape-design-brand-identity-cover-mindsparkle-mag-2.jpg"
-  },
-  {
-   "source": "Typewolf",
-   "topic": "字體搭配",
-   "region": "west",
-   "title": "Muse",
-   "link": "https://www.typewolf.com/site-of-the-day/muse-paris",
-   "date": "",
-   "image": "https://www.typewolf.com/assets/img/sotd/2025-12-11.png"
-  },
-  {
-   "source": "Creative Review",
-   "topic": "廣告與視覺文化",
-   "region": "west",
-   "title": "Why brands are hungry for Min KyungJin",
-   "link": "https://www.creativereview.co.uk/min-kyungjin-food-artist-brands/",
-   "date": "2026-11-20",
-   "image": "https://d3e341ktepti6g.cloudfront.net/uploads/2026/11/featAbercrombie4-screenshot-2.jpg"
-  },
-  {
-   "source": "BP&O",
-   "topic": "品牌識別評論",
-   "region": "west",
-   "title": "Shorter and sharper: Denmark’s National Gallery becomes SMK in eTypes’ bold new identity",
-   "link": "https://bpando.org/2026/11/12/smk-statens-museum-for-kunst-etypes-brand-identity-design/",
-   "date": "2026-11-12",
-   "image": "https://bpando.org/wp-content/uploads/Statens-Museum-for-Kunst-SMK-eType-brand-identity-design-bpo-review-wordmark-logo-blue.jpeg"
-  },
-  {
-   "source": "Creative Boom",
-   "topic": "平面、插畫、品牌",
-   "region": "west",
-   "title": "Maria Francesca Melis on embracing imperfection and the secret of successful brand collaborations",
-   "link": "https://www.creativeboom.com/inspiration/maria-francesca-melis-on-embracing-imperfection-and-the-secret-of-successful-brand-collaborations/",
-   "date": "2026-11-23",
-   "image": "https://media.creativeboom.com/7c0010a6-cc0f-4642-a749-55cd190c6d84/conversions/d60cc1e80bec40585c9796cb1df97c49cedffe29-medium.webp"
-  },
-  {
-   "source": "Abduzeedo",
-   "topic": "平面與視覺靈感",
-   "region": "west",
-   "title": "Branding: Tula Global Brand Identity by BUCK",
-   "link": "https://abduzeedo.com/branding-tula-global-brand-identity-buck/",
-   "date": "2026-11-23",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_1600_54.jpg"
+   "title": "Japanese Poster: Kobo Abe - The Box Man. Yu Miyazaki. 2009",
+   "link": "https://gurafiku.tumblr.com/post/178976054129",
+   "date": "2018-10-12",
+   "image": "https://64.media.tumblr.com/f327a40b1cf34e627072ddbea37bbac5/tumblr_pb16n6Pxx01qaz1ado1_500.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -447,100 +105,10 @@ window.DESIGN_FEED = {
    "source": "Gurafiku",
    "topic": "日本平面設計海報檔案",
    "region": "jp",
-   "title": "Japanese Poster: Kobo Abe - The Box Man. Yu Miyazaki. 2009",
-   "link": "https://gurafiku.tumblr.com/post/178976054129",
-   "date": "2018-10-12",
-   "image": "https://64.media.tumblr.com/f327a40b1cf34e627072ddbea37bbac5/tumblr_pb16n6Pxx01qaz1ado1_500.jpg"
-  },
-  {
-   "source": "Spoon & Tamago",
-   "topic": "日本平面設計（英文）",
-   "region": "jp",
-   "title": "In Rare Exhibition, Kenya Hara Offers a Look Into His Design Process",
-   "link": "https://spoon-tamago.com/kenya-hara-draw-exhibition/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-hara-draw-exhibition",
-   "date": "2026-03-27",
-   "image": "https://spoon-tamago.com/wp-content/uploads/2026/03/draw_editing_02.webp"
-  },
-  {
-   "source": "Grafik",
-   "topic": "平面設計",
-   "region": "west",
-   "title": "Brand Identity for Edu Carrillo by Mubien",
-   "link": "https://www.grafik.net/brand-identity-for-edu-carrillo-by-mubien/",
-   "date": "2025-02-25",
-   "image": "https://storage.ghost.io/c/f9/9b/f99be44b-1513-48cb-a1ee-84aa342901cb/content/images/2025/02/EC-Editorial-Cards.jpg"
-  },
-  {
-   "source": "People of Print",
-   "topic": "印刷與平面",
-   "region": "west",
-   "title": "Whose Version of Punk Gets Seen? Divi Sanpal’s Punks of India",
-   "link": "https://peopleofprint.com/disciplines/fashion-textiles/whose-version-of-punk-gets-seen-divi-sanpals-punks-of-india/",
-   "date": "2026-11-23",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/11/DiviSanpal1.jpeg?resize=671%2C1024&#038;quality=89&#038;ssl=1"
-  },
-  {
-   "source": "Slanted",
-   "topic": "字體與編排",
-   "region": "west",
-   "title": "Queer Ping Pong",
-   "link": "https://www.slanted.de/queer-ping-pong/",
-   "date": "2026-11-18",
-   "image": ""
-  },
-  {
-   "source": "Mindsparkle Mag",
-   "topic": "品牌與平面",
-   "region": "west",
-   "title": "London Film School frames its punk roots in a single red bar",
-   "link": "https://mindsparklemag.com/designs/london-film-school-frames-its-punk-roots-in-a-single-red-bar",
-   "date": "2026-11-20",
-   "image": "https://mindsparklemag.com/storage/media/33199/london-film-school-red-framed-logotype-cover-rabbithole-brand-identity-mindsparkle-mag-1.jpg"
-  },
-  {
-   "source": "Typewolf",
-   "topic": "字體搭配",
-   "region": "west",
-   "title": "Board",
-   "link": "https://www.typewolf.com/site-of-the-day/board",
-   "date": "",
-   "image": "https://www.typewolf.com/assets/img/sotd/2025-12-10.jpg"
-  },
-  {
-   "source": "Creative Review",
-   "topic": "廣告與視覺文化",
-   "region": "west",
-   "title": "Andstudio creates maritime-inspired identity for Rotterdam bistro",
-   "link": "https://www.creativereview.co.uk/andstudio-maritime-inspired-identity-rotterdam-bistro-werf/",
-   "date": "2026-11-20",
-   "image": "https://d3e341ktepti6g.cloudfront.net/uploads/2026/11/Werf-2.jpg"
-  },
-  {
-   "source": "BP&O",
-   "topic": "品牌識別評論",
-   "region": "west",
-   "title": "Swedes Love Fish. Just Not All Year.",
-   "link": "https://bpando.org/2026/11/11/swedes-love-fish/",
-   "date": "2026-11-11",
-   "image": "https://bpando.org/wp-content/uploads/korshags-pond-salmon-packs-wide.jpg"
-  },
-  {
-   "source": "Creative Boom",
-   "topic": "平面、插畫、品牌",
-   "region": "west",
-   "title": "Turner Duckworth dips Maker's Mark's new identity in red wax",
-   "link": "https://www.creativeboom.com/news/turner-duckworth-dips-makers-marks-new-identity-in-red-wax/",
-   "date": "2026-11-19",
-   "image": "https://media.creativeboom.com/5dd95288-2e3c-488a-886b-3a3b9ade0dad/conversions/ea9cd8a6eadc0edab8db975a313e0479555e4266-medium.webp"
-  },
-  {
-   "source": "Abduzeedo",
-   "topic": "平面與視覺靈感",
-   "region": "west",
-   "title": "Philharmonia: Orchestral Brand Identity by Pentagram",
-   "link": "https://abduzeedo.com/philharmonia-orchestral-brand-identity-pentagram/",
-   "date": "2026-11-23",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_philharmonia-pentagram.jpg"
+   "title": "Japanese Illustration: Autumn. Tatsuro Kiuchi. 2015",
+   "link": "https://gurafiku.tumblr.com/post/178945261189",
+   "date": "2018-10-11",
+   "image": "https://64.media.tumblr.com/a29b27aa2ab79284632d136fc6218929/tumblr_p0ftjwmHJO1qaz1ado1_500.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -555,19 +123,10 @@ window.DESIGN_FEED = {
    "source": "Gurafiku",
    "topic": "日本平面設計海報檔案",
    "region": "jp",
-   "title": "Japanese Illustration: Autumn. Tatsuro Kiuchi. 2015",
-   "link": "https://gurafiku.tumblr.com/post/178945261189",
-   "date": "2018-10-11",
-   "image": "https://64.media.tumblr.com/a29b27aa2ab79284632d136fc6218929/tumblr_p0ftjwmHJO1qaz1ado1_500.jpg"
-  },
-  {
-   "source": "Spoon & Tamago",
-   "topic": "日本平面設計（英文）",
-   "region": "jp",
-   "title": "Japanese Designer New Year’s Cards of 2026",
-   "link": "https://spoon-tamago.com/japanese-designer-new-years-cards-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=japanese-designer-new-years-cards-of-2026",
-   "date": "2026-01-04",
-   "image": "https://spoon-tamago.com/wp-content/uploads/2026/01/2026-new-years-cards-IG-top-1.jpg"
+   "title": "Japanese Exhibition Poster: 91 Objects by 91 Designers. Shin...",
+   "link": "https://gurafiku.tumblr.com/post/178882403776",
+   "date": "2018-10-09",
+   "image": "https://64.media.tumblr.com/ccf7105e47f600aead9ddd90ca9eef09/tumblr_pdls6i67di1qaz1ado1_500.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -582,19 +141,10 @@ window.DESIGN_FEED = {
    "source": "Gurafiku",
    "topic": "日本平面設計海報檔案",
    "region": "jp",
-   "title": "Japanese Exhibition Poster: 91 Objects by 91 Designers. Shin...",
-   "link": "https://gurafiku.tumblr.com/post/178882403776",
-   "date": "2018-10-09",
-   "image": "https://64.media.tumblr.com/ccf7105e47f600aead9ddd90ca9eef09/tumblr_pdls6i67di1qaz1ado1_500.jpg"
-  },
-  {
-   "source": "Spoon & Tamago",
-   "topic": "日本平面設計（英文）",
-   "region": "jp",
-   "title": "Duct-Tape Typographer Shuetsu Sato Honored With Design Award",
-   "link": "https://spoon-tamago.com/duct-tape-typographer-shuetsu-sato-honored-with-design-award/?utm_source=rss&utm_medium=rss&utm_campaign=duct-tape-typographer-shuetsu-sato-honored-with-design-award",
-   "date": "2025-12-21",
-   "image": "https://spoon-tamago.com/wp-content/uploads/2025/12/shuetsu-sato-1.jpg"
+   "title": "Japanese Poster: Kobo Abe - An Irrelevant Death. Yu Miyazaki....",
+   "link": "https://gurafiku.tumblr.com/post/178443162241",
+   "date": "2018-09-25",
+   "image": "https://64.media.tumblr.com/20fe22cd6e0e0e60fd309bcfbd706e04/tumblr_pb16gq35Cw1qaz1ado1_500.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -609,19 +159,10 @@ window.DESIGN_FEED = {
    "source": "Gurafiku",
    "topic": "日本平面設計海報檔案",
    "region": "jp",
-   "title": "Japanese Poster: Kobo Abe - An Irrelevant Death. Yu Miyazaki....",
-   "link": "https://gurafiku.tumblr.com/post/178443162241",
-   "date": "2018-09-25",
-   "image": "https://64.media.tumblr.com/20fe22cd6e0e0e60fd309bcfbd706e04/tumblr_pb16gq35Cw1qaz1ado1_500.jpg"
-  },
-  {
-   "source": "Spoon & Tamago",
-   "topic": "日本平面設計（英文）",
-   "region": "jp",
-   "title": "Family Mart Designed Teary-Eyed Stickers to Combat Food Loss. They Worked So Well Now They’re Giving Them Out for Free",
-   "link": "https://spoon-tamago.com/family-mart-food-loss-stickers/?utm_source=rss&utm_medium=rss&utm_campaign=family-mart-food-loss-stickers",
-   "date": "2025-10-24",
-   "image": "https://spoon-tamago.com/wp-content/uploads/2025/10/family-mart-food-loss-stickers-4.jpeg"
+   "title": "Japanese Poster: Peace - The Earth, belonging to nobody. Shin...",
+   "link": "https://gurafiku.tumblr.com/post/178409741195",
+   "date": "2018-09-24",
+   "image": "https://64.media.tumblr.com/8eddaec20d23a9685e97684ec338c04a/tumblr_pdls0cZJTj1qaz1ado1_500.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -636,46 +177,10 @@ window.DESIGN_FEED = {
    "source": "Gurafiku",
    "topic": "日本平面設計海報檔案",
    "region": "jp",
-   "title": "Japanese Poster: Peace - The Earth, belonging to nobody. Shin...",
-   "link": "https://gurafiku.tumblr.com/post/178409741195",
-   "date": "2018-09-24",
-   "image": "https://64.media.tumblr.com/8eddaec20d23a9685e97684ec338c04a/tumblr_pdls0cZJTj1qaz1ado1_500.jpg"
-  },
-  {
-   "source": "Spoon & Tamago",
-   "topic": "日本平面設計（英文）",
-   "region": "jp",
-   "title": "A Garden on Rails: Mitone Design Transforms Train Car into Monet Museum",
-   "link": "https://spoon-tamago.com/monet-garden-train/?utm_source=rss&utm_medium=rss&utm_campaign=monet-garden-train",
-   "date": "2025-06-30",
-   "image": "https://spoon-tamago.com/wp-content/uploads/2025/06/monet-train-1.jpeg"
-  },
-  {
-   "source": "IDEA Magazine",
-   "topic": "日本平面設計與字體雜誌",
-   "region": "jp",
-   "title": "idea No. 406",
-   "link": "https://www.idea-mag.com/en/idea_magazine/idea-no-406/",
-   "date": "2024-06-05",
-   "image": "https://www.idea-mag.com/wp/wp-content/uploads/2024/06/H1-4-3_kobayashiikki_hb_240524-1.jpg"
-  },
-  {
-   "source": "Gurafiku",
-   "topic": "日本平面設計海報檔案",
-   "region": "jp",
    "title": "Japanese Album Cover: Takashi Nigaki x Ryuichi Yoshida - N/Y....",
    "link": "https://gurafiku.tumblr.com/post/177512966841",
    "date": "2018-08-29",
    "image": "https://64.media.tumblr.com/3e1a0233e6787ebf17e6e414e42fba03/tumblr_pciw2sNYRL1qaz1ado1_500.jpg"
-  },
-  {
-   "source": "Spoon & Tamago",
-   "topic": "日本平面設計（英文）",
-   "region": "jp",
-   "title": "If You’re Looking For Good Coffee (and cute packaging design) in Akita, Head to 08coffee",
-   "link": "https://spoon-tamago.com/08coffee-akita/?utm_source=rss&utm_medium=rss&utm_campaign=08coffee-akita",
-   "date": "2025-06-22",
-   "image": "https://spoon-tamago.com/wp-content/uploads/2025/06/08coffee-akita-1.jpeg"
   },
   {
    "source": "Gurafiku",
