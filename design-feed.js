@@ -1,6 +1,6 @@
 // 由 update_design.py 產生，請勿手動編輯
 window.DESIGN_FEED = {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "items": [
   {
    "source": "IDEA Magazine",
@@ -60,28 +60,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "That Design Thing: How Shrewsbury Got Its First Design Festival",
-   "link": "https://peopleofprint.com/editorial/features/that-design-thing-how-shrewsbury-got-its-first-design-festival/",
-   "date": "2026-12-09",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/That-Design-Thing-71-1920.jpg?resize=1024%2C656&#038;quality=89&#038;ssl=1"
+   "title": "11 Modern Muses: The 2027 Poetry Planner Designed by Architect Alexandra Tiligadi",
+   "link": "https://peopleofprint.com/disciplines/product-design/11-modern-muses-the-2027-poetry-planner-designed-by-architect-alexandra-tiligadi/",
+   "date": "2026-12-10",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/11MMuses2.jpg?resize=819%2C1024&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Mourn",
-   "link": "https://www.slanted.de/mourn/",
-   "date": "2026-12-09",
+   "title": "ADC Digital Conference 2026",
+   "link": "https://www.slanted.de/adc-digital-conference-2026/",
+   "date": "2026-12-10",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "A carabiner drawn from the letter F anchors Founders Future's new identity",
-   "link": "https://mindsparklemag.com/designs/a-carabiner-drawn-from-the-letter-f-anchors-founders-futures-new-identity",
-   "date": "2026-12-09",
-   "image": "https://mindsparklemag.com/storage/media/33886/founders-future-carabiner-logo-blue-rope-brand-identity-anagram-mindsparkle-mag-1.jpg"
+   "title": "Studio Cayelle's identity is drawn from a dialect word for chair",
+   "link": "https://mindsparklemag.com/designs/studio-cayelles-identity-is-drawn-from-a-dialect-word-for-chair",
+   "date": "2026-12-10",
+   "image": "https://mindsparklemag.com/storage/media/34011/studio-cayelle-chair-logo-brand-identity-interior-architecture-mindsparkle-mag.jpg"
   },
   {
    "source": "Typewolf",
@@ -96,28 +96,28 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "DXD Studio’s MAOWOO cat food packaging turns a brand name into a cat face, because cats rule",
-   "link": "https://bpando.org/2026/12/09/welcome-to-the-meowtrix-maowoo-cat-food-packaging/",
-   "date": "2026-12-09",
-   "image": "https://bpando.org/wp-content/uploads/maowoo-cat-food-packaging-dxd-studio-bpo-review-cat-box.jpg"
+   "title": "Studio Bookmark’s identity for Death Valley Nails is a sumptuous exercise in all that’s esoteric and beautiful",
+   "link": "https://bpando.org/2026/12/10/studio-bookmark-death-valley-nails-brand-identity-design/",
+   "date": "2026-12-10",
+   "image": "https://bpando.org/wp-content/uploads/Studio-Bookmark-Death-Valley-nails-brand-identity-design-bpo-review-body-lotion.jpg"
   },
   {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "What happens when you put The Shining in the world of Virtual Insanity? Lisett Ledón’s illustrations might have some answers",
-   "link": "https://www.creativeboom.com/inspiration/what-happens-when-you-put-the-shining-in-the-world-of-virtual-insanity-lisett-ledons-illustrations-might-have-some-answers/",
-   "date": "2026-12-09",
-   "image": "https://media.creativeboom.com/015dcd8b-01d3-4206-b970-f094c6334653/conversions/236254c32a900e83952cb2697898208031e3aaa3-medium.webp"
+   "title": "Manual rebrands The Social Hub, and it’s about time",
+   "link": "https://www.creativeboom.com/news/manuals-rebrand-for-the-social-hub-makes-time-the-main-ingredient/",
+   "date": "2026-12-10",
+   "image": "https://media.creativeboom.com/2289c76c-27b2-4089-af86-d9fb730c75df/conversions/e3563a93cb95c95bc7ec164701d1f82246025ea3-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Book Design: Bedow’s Wraparound Cover for Ha en nice dag",
-   "link": "https://abduzeedo.com/book-design-bedows-wraparound-cover-ha-en-nice-dag/",
-   "date": "2026-12-10",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_mikael-yvesand-www-bedow-se.jpg"
+   "title": "Pawel Achtelik: Coral-Red Grid Web Design on Hover States",
+   "link": "https://abduzeedo.com/pawel-achtelik-coral-red-grid-web-design-hover-states/",
+   "date": "2026-12-11",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_pawel-achtelik-hover-states.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -177,28 +177,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Building Luke Skywalker Out of Magic: The Gathering Cards",
-   "link": "https://peopleofprint.com/editorial/features/building-luke-skywalker-out-of-magic-the-gathering-cards/",
-   "date": "2026-12-09",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/StarWarsMTG1.png?resize=1024%2C557&#038;quality=80&#038;ssl=1"
+   "title": "The Philosophy of Time Travel: Richard Kelly Prints the Book From Donnie Darko",
+   "link": "https://peopleofprint.com/publishing/the-philosophy-of-time-travel-richard-kelly-prints-the-book-from-donnie-darko/",
+   "date": "2026-12-10",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/952243572_17994018630084314_7351651970856985422_n.jpeg?resize=768%2C1024&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "FEAR OF FRICTION",
-   "link": "https://www.slanted.de/fear-of-friction/",
-   "date": "2026-12-08",
+   "title": "Mourn",
+   "link": "https://www.slanted.de/mourn/",
+   "date": "2026-12-09",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Grilli Type",
-   "link": "https://mindsparklemag.com/website/grilli-type",
-   "date": "2026-12-09",
-   "image": "https://mindsparklemag.com/storage/media/33984/grilli-type-swiss-type-foundry-website-grand-opening-homepage-mindsparkle-mag-1.jpg"
+   "title": "brik.space",
+   "link": "https://mindsparklemag.com/website/brikspace",
+   "date": "2026-12-10",
+   "image": "https://mindsparklemag.com/storage/media/33960/brik-space-ai-design-tool-builder-website-hero-web-design-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -213,28 +213,28 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "Auge’s new identity for smash burger chain Burgez is brash, bro-ish, and blingy – that’s why it’s brilliant",
-   "link": "https://bpando.org/2026/12/08/auge-smash-burger-burgez-brand-identity/",
-   "date": "2026-12-08",
-   "image": "https://bpando.org/wp-content/uploads/burgez-auge-branding-identity-design-bpo-review-art-direction-photography.jpeg"
+   "title": "DXD Studio’s MAOWOO cat food packaging turns a brand name into a cat face, because cats rule",
+   "link": "https://bpando.org/2026/12/09/welcome-to-the-meowtrix-maowoo-cat-food-packaging/",
+   "date": "2026-12-09",
+   "image": "https://bpando.org/wp-content/uploads/maowoo-cat-food-packaging-dxd-studio-bpo-review-cat-box.jpg"
   },
   {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "New York Philharmonic swaps its tilted monogram for a brand that belongs to the street",
-   "link": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/",
-   "date": "2026-12-09",
-   "image": "https://media.creativeboom.com/dc195c9f-d2da-4b74-92e8-f05e02014dfd/conversions/349479705c9557965310ae73c24d52eb0f900a84-medium.webp"
+   "title": "Maev’s holiday campaign gives dogs a proper seat at the table",
+   "link": "https://www.creativeboom.com/news/maevs-holiday-campaign-gives-dogs-a-proper-seat-at-the-table/",
+   "date": "2026-12-10",
+   "image": "https://media.creativeboom.com/59628c5a-0f19-40e8-ac47-88c19282ed39/conversions/00c95b5e831f4ef64e7e5903f693d8b354d70d18-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Pentagram’s Radial Taxonomy Web Design for Climate Tech Map",
-   "link": "https://abduzeedo.com/pentagrams-radial-taxonomy-web-design-climate-tech-map/",
-   "date": "2026-12-09",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_climate-tech-map-pentagram.jpg"
+   "title": "YellowCyan’s Packaging Design for ANGELCODE Fragrances",
+   "link": "https://abduzeedo.com/yellowcyans-packaging-design-angelcode-fragrances/",
+   "date": "2026-12-10",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_angelcode-fragrances-yellowcyan.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -294,28 +294,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Printing on Glass: Shani McLane and the World Inside a Seed",
-   "link": "https://peopleofprint.com/printmaking/screen-printing/printing-on-glass-shani-mclane-and-the-world-inside-a-seed/",
-   "date": "2026-12-08",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/ShaniGlass5.jpeg?resize=685%2C1024&#038;quality=89&#038;ssl=1"
+   "title": "That Design Thing: How Shrewsbury Got Its First Design Festival",
+   "link": "https://peopleofprint.com/editorial/features/that-design-thing-how-shrewsbury-got-its-first-design-festival/",
+   "date": "2026-12-09",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/That-Design-Thing-71-1920.jpg?resize=1024%2C656&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "MONOFORM",
-   "link": "https://www.slanted.de/monoform/",
-   "date": "2026-12-07",
+   "title": "FEAR OF FRICTION",
+   "link": "https://www.slanted.de/fear-of-friction/",
+   "date": "2026-12-08",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Pangea Mono gives the typewriter grid two optical sizes",
-   "link": "https://mindsparklemag.com/designs/pangea-mono-gives-the-typewriter-grid-two-optical-sizes",
-   "date": "2026-12-08",
-   "image": "https://mindsparklemag.com/storage/media/33677/pangea-mono-monospaced-typeface-cover-fontwerk-type-design-mindsparkle-mag-1.jpg"
+   "title": "Purist Honey bottles raw Texas honey like a fine fragrance",
+   "link": "https://mindsparklemag.com/designs/purist-honey-bottles-raw-texas-honey-like-a-fine-fragrance",
+   "date": "2026-12-10",
+   "image": "https://mindsparklemag.com/storage/media/33636/purist-honey-raw-texas-honey-packaging-brand-identity-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -330,28 +330,28 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "What’s new on BP&O: studios, guides, typefaces and more",
-   "link": "https://bpando.org/2026/12/07/whats-new-on-bpo-studios-guides-typefaces-and-more/",
-   "date": "2026-12-07",
-   "image": "https://bpando.org/wp-content/uploads/bpando-whats-new-on-bpando.jpg"
+   "title": "Auge’s new identity for smash burger chain Burgez is brash, bro-ish, and blingy – that’s why it’s brilliant",
+   "link": "https://bpando.org/2026/12/08/auge-smash-burger-burgez-brand-identity/",
+   "date": "2026-12-08",
+   "image": "https://bpando.org/wp-content/uploads/burgez-auge-branding-identity-design-bpo-review-art-direction-photography.jpeg"
   },
   {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "Schwartz swaps the fairytale gingerbread house for a very British street",
-   "link": "https://www.creativeboom.com/news/schwartz-swaps-the-fairytale-gingerbread-house-for-a-very-british-street/",
-   "date": "2026-12-09",
-   "image": "https://media.creativeboom.com/2a871002-8c6e-4702-94bf-72c6b64c06d9/conversions/e9a10781d8bf6d34d9f945b7e445ce71191dd80b-medium.webp"
+   "title": "Noah Gualtieri turns lunch breaks, backyard parties and everyday oddities into intricate drawings",
+   "link": "https://www.creativeboom.com/inspiration/noah-gualtieri-turns-lunch-breaks-backyard-parties-and-everyday-oddities-into-intricate-drawings/",
+   "date": "2026-12-10",
+   "image": "https://media.creativeboom.com/191e8226-8944-4a26-b1c6-5fa853b2ef88/conversions/c8bcae8b72976c3f624f2807656e17232ad08ba9-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Exhibition: Creative Growth Holiday Show & Shop 2026",
-   "link": "https://abduzeedo.com/exhibition-creative-growth-holiday-show-shop-2026/",
-   "date": "2026-12-09",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_holiday-show-shop-creativegrowth-org_1.jpg"
+   "title": "Pentagram’s Retail Packaging Design for Royal Collection Trust",
+   "link": "https://abduzeedo.com/pentagrams-retail-packaging-design-royal-collection-trust/",
+   "date": "2026-12-10",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_royal-collection-trust-pentagram.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -411,28 +411,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "People of print’s top 2027 Calendars From Independent Designers and Creatives",
-   "link": "https://peopleofprint.com/editorial/features/people-of-prints-top-2027-calendars-from-independent-designers-and-creatives/",
-   "date": "2026-12-08",
-   "image": "https://peopleofprint.com/wp-content/uploads/2026/12/c64ea0fbea8517b5c3918dec85bdcee8_original.avif"
+   "title": "Building Luke Skywalker Out of Magic: The Gathering Cards",
+   "link": "https://peopleofprint.com/editorial/features/building-luke-skywalker-out-of-magic-the-gathering-cards/",
+   "date": "2026-12-09",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/StarWarsMTG1.png?resize=1024%2C557&#038;quality=80&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "The Elements of Brand Design",
-   "link": "https://www.slanted.de/the-elements-of-brand-design/",
-   "date": "2026-12-05",
+   "title": "MONOFORM",
+   "link": "https://www.slanted.de/monoform/",
+   "date": "2026-12-07",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "DISC™ Archive",
-   "link": "https://mindsparklemag.com/website/disc-archive",
-   "date": "2026-12-08",
-   "image": "https://mindsparklemag.com/storage/media/33915/disc-archive-interactive-webgl-3d-cd-jewel-case-website-mindsparkle-mag-1.jpg"
+   "title": "A carabiner drawn from the letter F anchors Founders Future's new identity",
+   "link": "https://mindsparklemag.com/designs/a-carabiner-drawn-from-the-letter-f-anchors-founders-futures-new-identity",
+   "date": "2026-12-09",
+   "image": "https://mindsparklemag.com/storage/media/33886/founders-future-carabiner-logo-blue-rope-brand-identity-anagram-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -447,28 +447,28 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "Saint Urbain’s identity for Masani Pizza is unashamedly retro and unapologetically pilfered – and is all the more brilliant because of it",
-   "link": "https://bpando.org/2026/12/03/masani-pizza-new-york-saint-urbain-retro-design/",
-   "date": "2026-12-03",
-   "image": "https://bpando.org/wp-content/uploads/madani-pizza-saint-urbain-brand-identity-design-bpo-review-wordmark.jpeg"
+   "title": "What’s new on BP&O: studios, guides, typefaces and more",
+   "link": "https://bpando.org/2026/12/07/whats-new-on-bpo-studios-guides-typefaces-and-more/",
+   "date": "2026-12-07",
+   "image": "https://bpando.org/wp-content/uploads/bpando-whats-new-on-bpando.jpg"
   },
   {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "Why are people shaping their beards like the Heinz logo?",
-   "link": "https://www.creativeboom.com/news/why-are-brazilians-wearing-beards-inspired-by-the-heinz-logo/",
+   "title": "What happens when you put The Shining in the world of Virtual Insanity? Lisett Ledón’s illustrations might have some answers",
+   "link": "https://www.creativeboom.com/inspiration/what-happens-when-you-put-the-shining-in-the-world-of-virtual-insanity-lisett-ledons-illustrations-might-have-some-answers/",
    "date": "2026-12-09",
-   "image": "https://media.creativeboom.com/49f0020f-d9e8-4db5-9205-04f64c690ab1/conversions/348e4f816962f32c8fa9bc052737234ef58a914e-medium.webp"
+   "image": "https://media.creativeboom.com/015dcd8b-01d3-4206-b970-f094c6334653/conversions/236254c32a900e83952cb2697898208031e3aaa3-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "SurrealScapes: Anti-Greenwashing Brand Identity by Mude",
-   "link": "https://abduzeedo.com/surrealscapes-anti-greenwashing-brand-identity-mude/",
-   "date": "2026-12-09",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_mude-s-identity-surrealscapes-made-tribe-plant-brand-identity.jpg"
+   "title": "DEMO 2025: Kinetic Motion Brand Identity by Studio Dumbar",
+   "link": "https://abduzeedo.com/demo-2025-kinetic-motion-brand-identity-studio-dumbar/",
+   "date": "2026-12-10",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_demo-2025-studiodumbar-com.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -528,28 +528,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "James Cropper turns The Glenrothes Estate into a sculptural moulded fibre wrap",
-   "link": "https://peopleofprint.com/disciplines/product-design/james-cropper-turns-the-glenrothes-estate-into-a-sculptural-moulded-fibre-wrap/",
+   "title": "Printing on Glass: Shani McLane and the World Inside a Seed",
+   "link": "https://peopleofprint.com/printmaking/screen-printing/printing-on-glass-shani-mclane-and-the-world-inside-a-seed/",
    "date": "2026-12-08",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/JCP-169-The-Glenrothes-_4-800x1200-1.jpg?resize=683%2C1024&#038;quality=89&#038;ssl=1"
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/ShaniGlass5.jpeg?resize=685%2C1024&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Vasavi Bubna Translates the Ozone Hole Into Variable Typography",
-   "link": "https://www.slanted.de/vasavi-bubna-translates-the-ozone-hole-into-variable-typography/",
-   "date": "2026-12-04",
+   "title": "The Elements of Brand Design",
+   "link": "https://www.slanted.de/the-elements-of-brand-design/",
+   "date": "2026-12-05",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Two capsules steer animation studio Hornet from dreamy to design-forward",
-   "link": "https://mindsparklemag.com/designs/two-capsules-steer-animation-studio-hornet-from-dreamy-to-design-forward",
-   "date": "2026-12-07",
-   "image": "https://mindsparklemag.com/storage/media/33876/hornet-animation-studio-capsule-logo-construction-grid-visual-identity-refresh-mindsparkle-mag-1.jpg"
+   "title": "Grilli Type",
+   "link": "https://mindsparklemag.com/website/grilli-type",
+   "date": "2026-12-09",
+   "image": "https://mindsparklemag.com/storage/media/33984/grilli-type-swiss-type-foundry-website-grand-opening-homepage-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -564,28 +564,28 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "Smörgåsbord’s LOT61 rebrand finds a coffee roaster’s identity in Amsterdam’s brickwork",
-   "link": "https://bpando.org/2026/12/02/roots-before-rockets-lot61-coffee-packaging/",
-   "date": "2026-12-02",
-   "image": "https://bpando.org/wp-content/uploads/lot61-smorgasbord-bpo-review-01.jpg"
+   "title": "Saint Urbain’s identity for Masani Pizza is unashamedly retro and unapologetically pilfered – and is all the more brilliant because of it",
+   "link": "https://bpando.org/2026/12/03/masani-pizza-new-york-saint-urbain-retro-design/",
+   "date": "2026-12-03",
+   "image": "https://bpando.org/wp-content/uploads/madani-pizza-saint-urbain-brand-identity-design-bpo-review-wordmark.jpeg"
   },
   {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "Bug funerals, anime eyes and traditional Korean paper: step inside Hyeon O’s tender painted worlds",
-   "link": "https://www.creativeboom.com/inspiration/bug-funerals-anime-eyes-and-traditional-korean-paper-step-inside-hyeon-os-tender-painted-worlds/",
-   "date": "2026-12-08",
-   "image": "https://media.creativeboom.com/0f180277-3ee2-407d-afca-2d0809ae2443/conversions/c2081f983c47b777be90f22af4e40485800ec8ec-medium.webp"
+   "title": "New York Philharmonic swaps its tilted monogram for a brand that belongs to the street",
+   "link": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/",
+   "date": "2026-12-09",
+   "image": "https://media.creativeboom.com/dc195c9f-d2da-4b74-92e8-f05e02014dfd/conversions/349479705c9557965310ae73c24d52eb0f900a84-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Typography: Zetafonts Marks 25 Years with David Carson",
-   "link": "https://abduzeedo.com/typography-zetafonts-marks-25-years-david-carson/",
-   "date": "2026-12-09",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_zetafonts-25-years-david-carson.jpg"
+   "title": "Loopixel: Pixel Art Animation & AI Sprite Sheet Generator",
+   "link": "https://abduzeedo.com/loopixel-pixel-art-animation-ai-sprite-sheet-generator/",
+   "date": "2026-12-10",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_ai-sprite-sheet-generator-pixel-art-animation-loopixel.jpg"
   },
   {
    "source": "IDEA Magazine",
