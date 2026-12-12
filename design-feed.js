@@ -1,6 +1,6 @@
 // 由 update_design.py 產生，請勿手動編輯
 window.DESIGN_FEED = {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "items": [
   {
    "source": "IDEA Magazine",
@@ -69,19 +69,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "ADC Digital Conference 2026",
-   "link": "https://www.slanted.de/adc-digital-conference-2026/",
-   "date": "2026-12-10",
+   "title": "Essenherb",
+   "link": "https://www.slanted.de/essenherb/",
+   "date": "2026-12-11",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Studio Cayelle's identity is drawn from a dialect word for chair",
-   "link": "https://mindsparklemag.com/designs/studio-cayelles-identity-is-drawn-from-a-dialect-word-for-chair",
-   "date": "2026-12-10",
-   "image": "https://mindsparklemag.com/storage/media/34011/studio-cayelle-chair-logo-brand-identity-interior-architecture-mindsparkle-mag.jpg"
+   "title": "CDG Express",
+   "link": "https://mindsparklemag.com/website/cdg-express",
+   "date": "2026-12-11",
+   "image": "https://mindsparklemag.com/storage/media/33969/cdg-express-hand-painted-brand-guidelines-website-bruno-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -114,10 +114,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Pawel Achtelik: Coral-Red Grid Web Design on Hover States",
-   "link": "https://abduzeedo.com/pawel-achtelik-coral-red-grid-web-design-hover-states/",
+   "title": "Graphic Design: Studio Vacarme's Lettering & Celestial Worlds",
+   "link": "https://abduzeedo.com/graphic-design-studio-vacarmes-lettering-celestial-worlds/",
    "date": "2026-12-11",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_pawel-achtelik-hover-states.jpg"
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_poster-kiss-studio-vacarme-has-flirtatious-approach-it-s-nice-that.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -186,19 +186,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Mourn",
-   "link": "https://www.slanted.de/mourn/",
-   "date": "2026-12-09",
+   "title": "ADC Digital Conference 2026",
+   "link": "https://www.slanted.de/adc-digital-conference-2026/",
+   "date": "2026-12-10",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "brik.space",
-   "link": "https://mindsparklemag.com/website/brikspace",
+   "title": "Studio Cayelle's identity is drawn from a dialect word for chair",
+   "link": "https://mindsparklemag.com/designs/studio-cayelles-identity-is-drawn-from-a-dialect-word-for-chair",
    "date": "2026-12-10",
-   "image": "https://mindsparklemag.com/storage/media/33960/brik-space-ai-design-tool-builder-website-hero-web-design-mindsparkle-mag-1.jpg"
+   "image": "https://mindsparklemag.com/storage/media/34011/studio-cayelle-chair-logo-brand-identity-interior-architecture-mindsparkle-mag.jpg"
   },
   {
    "source": "Typewolf",
@@ -231,10 +231,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "YellowCyan’s Packaging Design for ANGELCODE Fragrances",
-   "link": "https://abduzeedo.com/yellowcyans-packaging-design-angelcode-fragrances/",
-   "date": "2026-12-10",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_angelcode-fragrances-yellowcyan.jpg"
+   "title": "SKINN Unveils the Aquafin Brand Identity",
+   "link": "https://abduzeedo.com/skinn-unveils-aquafin-brand-identity/",
+   "date": "2026-12-11",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_1600_93.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -303,19 +303,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "FEAR OF FRICTION",
-   "link": "https://www.slanted.de/fear-of-friction/",
-   "date": "2026-12-08",
+   "title": "Mourn",
+   "link": "https://www.slanted.de/mourn/",
+   "date": "2026-12-09",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Purist Honey bottles raw Texas honey like a fine fragrance",
-   "link": "https://mindsparklemag.com/designs/purist-honey-bottles-raw-texas-honey-like-a-fine-fragrance",
+   "title": "brik.space",
+   "link": "https://mindsparklemag.com/website/brikspace",
    "date": "2026-12-10",
-   "image": "https://mindsparklemag.com/storage/media/33636/purist-honey-raw-texas-honey-packaging-brand-identity-mindsparkle-mag-1.jpg"
+   "image": "https://mindsparklemag.com/storage/media/33960/brik-space-ai-design-tool-builder-website-hero-web-design-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -348,10 +348,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Pentagram’s Retail Packaging Design for Royal Collection Trust",
-   "link": "https://abduzeedo.com/pentagrams-retail-packaging-design-royal-collection-trust/",
-   "date": "2026-12-10",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_royal-collection-trust-pentagram.jpg"
+   "title": "Editorial Design: Pentagram’s Fluoro-Orange Circular 22",
+   "link": "https://abduzeedo.com/editorial-design-pentagrams-fluoro-orange-circular-22/",
+   "date": "2026-12-11",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_circular-22-pentagram.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -420,19 +420,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "MONOFORM",
-   "link": "https://www.slanted.de/monoform/",
-   "date": "2026-12-07",
+   "title": "FEAR OF FRICTION",
+   "link": "https://www.slanted.de/fear-of-friction/",
+   "date": "2026-12-08",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "A carabiner drawn from the letter F anchors Founders Future's new identity",
-   "link": "https://mindsparklemag.com/designs/a-carabiner-drawn-from-the-letter-f-anchors-founders-futures-new-identity",
-   "date": "2026-12-09",
-   "image": "https://mindsparklemag.com/storage/media/33886/founders-future-carabiner-logo-blue-rope-brand-identity-anagram-mindsparkle-mag-1.jpg"
+   "title": "Purist Honey bottles raw Texas honey like a fine fragrance",
+   "link": "https://mindsparklemag.com/designs/purist-honey-bottles-raw-texas-honey-like-a-fine-fragrance",
+   "date": "2026-12-10",
+   "image": "https://mindsparklemag.com/storage/media/33636/purist-honey-raw-texas-honey-packaging-brand-identity-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -465,10 +465,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "DEMO 2025: Kinetic Motion Brand Identity by Studio Dumbar",
-   "link": "https://abduzeedo.com/demo-2025-kinetic-motion-brand-identity-studio-dumbar/",
-   "date": "2026-12-10",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_demo-2025-studiodumbar-com.jpg"
+   "title": "Pawel Achtelik: Coral-Red Grid Web Design on Hover States",
+   "link": "https://abduzeedo.com/pawel-achtelik-coral-red-grid-web-design-hover-states/",
+   "date": "2026-12-11",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_pawel-achtelik-hover-states.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -537,19 +537,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "The Elements of Brand Design",
-   "link": "https://www.slanted.de/the-elements-of-brand-design/",
-   "date": "2026-12-05",
+   "title": "MONOFORM",
+   "link": "https://www.slanted.de/monoform/",
+   "date": "2026-12-07",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Grilli Type",
-   "link": "https://mindsparklemag.com/website/grilli-type",
+   "title": "A carabiner drawn from the letter F anchors Founders Future's new identity",
+   "link": "https://mindsparklemag.com/designs/a-carabiner-drawn-from-the-letter-f-anchors-founders-futures-new-identity",
    "date": "2026-12-09",
-   "image": "https://mindsparklemag.com/storage/media/33984/grilli-type-swiss-type-foundry-website-grand-opening-homepage-mindsparkle-mag-1.jpg"
+   "image": "https://mindsparklemag.com/storage/media/33886/founders-future-carabiner-logo-blue-rope-brand-identity-anagram-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -582,10 +582,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Loopixel: Pixel Art Animation & AI Sprite Sheet Generator",
-   "link": "https://abduzeedo.com/loopixel-pixel-art-animation-ai-sprite-sheet-generator/",
+   "title": "YellowCyan’s Packaging Design for ANGELCODE Fragrances",
+   "link": "https://abduzeedo.com/yellowcyans-packaging-design-angelcode-fragrances/",
    "date": "2026-12-10",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_ai-sprite-sheet-generator-pixel-art-animation-loopixel.jpg"
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_angelcode-fragrances-yellowcyan.jpg"
   },
   {
    "source": "IDEA Magazine",
