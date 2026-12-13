@@ -1,6 +1,6 @@
 // 由 update_design.py 產生，請勿手動編輯
 window.DESIGN_FEED = {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "items": [
   {
    "source": "IDEA Magazine",
@@ -114,10 +114,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Graphic Design: Studio Vacarme's Lettering & Celestial Worlds",
-   "link": "https://abduzeedo.com/graphic-design-studio-vacarmes-lettering-celestial-worlds/",
-   "date": "2026-12-11",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_poster-kiss-studio-vacarme-has-flirtatious-approach-it-s-nice-that.jpg"
+   "title": "Serena Congiu: Editorial Scale-Scroll Web Design on Hover States",
+   "link": "https://abduzeedo.com/serena-congiu-editorial-scale-scroll-web-design-hover-states/",
+   "date": "2026-12-12",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_serena-congiu-hover-states.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -231,10 +231,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "SKINN Unveils the Aquafin Brand Identity",
-   "link": "https://abduzeedo.com/skinn-unveils-aquafin-brand-identity/",
-   "date": "2026-12-11",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_1600_93.jpg"
+   "title": "Graphic Design: Slightly Choppy's Handmade Holiday Flags",
+   "link": "https://abduzeedo.com/graphic-design-slightly-choppys-handmade-holiday-flags/",
+   "date": "2026-12-12",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_hand-slightly-choppy_0.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -348,10 +348,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Editorial Design: Pentagram’s Fluoro-Orange Circular 22",
-   "link": "https://abduzeedo.com/editorial-design-pentagrams-fluoro-orange-circular-22/",
-   "date": "2026-12-11",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_circular-22-pentagram.jpg"
+   "title": "120ft: Modular Robotic Factory Brand Identity by Bedow",
+   "link": "https://abduzeedo.com/120ft-modular-robotic-factory-brand-identity-bedow/",
+   "date": "2026-12-12",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_120ft-strategy-design-www-bedow-se.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -465,10 +465,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Pawel Achtelik: Coral-Red Grid Web Design on Hover States",
-   "link": "https://abduzeedo.com/pawel-achtelik-coral-red-grid-web-design-hover-states/",
-   "date": "2026-12-11",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_pawel-achtelik-hover-states.jpg"
+   "title": "era Brand Identity Is a Five-Dot Hand Mark by Cotton",
+   "link": "https://abduzeedo.com/era-brand-identity-five-dot-hand-mark-cotton/",
+   "date": "2026-12-12",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/era-hero-1600.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -582,10 +582,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "YellowCyan’s Packaging Design for ANGELCODE Fragrances",
-   "link": "https://abduzeedo.com/yellowcyans-packaging-design-angelcode-fragrances/",
-   "date": "2026-12-10",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_angelcode-fragrances-yellowcyan.jpg"
+   "title": "Typography: Pentagram's Humanist Brand Typeface for SMCC",
+   "link": "https://abduzeedo.com/typography-pentagrams-humanist-brand-typeface-smcc/",
+   "date": "2026-12-12",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_smcc-pentagram.jpg"
   },
   {
    "source": "IDEA Magazine",
