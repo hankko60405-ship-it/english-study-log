@@ -1,6 +1,6 @@
 // 由 update_design.py 產生，請勿手動編輯
 window.DESIGN_FEED = {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "items": [
   {
    "source": "IDEA Magazine",
@@ -60,10 +60,10 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "11 Modern Muses: The 2027 Poetry Planner Designed by Architect Alexandra Tiligadi",
-   "link": "https://peopleofprint.com/disciplines/product-design/11-modern-muses-the-2027-poetry-planner-designed-by-architect-alexandra-tiligadi/",
-   "date": "2026-12-10",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/11MMuses2.jpg?resize=819%2C1024&#038;quality=89&#038;ssl=1"
+   "title": "Every Logo Rebrand, Sourced and Credited",
+   "link": "https://peopleofprint.com/editorial/features/every-logo-rebrand-sourced-and-credited/",
+   "date": "2026-12-14",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-03.25.28.png?resize=1024%2C649&#038;quality=80&#038;ssl=1"
   },
   {
    "source": "Slanted",
@@ -114,10 +114,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Serena Congiu: Editorial Scale-Scroll Web Design on Hover States",
-   "link": "https://abduzeedo.com/serena-congiu-editorial-scale-scroll-web-design-hover-states/",
-   "date": "2026-12-12",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_serena-congiu-hover-states.jpg"
+   "title": "Branding: Heisman Brand Identity by Sibling Rivalry",
+   "link": "https://abduzeedo.com/branding-heisman-brand-identity-sibling-rivalry/",
+   "date": "2026-12-13",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/heisman-hero-1600.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -177,10 +177,10 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "The Philosophy of Time Travel: Richard Kelly Prints the Book From Donnie Darko",
-   "link": "https://peopleofprint.com/publishing/the-philosophy-of-time-travel-richard-kelly-prints-the-book-from-donnie-darko/",
+   "title": "11 Modern Muses: The 2027 Poetry Planner Designed by Architect Alexandra Tiligadi",
+   "link": "https://peopleofprint.com/disciplines/product-design/11-modern-muses-the-2027-poetry-planner-designed-by-architect-alexandra-tiligadi/",
    "date": "2026-12-10",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/952243572_17994018630084314_7351651970856985422_n.jpeg?resize=768%2C1024&#038;quality=89&#038;ssl=1"
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/11MMuses2.jpg?resize=819%2C1024&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
@@ -231,10 +231,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Graphic Design: Slightly Choppy's Handmade Holiday Flags",
-   "link": "https://abduzeedo.com/graphic-design-slightly-choppys-handmade-holiday-flags/",
-   "date": "2026-12-12",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_hand-slightly-choppy_0.jpg"
+   "title": "Best of the Week: Royal Copenhagen, Ledger Stax, and NY Phil",
+   "link": "https://abduzeedo.com/best-week-royal-copenhagen-ledger-stax-and-ny-phil/",
+   "date": "2026-12-13",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_best-of-week-2026-W50.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -294,10 +294,10 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "That Design Thing: How Shrewsbury Got Its First Design Festival",
-   "link": "https://peopleofprint.com/editorial/features/that-design-thing-how-shrewsbury-got-its-first-design-festival/",
-   "date": "2026-12-09",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/That-Design-Thing-71-1920.jpg?resize=1024%2C656&#038;quality=89&#038;ssl=1"
+   "title": "The Philosophy of Time Travel: Richard Kelly Prints the Book From Donnie Darko",
+   "link": "https://peopleofprint.com/publishing/the-philosophy-of-time-travel-richard-kelly-prints-the-book-from-donnie-darko/",
+   "date": "2026-12-10",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/952243572_17994018630084314_7351651970856985422_n.jpeg?resize=768%2C1024&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
@@ -348,10 +348,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "120ft: Modular Robotic Factory Brand Identity by Bedow",
-   "link": "https://abduzeedo.com/120ft-modular-robotic-factory-brand-identity-bedow/",
-   "date": "2026-12-12",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_120ft-strategy-design-www-bedow-se.jpg"
+   "title": "Book Design: Pentagram's Archival Monograph for Anna Sui",
+   "link": "https://abduzeedo.com/book-design-pentagrams-archival-monograph-anna-sui/",
+   "date": "2026-12-13",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_nineties-x-anna-sui-pentagram.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -411,10 +411,10 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Building Luke Skywalker Out of Magic: The Gathering Cards",
-   "link": "https://peopleofprint.com/editorial/features/building-luke-skywalker-out-of-magic-the-gathering-cards/",
+   "title": "That Design Thing: How Shrewsbury Got Its First Design Festival",
+   "link": "https://peopleofprint.com/editorial/features/that-design-thing-how-shrewsbury-got-its-first-design-festival/",
    "date": "2026-12-09",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/StarWarsMTG1.png?resize=1024%2C557&#038;quality=80&#038;ssl=1"
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/That-Design-Thing-71-1920.jpg?resize=1024%2C656&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
@@ -465,10 +465,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "era Brand Identity Is a Five-Dot Hand Mark by Cotton",
-   "link": "https://abduzeedo.com/era-brand-identity-five-dot-hand-mark-cotton/",
+   "title": "Serena Congiu: Editorial Scale-Scroll Web Design on Hover States",
+   "link": "https://abduzeedo.com/serena-congiu-editorial-scale-scroll-web-design-hover-states/",
    "date": "2026-12-12",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/era-hero-1600.jpg"
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_serena-congiu-hover-states.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -528,10 +528,10 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Printing on Glass: Shani McLane and the World Inside a Seed",
-   "link": "https://peopleofprint.com/printmaking/screen-printing/printing-on-glass-shani-mclane-and-the-world-inside-a-seed/",
-   "date": "2026-12-08",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/ShaniGlass5.jpeg?resize=685%2C1024&#038;quality=89&#038;ssl=1"
+   "title": "Building Luke Skywalker Out of Magic: The Gathering Cards",
+   "link": "https://peopleofprint.com/editorial/features/building-luke-skywalker-out-of-magic-the-gathering-cards/",
+   "date": "2026-12-09",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/StarWarsMTG1.png?resize=1024%2C557&#038;quality=80&#038;ssl=1"
   },
   {
    "source": "Slanted",
@@ -582,10 +582,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Typography: Pentagram's Humanist Brand Typeface for SMCC",
-   "link": "https://abduzeedo.com/typography-pentagrams-humanist-brand-typeface-smcc/",
+   "title": "Graphic Design: Slightly Choppy's Handmade Holiday Flags",
+   "link": "https://abduzeedo.com/graphic-design-slightly-choppys-handmade-holiday-flags/",
    "date": "2026-12-12",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_smcc-pentagram.jpg"
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_hand-slightly-choppy_0.jpg"
   },
   {
    "source": "IDEA Magazine",
