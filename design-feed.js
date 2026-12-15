@@ -1,6 +1,6 @@
 // 由 update_design.py 產生，請勿手動編輯
 window.DESIGN_FEED = {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": [
   {
    "source": "IDEA Magazine",
@@ -69,9 +69,9 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Essenherb",
-   "link": "https://www.slanted.de/essenherb/",
-   "date": "2026-12-11",
+   "title": "Bitcoin Typefaces",
+   "link": "https://www.slanted.de/bitcoin-typefaces/",
+   "date": "2026-12-14",
    "image": ""
   },
   {
@@ -105,19 +105,19 @@ window.DESIGN_FEED = {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "Manual rebrands The Social Hub, and it’s about time",
-   "link": "https://www.creativeboom.com/news/manuals-rebrand-for-the-social-hub-makes-time-the-main-ingredient/",
-   "date": "2026-12-10",
-   "image": "https://media.creativeboom.com/2289c76c-27b2-4089-af86-d9fb730c75df/conversions/e3563a93cb95c95bc7ec164701d1f82246025ea3-medium.webp"
+   "title": "Booms & Shakes: 2026 wrapped – a year of consolidation and a fresh focus on craft",
+   "link": "https://www.creativeboom.com/news/booms-shakes-2026-wrapped-from-industry-consolidation-to-a-new-focus-on-craft/",
+   "date": "2026-12-14",
+   "image": "https://media.creativeboom.com/9f71a22e-0bd7-44e0-a3dc-35265a52e5e8/conversions/26981c424c85b29c9b931f5465f8e4d96480fe61-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Branding: Heisman Brand Identity by Sibling Rivalry",
-   "link": "https://abduzeedo.com/branding-heisman-brand-identity-sibling-rivalry/",
-   "date": "2026-12-13",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/heisman-hero-1600.jpg"
+   "title": "Maowoo: Playful Cat Food Packaging Design by DXD Studio",
+   "link": "https://abduzeedo.com/maowoo-playful-cat-food-packaging-design-dxd-studio/",
+   "date": "2026-12-14",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_welcome-meowtrix-lisa-cain-maowoo-s-cat-dxd-studio.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -186,9 +186,9 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "ADC Digital Conference 2026",
-   "link": "https://www.slanted.de/adc-digital-conference-2026/",
-   "date": "2026-12-10",
+   "title": "Essenherb",
+   "link": "https://www.slanted.de/essenherb/",
+   "date": "2026-12-11",
    "image": ""
   },
   {
@@ -222,19 +222,19 @@ window.DESIGN_FEED = {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "Maev’s holiday campaign gives dogs a proper seat at the table",
-   "link": "https://www.creativeboom.com/news/maevs-holiday-campaign-gives-dogs-a-proper-seat-at-the-table/",
-   "date": "2026-12-10",
-   "image": "https://media.creativeboom.com/59628c5a-0f19-40e8-ac47-88c19282ed39/conversions/00c95b5e831f4ef64e7e5903f693d8b354d70d18-medium.webp"
+   "title": "Lucas Dorado’s visual world for Racquet Magazine is full of beauty, mystery and nostalgia",
+   "link": "https://www.creativeboom.com/inspiration/lucas-dorados-visual-world-for-racquet-magazine-is-full-of-beauty-mystery-and-nostalgia/",
+   "date": "2026-12-14",
+   "image": "https://media.creativeboom.com/d7e8e48d-9912-4cd2-9c2c-34fb5f26b137/conversions/ec6fa8dfebc795548e7f5961327e423c11817209-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Best of the Week: Royal Copenhagen, Ledger Stax, and NY Phil",
-   "link": "https://abduzeedo.com/best-week-royal-copenhagen-ledger-stax-and-ny-phil/",
-   "date": "2026-12-13",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_best-of-week-2026-W50.jpg"
+   "title": "Typography: Klim Type Foundry Recasts Fell Types in Signifier",
+   "link": "https://abduzeedo.com/typography-klim-type-foundry-recasts-fell-types-signifier/",
+   "date": "2026-12-14",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_klim-type-foundry-signifier-design-information-klim-co-nz.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -303,9 +303,9 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Mourn",
-   "link": "https://www.slanted.de/mourn/",
-   "date": "2026-12-09",
+   "title": "ADC Digital Conference 2026",
+   "link": "https://www.slanted.de/adc-digital-conference-2026/",
+   "date": "2026-12-10",
    "image": ""
   },
   {
@@ -339,19 +339,19 @@ window.DESIGN_FEED = {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "Noah Gualtieri turns lunch breaks, backyard parties and everyday oddities into intricate drawings",
-   "link": "https://www.creativeboom.com/inspiration/noah-gualtieri-turns-lunch-breaks-backyard-parties-and-everyday-oddities-into-intricate-drawings/",
-   "date": "2026-12-10",
-   "image": "https://media.creativeboom.com/191e8226-8944-4a26-b1c6-5fa853b2ef88/conversions/c8bcae8b72976c3f624f2807656e17232ad08ba9-medium.webp"
+   "title": "Ellen Hanson stretches, twists and distorts fabric to make paintings that mess with your head",
+   "link": "https://www.creativeboom.com/inspiration/ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-that-mess-with-your-head/",
+   "date": "2026-12-14",
+   "image": "https://media.creativeboom.com/91940bc9-ddcc-4d10-95f3-1918da23e8ce/conversions/9df3adb2221c74c1549a2aca2369030a8e7fb2d6-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Book Design: Pentagram's Archival Monograph for Anna Sui",
-   "link": "https://abduzeedo.com/book-design-pentagrams-archival-monograph-anna-sui/",
-   "date": "2026-12-13",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_nineties-x-anna-sui-pentagram.jpg"
+   "title": "Packaging: Graze Brand Identity by Studio NARI",
+   "link": "https://abduzeedo.com/packaging-graze-brand-identity-studio-nari/",
+   "date": "2026-12-14",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/graze-hero-1600_0.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -420,9 +420,9 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "FEAR OF FRICTION",
-   "link": "https://www.slanted.de/fear-of-friction/",
-   "date": "2026-12-08",
+   "title": "Mourn",
+   "link": "https://www.slanted.de/mourn/",
+   "date": "2026-12-09",
    "image": ""
   },
   {
@@ -456,19 +456,19 @@ window.DESIGN_FEED = {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "What happens when you put The Shining in the world of Virtual Insanity? Lisett Ledón’s illustrations might have some answers",
-   "link": "https://www.creativeboom.com/inspiration/what-happens-when-you-put-the-shining-in-the-world-of-virtual-insanity-lisett-ledons-illustrations-might-have-some-answers/",
-   "date": "2026-12-09",
-   "image": "https://media.creativeboom.com/015dcd8b-01d3-4206-b970-f094c6334653/conversions/236254c32a900e83952cb2697898208031e3aaa3-medium.webp"
+   "title": "Lurpak celebrates the imperfection of real cooking with a gloriously chaotic campaign",
+   "link": "https://www.creativeboom.com/news/lurpak-celebrates-the-imperfection-of-real-cooking-with-a-gloriously-chaotic-campaign/",
+   "date": "2026-12-14",
+   "image": "https://media.creativeboom.com/d993d968-2a6b-4fc1-bd0e-f0f51c8a3298/conversions/414e2dc1368f47ea8450f7740eca818bd4f610c1-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Serena Congiu: Editorial Scale-Scroll Web Design on Hover States",
-   "link": "https://abduzeedo.com/serena-congiu-editorial-scale-scroll-web-design-hover-states/",
-   "date": "2026-12-12",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_serena-congiu-hover-states.jpg"
+   "title": "La Jolla Playhouse: Expressive Brand Identity by Pentagram",
+   "link": "https://abduzeedo.com/la-jolla-playhouse-expressive-brand-identity-pentagram/",
+   "date": "2026-12-14",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_la-jolla-playhouse-pentagram.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -537,9 +537,9 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "MONOFORM",
-   "link": "https://www.slanted.de/monoform/",
-   "date": "2026-12-07",
+   "title": "FEAR OF FRICTION",
+   "link": "https://www.slanted.de/fear-of-friction/",
+   "date": "2026-12-08",
    "image": ""
   },
   {
@@ -573,19 +573,19 @@ window.DESIGN_FEED = {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "New York Philharmonic swaps its tilted monogram for a brand that belongs to the street",
-   "link": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/",
-   "date": "2026-12-09",
-   "image": "https://media.creativeboom.com/dc195c9f-d2da-4b74-92e8-f05e02014dfd/conversions/349479705c9557965310ae73c24d52eb0f900a84-medium.webp"
+   "title": "Manual rebrands The Social Hub, and it’s about time",
+   "link": "https://www.creativeboom.com/news/manuals-rebrand-for-the-social-hub-makes-time-the-main-ingredient/",
+   "date": "2026-12-10",
+   "image": "https://media.creativeboom.com/2289c76c-27b2-4089-af86-d9fb730c75df/conversions/e3563a93cb95c95bc7ec164701d1f82246025ea3-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Graphic Design: Slightly Choppy's Handmade Holiday Flags",
-   "link": "https://abduzeedo.com/graphic-design-slightly-choppys-handmade-holiday-flags/",
-   "date": "2026-12-12",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_hand-slightly-choppy_0.jpg"
+   "title": "Branding: Heisman Brand Identity by Sibling Rivalry",
+   "link": "https://abduzeedo.com/branding-heisman-brand-identity-sibling-rivalry/",
+   "date": "2026-12-13",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/heisman-hero-1600.jpg"
   },
   {
    "source": "IDEA Magazine",
