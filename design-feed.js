@@ -1,6 +1,6 @@
 // 由 update_design.py 產生，請勿手動編輯
 window.DESIGN_FEED = {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": [
   {
    "source": "IDEA Magazine",
@@ -30,24 +30,6 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/12/kota-hiragana-cities-12-1.jpeg"
   },
   {
-   "source": "PRINT · Poster Design",
-   "topic": "海報設計",
-   "region": "west",
-   "title": "The Daily Heller: Das Plakat From Germany and Switzerland",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-das-plakat-in-germany-and-switzerland/",
-   "date": "2026-07-19",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/07/IMG_2286.jpg?resize=1000%2C750&#038;quality=89&#038;ssl=1"
-  },
-  {
-   "source": "PRINT · Typography",
-   "topic": "字體與排印",
-   "region": "west",
-   "title": "The Daily Heller: Everyday Design From Everywhere in Forest Hills and Beyond",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-6/",
-   "date": "2026-11-10",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/99-typeobjt-TDC-party.jpeg?resize=1000%2C526&#038;quality=89&#038;ssl=1"
-  },
-  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -69,19 +51,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Bitcoin Typefaces",
-   "link": "https://www.slanted.de/bitcoin-typefaces/",
-   "date": "2026-12-14",
+   "title": "Pen",
+   "link": "https://www.slanted.de/pen-2/",
+   "date": "2026-12-15",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "CDG Express",
-   "link": "https://mindsparklemag.com/website/cdg-express",
-   "date": "2026-12-11",
-   "image": "https://mindsparklemag.com/storage/media/33969/cdg-express-hand-painted-brand-guidelines-website-bruno-mindsparkle-mag-1.jpg"
+   "title": "Michael Clasen: Selling Type Like a Fashion Label",
+   "link": "https://mindsparklemag.com/designs/michael-clasen-selling-type-like-a-fashion-label",
+   "date": "2026-12-16",
+   "image": "https://mindsparklemag.com/storage/media/33977/michael-clasen-kimera-type-foundry-founder-with-kmr-apparat-interview-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -105,19 +87,19 @@ window.DESIGN_FEED = {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "Booms & Shakes: 2026 wrapped – a year of consolidation and a fresh focus on craft",
-   "link": "https://www.creativeboom.com/news/booms-shakes-2026-wrapped-from-industry-consolidation-to-a-new-focus-on-craft/",
-   "date": "2026-12-14",
-   "image": "https://media.creativeboom.com/9f71a22e-0bd7-44e0-a3dc-35265a52e5e8/conversions/26981c424c85b29c9b931f5465f8e4d96480fe61-medium.webp"
+   "title": "‘Not taking everything quite so seriously’: inside Sqwashed’s bold, comic-book collages",
+   "link": "https://www.creativeboom.com/inspiration/not-taking-everything-quite-so-seriously-inside-sqwasheds-bold-comic-book-collages/",
+   "date": "2026-12-16",
+   "image": "https://media.creativeboom.com/77053652-ac20-4ad9-87bf-3cdba88e8b85/conversions/7b28fb1c213ec477c11f721e9991a571895864e7-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Maowoo: Playful Cat Food Packaging Design by DXD Studio",
-   "link": "https://abduzeedo.com/maowoo-playful-cat-food-packaging-design-dxd-studio/",
-   "date": "2026-12-14",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_welcome-meowtrix-lisa-cain-maowoo-s-cat-dxd-studio.jpg"
+   "title": "Festival d'été de Québec: Brand Identity by Baillat Studio",
+   "link": "https://abduzeedo.com/festival-dete-de-quebec-brand-identity-baillat-studio/",
+   "date": "2026-12-16",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_baillat-studio-s-beachy-modular-identity-summer-brand-identity.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -147,24 +129,6 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/09/japan-packaging-design-awards-2027-top-prize.jpg"
   },
   {
-   "source": "PRINT · Poster Design",
-   "topic": "海報設計",
-   "region": "west",
-   "title": "The Daily Heller: Posters Were Holland’s Secret Passion",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-posters-were-hollands-secret-passion/",
-   "date": "2026-04-10",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/04/IMG_51231.jpg?resize=1000%2C1000&#038;quality=89&#038;ssl=1"
-  },
-  {
-   "source": "PRINT · Typography",
-   "topic": "字體與排印",
-   "region": "west",
-   "title": "The Daily Heller: Findings of a Monogrammarian",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-findings-of-a-monogrammarian/",
-   "date": "2026-10-14",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/10/Screen-Shot-2026-10-13-at-10.00.30-AM.png?resize=721%2C1024&#038;quality=80&#038;ssl=1"
-  },
-  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -186,19 +150,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Essenherb",
-   "link": "https://www.slanted.de/essenherb/",
-   "date": "2026-12-11",
+   "title": "Bitcoin Typefaces",
+   "link": "https://www.slanted.de/bitcoin-typefaces/",
+   "date": "2026-12-14",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Studio Cayelle's identity is drawn from a dialect word for chair",
-   "link": "https://mindsparklemag.com/designs/studio-cayelles-identity-is-drawn-from-a-dialect-word-for-chair",
-   "date": "2026-12-10",
-   "image": "https://mindsparklemag.com/storage/media/34011/studio-cayelle-chair-logo-brand-identity-interior-architecture-mindsparkle-mag.jpg"
+   "title": "HK-Build GmbH",
+   "link": "https://mindsparklemag.com/website/hk-build-gmbh",
+   "date": "2026-12-16",
+   "image": "https://mindsparklemag.com/storage/media/34012/hk-build-digital-agency-ingolstadt-website-homepage-web-design-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -222,19 +186,19 @@ window.DESIGN_FEED = {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "Lucas Dorado’s visual world for Racquet Magazine is full of beauty, mystery and nostalgia",
-   "link": "https://www.creativeboom.com/inspiration/lucas-dorados-visual-world-for-racquet-magazine-is-full-of-beauty-mystery-and-nostalgia/",
-   "date": "2026-12-14",
-   "image": "https://media.creativeboom.com/d7e8e48d-9912-4cd2-9c2c-34fb5f26b137/conversions/ec6fa8dfebc795548e7f5961327e423c11817209-medium.webp"
+   "title": "‘That’s me! LET’S MEET!’ Stefani Nedelcheva on making it as a freelance designer",
+   "link": "https://www.creativeboom.com/inspiration/thats-me-lets-meet-stefani-nedelcheva-on-making-it-as-a-freelance-designer/",
+   "date": "2026-12-16",
+   "image": "https://media.creativeboom.com/491e08a2-3d0e-4a5c-acaa-5332b8a08644/conversions/3a78c1d96daf1fde00d1a7b30cb53f772ddeae21-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Typography: Klim Type Foundry Recasts Fell Types in Signifier",
-   "link": "https://abduzeedo.com/typography-klim-type-foundry-recasts-fell-types-signifier/",
-   "date": "2026-12-14",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_klim-type-foundry-signifier-design-information-klim-co-nz.jpg"
+   "title": "OUTSIDE/IN: 12-Part Grid Graphic Design by Studio Loutsis",
+   "link": "https://abduzeedo.com/outsidein-12-part-grid-graphic-design-studio-loutsis/",
+   "date": "2026-12-15",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_studio-loutsis-builds-12-brand-identity.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -264,24 +228,6 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/japan-tea-shizuoka-goods.jpg"
   },
   {
-   "source": "PRINT · Poster Design",
-   "topic": "海報設計",
-   "region": "west",
-   "title": "The Daily Heller: From Parody to Pride",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-from-parody-to-pride/",
-   "date": "2026-03-19",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/03/BSS_002.jpg?resize=749%2C1024&#038;quality=89&#038;ssl=1"
-  },
-  {
-   "source": "PRINT · Typography",
-   "topic": "字體與排印",
-   "region": "west",
-   "title": "The Lettering Artist Snooze is a Master of Type Experimentation and Process",
-   "link": "https://www.printmag.com/typography/snooze-lettering-and-calligraffiti-artist/",
-   "date": "2026-10-06",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/09/Screenshot-2026-09-29-at-12.28.53-PM.png?resize=1000%2C567&#038;quality=80&#038;ssl=1"
-  },
-  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -303,19 +249,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "ADC Digital Conference 2026",
-   "link": "https://www.slanted.de/adc-digital-conference-2026/",
-   "date": "2026-12-10",
+   "title": "Essenherb",
+   "link": "https://www.slanted.de/essenherb/",
+   "date": "2026-12-11",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "brik.space",
-   "link": "https://mindsparklemag.com/website/brikspace",
-   "date": "2026-12-10",
-   "image": "https://mindsparklemag.com/storage/media/33960/brik-space-ai-design-tool-builder-website-hero-web-design-mindsparkle-mag-1.jpg"
+   "title": "Equinox",
+   "link": "https://mindsparklemag.com/website/equinox",
+   "date": "2026-12-16",
+   "image": "https://mindsparklemag.com/storage/media/34021/equinox-website-redesign-luxury-fitness-savoirfaire-web-design-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -339,19 +285,19 @@ window.DESIGN_FEED = {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "Ellen Hanson stretches, twists and distorts fabric to make paintings that mess with your head",
-   "link": "https://www.creativeboom.com/inspiration/ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-that-mess-with-your-head/",
-   "date": "2026-12-14",
-   "image": "https://media.creativeboom.com/91940bc9-ddcc-4d10-95f3-1918da23e8ce/conversions/9df3adb2221c74c1549a2aca2369030a8e7fb2d6-medium.webp"
+   "title": "Jussi Puikkonen captures the peculiar independence of Finland’s car culture",
+   "link": "https://www.creativeboom.com/inspiration/jussi-puikkonen-captures-the-peculiar-independence-of-finlands-car-culture/",
+   "date": "2026-12-15",
+   "image": "https://media.creativeboom.com/728297d6-470e-4208-bb2c-108585e27d91/conversions/63f336418210050e657e3f1fdc31240ccba1d7f0-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Packaging: Graze Brand Identity by Studio NARI",
-   "link": "https://abduzeedo.com/packaging-graze-brand-identity-studio-nari/",
-   "date": "2026-12-14",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/graze-hero-1600_0.jpg"
+   "title": "UNNO by Mucho: Precision Brand Identity for Mountain Biking",
+   "link": "https://abduzeedo.com/unno-mucho-precision-brand-identity-mountain-biking/",
+   "date": "2026-12-15",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_unno-mucho.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -381,24 +327,6 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/kyoto_sokanzu_2026_en.jpeg"
   },
   {
-   "source": "PRINT · Poster Design",
-   "topic": "海報設計",
-   "region": "west",
-   "title": "The Daily Heller: Can (Typographic) Design Emote Kindness?",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-can-typographic-design-emote-kindness/",
-   "date": "2026-02-25",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/annual-FFK-2025.gif?resize=1000%2C707&#038;ssl=1"
-  },
-  {
-   "source": "PRINT · Typography",
-   "topic": "字體與排印",
-   "region": "west",
-   "title": "Lost in Translation? A Designer’s Guide to Japanese Type",
-   "link": "https://www.printmag.com/type-tuesday/lost-in-translation-a-designers-guide-to-japanese-type/",
-   "date": "2026-09-08",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/09/J-Type-101-2.jpg?resize=1000%2C750&#038;quality=89&#038;ssl=1"
-  },
-  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -420,19 +348,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Mourn",
-   "link": "https://www.slanted.de/mourn/",
-   "date": "2026-12-09",
+   "title": "ADC Digital Conference 2026",
+   "link": "https://www.slanted.de/adc-digital-conference-2026/",
+   "date": "2026-12-10",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Purist Honey bottles raw Texas honey like a fine fragrance",
-   "link": "https://mindsparklemag.com/designs/purist-honey-bottles-raw-texas-honey-like-a-fine-fragrance",
-   "date": "2026-12-10",
-   "image": "https://mindsparklemag.com/storage/media/33636/purist-honey-raw-texas-honey-packaging-brand-identity-mindsparkle-mag-1.jpg"
+   "title": "Foodora's app speaks one illustrated language, down to the error screens",
+   "link": "https://mindsparklemag.com/designs/foodoras-app-speaks-one-illustrated-language-down-to-the-error-screens",
+   "date": "2026-12-15",
+   "image": "https://mindsparklemag.com/storage/media/34030/foodora-app-illustration-system-home-screen-icons-illo-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -456,19 +384,19 @@ window.DESIGN_FEED = {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "Lurpak celebrates the imperfection of real cooking with a gloriously chaotic campaign",
-   "link": "https://www.creativeboom.com/news/lurpak-celebrates-the-imperfection-of-real-cooking-with-a-gloriously-chaotic-campaign/",
-   "date": "2026-12-14",
-   "image": "https://media.creativeboom.com/d993d968-2a6b-4fc1-bd0e-f0f51c8a3298/conversions/414e2dc1368f47ea8450f7740eca818bd4f610c1-medium.webp"
+   "title": "‘Instead of selling the object, I turn the object itself into a piece of art’: Sainte Maria on finding beauty in the everyday",
+   "link": "https://www.creativeboom.com/inspiration/instead-of-selling-the-object-i-turn-the-object-itself-into-a-piece-of-art-sainte-maria-on-finding-beauty-in-the-everyday/",
+   "date": "2026-12-15",
+   "image": "https://media.creativeboom.com/2064d963-c51e-4ce3-9a84-196a3a70aace/conversions/ad109d184775cc11adc0cd6f80412a14192efe30-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "La Jolla Playhouse: Expressive Brand Identity by Pentagram",
-   "link": "https://abduzeedo.com/la-jolla-playhouse-expressive-brand-identity-pentagram/",
-   "date": "2026-12-14",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_la-jolla-playhouse-pentagram.jpg"
+   "title": "Branding: The Social Hub Brand Identity by Manual",
+   "link": "https://abduzeedo.com/branding-social-hub-brand-identity-manual/",
+   "date": "2026-12-15",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/social-hub-hero-1600.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -498,24 +426,6 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/kokuyo-design-award-winners-20265.jpg"
   },
   {
-   "source": "PRINT · Poster Design",
-   "topic": "海報設計",
-   "region": "west",
-   "title": "The Daily Heller: Bringing the Old(est) Slavic Alphabet to Virtual Life",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-laze-tripkov/",
-   "date": "2026-02-02",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/8a46b3db-cb93-4891-a3e7-df20f0af8ec6.jpg?resize=1000%2C468&#038;quality=89&#038;ssl=1"
-  },
-  {
-   "source": "PRINT · Typography",
-   "topic": "字體與排印",
-   "region": "west",
-   "title": "Gotham Variable and the Art of Evolution",
-   "link": "https://www.printmag.com/type-tuesday/gotham-variable-and-the-art-of-evolution/",
-   "date": "2026-08-18",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/08/FINAL_2677.jpg?resize=1000%2C563&#038;quality=89&#038;ssl=1"
-  },
-  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -537,19 +447,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "FEAR OF FRICTION",
-   "link": "https://www.slanted.de/fear-of-friction/",
-   "date": "2026-12-08",
+   "title": "Mourn",
+   "link": "https://www.slanted.de/mourn/",
+   "date": "2026-12-09",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "A carabiner drawn from the letter F anchors Founders Future's new identity",
-   "link": "https://mindsparklemag.com/designs/a-carabiner-drawn-from-the-letter-f-anchors-founders-futures-new-identity",
-   "date": "2026-12-09",
-   "image": "https://mindsparklemag.com/storage/media/33886/founders-future-carabiner-logo-blue-rope-brand-identity-anagram-mindsparkle-mag-1.jpg"
+   "title": "CDG Express",
+   "link": "https://mindsparklemag.com/website/cdg-express",
+   "date": "2026-12-11",
+   "image": "https://mindsparklemag.com/storage/media/33969/cdg-express-hand-painted-brand-guidelines-website-bruno-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -573,19 +483,19 @@ window.DESIGN_FEED = {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "Manual rebrands The Social Hub, and it’s about time",
-   "link": "https://www.creativeboom.com/news/manuals-rebrand-for-the-social-hub-makes-time-the-main-ingredient/",
-   "date": "2026-12-10",
-   "image": "https://media.creativeboom.com/2289c76c-27b2-4089-af86-d9fb730c75df/conversions/e3563a93cb95c95bc7ec164701d1f82246025ea3-medium.webp"
+   "title": "Made Identity brings the bend of the Rhine into Basel’s beautiful new city brand",
+   "link": "https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand/",
+   "date": "2026-12-15",
+   "image": "https://media.creativeboom.com/f1e804f3-9c69-4dce-b1a6-67dbd8f3a996/conversions/afbb894ca705935b42ac63a0f40c06feb392f105-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Branding: Heisman Brand Identity by Sibling Rivalry",
-   "link": "https://abduzeedo.com/branding-heisman-brand-identity-sibling-rivalry/",
-   "date": "2026-12-13",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/heisman-hero-1600.jpg"
+   "title": "Book Design: Inside No Ideas' Publishing Imprint Book Ideas",
+   "link": "https://abduzeedo.com/book-design-inside-no-ideas-publishing-imprint-book-ideas/",
+   "date": "2026-12-15",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_design-harder-print-slower-no-ideas-publishing-it-s-nice-that.jpg"
   },
   {
    "source": "IDEA Magazine",
