@@ -1,6 +1,6 @@
 // 由 update_design.py 產生，請勿手動編輯
 window.DESIGN_FEED = {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
   {
    "source": "IDEA Magazine",
@@ -30,24 +30,6 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/12/kota-hiragana-cities-12-1.jpeg"
   },
   {
-   "source": "PRINT · Poster Design",
-   "topic": "海報設計",
-   "region": "west",
-   "title": "The Daily Heller: Das Plakat From Germany and Switzerland",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-das-plakat-in-germany-and-switzerland/",
-   "date": "2026-07-19",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/07/IMG_2286.jpg?resize=1000%2C750&#038;quality=89&#038;ssl=1"
-  },
-  {
-   "source": "PRINT · Typography",
-   "topic": "字體與排印",
-   "region": "west",
-   "title": "The Daily Heller: Everyday Design From Everywhere in Forest Hills and Beyond",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-6/",
-   "date": "2026-11-10",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/99-typeobjt-TDC-party.jpeg?resize=1000%2C526&#038;quality=89&#038;ssl=1"
-  },
-  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -60,28 +42,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Rivers and Birds: Atelier Goppel-Toperngpong’s Winning Design for the New Euro Banknotes",
-   "link": "https://peopleofprint.com/editorial/features/rivers-and-birds-atelier-goppel-toperngpongs-winning-design-for-the-new-euro-banknotes/",
-   "date": "2026-12-16",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/banknote-design-proposal-h-5-front-1.jpg?resize=1024%2C529&#038;quality=89&#038;ssl=1"
+   "title": "Room Tour of a Sharing Castle: Playphic Lab’s Screen-Printed Rooms and Virtual Castle at British Council Hong Kong",
+   "link": "https://peopleofprint.com/editorial/member/room-tour-of-a-sharing-castle-playphic-labs-screen-printed-rooms-and-virtual-castle-at-british-council-hong-kong/",
+   "date": "2026-12-17",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/IG-POST_F3-1.jpg?resize=770%2C1024&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Creating Space for Shared Narratives",
-   "link": "https://www.slanted.de/creating-space-for-shared-narratives/",
-   "date": "2026-12-16",
+   "title": "Slanted Magazine #22, #24 and #25 eBooks",
+   "link": "https://www.slanted.de/slanted-magazine-22-24-and-25-ebooks/",
+   "date": "2026-12-17",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Biblo turns an open book into the door to Denmark's digital libraries",
-   "link": "https://mindsparklemag.com/designs/biblo-turns-an-open-book-into-the-door-to-denmarks-digital-libraries",
-   "date": "2026-12-16",
-   "image": "https://mindsparklemag.com/storage/media/34078/biblo-library-app-icons-visual-identity-e-types-mindsparkle-mag-1.jpg"
+   "title": "Pictograms assembled from machine parts speak for OBLIGE SUPPLY",
+   "link": "https://mindsparklemag.com/designs/pictograms-assembled-from-machine-parts-speak-for-oblige-supply",
+   "date": "2026-12-17",
+   "image": "https://mindsparklemag.com/storage/media/34086/oblige-supply-pictogram-signage-hard-hat-brand-identity-local-remote-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -96,28 +78,28 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "Bold Scandinavia’s sharp, smart, and site-specific new identity for Stockholm art gallery Bonniers Konsthall",
-   "link": "https://bpando.org/2026/12/16/bold-scandinavia-art-gallery-bonniers-konsthall/",
-   "date": "2026-12-16",
-   "image": "https://bpando.org/wp-content/uploads/bold-scandinavia-bonniers-konsthall-brand-identity-design-bpo-review-wordmark-orange-1024x576.avif"
+   "title": "Blackletter, burgers and British eccentricity: Interstate gives Byron a new lease of life",
+   "link": "https://bpando.org/2026/12/17/byron-burgers-britishness-interstate/",
+   "date": "2026-12-17",
+   "image": "https://bpando.org/wp-content/uploads/byron-interstate-brand-identity-design-bpo-review-logo-wordmark-black-1024x576.avif"
   },
   {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "Say hello to the founding partners backing independent journalism",
-   "link": "https://www.creativeboom.com/news/founding-partners-launch/",
-   "date": "2026-12-16",
-   "image": "https://media.creativeboom.com/0ba399e7-c377-48ae-81ab-e4d8c99a21b7/conversions/42b725bedff66568aa412efcf476ce4af0394bf3-medium.webp"
+   "title": "How illustrator Jake Foreman swapped agency life for 4am sketching sessions and a global client list",
+   "link": "https://www.creativeboom.com/inspiration/how-illustrator-jake-foreman-swapped-agency-life-for-4am-sketching-sessions-and-a-global-client-list/",
+   "date": "2026-12-17",
+   "image": "https://media.creativeboom.com/aa83aa52-0a0d-48bc-80ff-27bbdd143995/conversions/dbd04feeb164cc8867202bcf9b64840f853542e1-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "WikiTV: Web Design by Alberto Taiuti & Tom Krcha",
-   "link": "https://abduzeedo.com/wikitv-web-design-alberto-taiuti-tom-krcha/",
-   "date": "2026-12-16",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_wikitv-television-wiki.jpg"
+   "title": "Candela Office: Architectural Studio Web Design",
+   "link": "https://abduzeedo.com/candela-office-architectural-studio-web-design/",
+   "date": "2026-12-17",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_candela-office-minimal-gallery-minimal-gallery.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -147,24 +129,6 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/09/japan-packaging-design-awards-2027-top-prize.jpg"
   },
   {
-   "source": "PRINT · Poster Design",
-   "topic": "海報設計",
-   "region": "west",
-   "title": "The Daily Heller: Posters Were Holland’s Secret Passion",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-posters-were-hollands-secret-passion/",
-   "date": "2026-04-10",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/04/IMG_51231.jpg?resize=1000%2C1000&#038;quality=89&#038;ssl=1"
-  },
-  {
-   "source": "PRINT · Typography",
-   "topic": "字體與排印",
-   "region": "west",
-   "title": "The Daily Heller: Findings of a Monogrammarian",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-findings-of-a-monogrammarian/",
-   "date": "2026-10-14",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/10/Screen-Shot-2026-10-13-at-10.00.30-AM.png?resize=721%2C1024&#038;quality=80&#038;ssl=1"
-  },
-  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -177,28 +141,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Exhale Color: Kristen Nelson’s Aquatints on Colour, Memory and Displacement",
-   "link": "https://peopleofprint.com/printmaking/etching/exhale-color-kristen-nelsons-aquatints-on-colour-memory-and-displacement/",
-   "date": "2026-12-16",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/KristenN5.jpeg?resize=780%2C1024&#038;quality=89&#038;ssl=1"
+   "title": "I Met Santa At…: Hook Studio and Empress Litho Print a Book of Vintage Department Store Santa Badges",
+   "link": "https://peopleofprint.com/editorial/member/i-met-santa-at-hook-studio-and-empress-litho-print-a-book-of-vintage-department-store-santa-badges/",
+   "date": "2026-12-17",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/EmprerssBook4.jpeg?resize=1024%2C768&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Pen",
-   "link": "https://www.slanted.de/pen-2/",
-   "date": "2026-12-15",
+   "title": "Creating Space for Shared Narratives",
+   "link": "https://www.slanted.de/creating-space-for-shared-narratives/",
+   "date": "2026-12-16",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Michael Clasen: Selling Type Like a Fashion Label",
-   "link": "https://mindsparklemag.com/designs/michael-clasen-selling-type-like-a-fashion-label",
+   "title": "Hagros sells Polish wool with fleece close-ups and a blocky little sheep",
+   "link": "https://mindsparklemag.com/designs/hagros-sells-polish-wool-with-fleece-close-ups-and-a-blocky-little-sheep",
    "date": "2026-12-16",
-   "image": "https://mindsparklemag.com/storage/media/33977/michael-clasen-kimera-type-foundry-founder-with-kmr-apparat-interview-mindsparkle-mag-1.jpg"
+   "image": "https://mindsparklemag.com/storage/media/34104/hagros-polish-sheep-wool-brand-identity-cover-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -213,28 +177,28 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "Studio Bookmark’s identity for Death Valley Nails is a sumptuous exercise in all that’s esoteric and beautiful",
-   "link": "https://bpando.org/2026/12/10/studio-bookmark-death-valley-nails-brand-identity-design/",
-   "date": "2026-12-10",
-   "image": "https://bpando.org/wp-content/uploads/Studio-Bookmark-Death-Valley-nails-brand-identity-design-bpo-review-body-lotion.jpg"
+   "title": "Bold Scandinavia’s sharp, smart, and site-specific new identity for Stockholm art gallery Bonniers Konsthall",
+   "link": "https://bpando.org/2026/12/16/bold-scandinavia-art-gallery-bonniers-konsthall/",
+   "date": "2026-12-16",
+   "image": "https://bpando.org/wp-content/uploads/bold-scandinavia-bonniers-konsthall-brand-identity-design-bpo-review-wordmark-orange-1024x576.avif"
   },
   {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "Adobe gives creative pros an ‘off switch’ for generative AI",
-   "link": "https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/",
-   "date": "2026-12-16",
-   "image": "https://media.creativeboom.com/2ad67d13-5001-4d83-820f-ba9c10256961/conversions/d8e5a0808f7452abc8f17b97d7e098fac8d67247-medium.webp"
+   "title": "Following an ‘Alien philosophy’, Evi O believes that every book needs its own language",
+   "link": "https://www.creativeboom.com/inspiration/following-an-alien-philosophy-evi-o-believes-that-every-book-needs-its-own-language/",
+   "date": "2026-12-17",
+   "image": "https://media.creativeboom.com/a1bbb0ce-042b-442d-9531-1a7a64fc0b9a/conversions/7fd996c78e49b29effd4072066a7f9428e09a465-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Typography: Christoph Koeberlin's Expressive Pangea Mono",
-   "link": "https://abduzeedo.com/typography-christoph-koeberlins-expressive-pangea-mono/",
-   "date": "2026-12-16",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_pangea-mono-visuelle.jpg"
+   "title": "Duo Kitchen: Playful Packaging Design by Aupe Design",
+   "link": "https://abduzeedo.com/duo-kitchen-playful-packaging-design-aupe-design/",
+   "date": "2026-12-17",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_duo-kitchen-packaging-world.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -264,24 +228,6 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/japan-tea-shizuoka-goods.jpg"
   },
   {
-   "source": "PRINT · Poster Design",
-   "topic": "海報設計",
-   "region": "west",
-   "title": "The Daily Heller: From Parody to Pride",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-from-parody-to-pride/",
-   "date": "2026-03-19",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/03/BSS_002.jpg?resize=749%2C1024&#038;quality=89&#038;ssl=1"
-  },
-  {
-   "source": "PRINT · Typography",
-   "topic": "字體與排印",
-   "region": "west",
-   "title": "The Lettering Artist Snooze is a Master of Type Experimentation and Process",
-   "link": "https://www.printmag.com/typography/snooze-lettering-and-calligraffiti-artist/",
-   "date": "2026-10-06",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/09/Screenshot-2026-09-29-at-12.28.53-PM.png?resize=1000%2C567&#038;quality=80&#038;ssl=1"
-  },
-  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -294,28 +240,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Every Logo Rebrand, Sourced and Credited",
-   "link": "https://peopleofprint.com/editorial/features/every-logo-rebrand-sourced-and-credited/",
-   "date": "2026-12-14",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-03.25.28.png?resize=1024%2C649&#038;quality=80&#038;ssl=1"
+   "title": "Kitchen Kawaii: Kidnichols Draws 20 Postcards to Colour In and Send",
+   "link": "https://peopleofprint.com/disciplines/illustration/kitchen-kawaii-kidnichols-draws-20-postcards-to-colour-in-and-send/",
+   "date": "2026-12-17",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/KidnocholsKawaii1.jpg?resize=1024%2C768&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Bitcoin Typefaces",
-   "link": "https://www.slanted.de/bitcoin-typefaces/",
-   "date": "2026-12-14",
+   "title": "Pen",
+   "link": "https://www.slanted.de/pen-2/",
+   "date": "2026-12-15",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Equinox",
-   "link": "https://mindsparklemag.com/website/equinox",
+   "title": "Biblo turns an open book into the door to Denmark's digital libraries",
+   "link": "https://mindsparklemag.com/designs/biblo-turns-an-open-book-into-the-door-to-denmarks-digital-libraries",
    "date": "2026-12-16",
-   "image": "https://mindsparklemag.com/storage/media/34021/equinox-website-redesign-luxury-fitness-savoirfaire-web-design-mindsparkle-mag-1.jpg"
+   "image": "https://mindsparklemag.com/storage/media/34078/biblo-library-app-icons-visual-identity-e-types-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -330,28 +276,28 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "DXD Studio’s MAOWOO cat food packaging turns a brand name into a cat face, because cats rule",
-   "link": "https://bpando.org/2026/12/09/welcome-to-the-meowtrix-maowoo-cat-food-packaging/",
-   "date": "2026-12-09",
-   "image": "https://bpando.org/wp-content/uploads/maowoo-cat-food-packaging-dxd-studio-bpo-review-cat-box.jpg"
+   "title": "Studio Bookmark’s identity for Death Valley Nails is a sumptuous exercise in all that’s esoteric and beautiful",
+   "link": "https://bpando.org/2026/12/10/studio-bookmark-death-valley-nails-brand-identity-design/",
+   "date": "2026-12-10",
+   "image": "https://bpando.org/wp-content/uploads/Studio-Bookmark-Death-Valley-nails-brand-identity-design-bpo-review-body-lotion.jpg"
   },
   {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "Spark 2027: learn from the people behind Eurovision, Twitch and Red Bull Symphonic in Barcelona",
-   "link": "https://www.creativeboom.com/news/spark-2027-learn-from-the-creatives-behind-eurovision-twitch-and-red-bull-symphonic-in-barcelona/",
-   "date": "2026-12-16",
-   "image": "https://media.creativeboom.com/224c1369-b05f-47d7-818d-16d7e90df9b8/conversions/3c0929d05ad1511cf024e65a0129fe08cd4f2bf3-medium.webp"
+   "title": "How Valeria Duque turns photographs into embroidered works of art",
+   "link": "https://www.creativeboom.com/inspiration/how-valeria-duque-turns-photographs-into-embroidered-works-of-art/",
+   "date": "2026-12-17",
+   "image": "https://media.creativeboom.com/cdc1d9eb-f387-47a8-98f8-a6f9f209b682/conversions/87f59a79366368866cb1456cd69c54c6ea7ea3fa-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Sanity by Bleed: Visual Brand Identity for a Content OS",
-   "link": "https://abduzeedo.com/sanity-bleed-visual-brand-identity-content-os/",
-   "date": "2026-12-16",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_sanity-design-by-bleed-bleed-com.jpg"
+   "title": "Grilli Type Unveils the Sesame Sans Typeface",
+   "link": "https://abduzeedo.com/grilli-type-unveils-sesame-sans-typeface/",
+   "date": "2026-12-17",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/sesame-hero-1600.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -381,24 +327,6 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/kyoto_sokanzu_2026_en.jpeg"
   },
   {
-   "source": "PRINT · Poster Design",
-   "topic": "海報設計",
-   "region": "west",
-   "title": "The Daily Heller: Can (Typographic) Design Emote Kindness?",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-can-typographic-design-emote-kindness/",
-   "date": "2026-02-25",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/annual-FFK-2025.gif?resize=1000%2C707&#038;ssl=1"
-  },
-  {
-   "source": "PRINT · Typography",
-   "topic": "字體與排印",
-   "region": "west",
-   "title": "Lost in Translation? A Designer’s Guide to Japanese Type",
-   "link": "https://www.printmag.com/type-tuesday/lost-in-translation-a-designers-guide-to-japanese-type/",
-   "date": "2026-09-08",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/09/J-Type-101-2.jpg?resize=1000%2C750&#038;quality=89&#038;ssl=1"
-  },
-  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -411,28 +339,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "11 Modern Muses: The 2027 Poetry Planner Designed by Architect Alexandra Tiligadi",
-   "link": "https://peopleofprint.com/disciplines/product-design/11-modern-muses-the-2027-poetry-planner-designed-by-architect-alexandra-tiligadi/",
-   "date": "2026-12-10",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/11MMuses2.jpg?resize=819%2C1024&#038;quality=89&#038;ssl=1"
+   "title": "Rivers and Birds: Atelier Goppel-Toperngpong’s Winning Design for the New Euro Banknotes",
+   "link": "https://peopleofprint.com/editorial/features/rivers-and-birds-atelier-goppel-toperngpongs-winning-design-for-the-new-euro-banknotes/",
+   "date": "2026-12-16",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/banknote-design-proposal-h-5-front-1.jpg?resize=1024%2C529&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Essenherb",
-   "link": "https://www.slanted.de/essenherb/",
-   "date": "2026-12-11",
+   "title": "Bitcoin Typefaces",
+   "link": "https://www.slanted.de/bitcoin-typefaces/",
+   "date": "2026-12-14",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Foodora's app speaks one illustrated language, down to the error screens",
-   "link": "https://mindsparklemag.com/designs/foodoras-app-speaks-one-illustrated-language-down-to-the-error-screens",
-   "date": "2026-12-15",
-   "image": "https://mindsparklemag.com/storage/media/34030/foodora-app-illustration-system-home-screen-icons-illo-mindsparkle-mag-1.jpg"
+   "title": "Michael Clasen: Selling Type Like a Fashion Label",
+   "link": "https://mindsparklemag.com/designs/michael-clasen-selling-type-like-a-fashion-label",
+   "date": "2026-12-16",
+   "image": "https://mindsparklemag.com/storage/media/33977/michael-clasen-kimera-type-foundry-founder-with-kmr-apparat-interview-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -447,28 +375,28 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "Auge’s new identity for smash burger chain Burgez is brash, bro-ish, and blingy – that’s why it’s brilliant",
-   "link": "https://bpando.org/2026/12/08/auge-smash-burger-burgez-brand-identity/",
-   "date": "2026-12-08",
-   "image": "https://bpando.org/wp-content/uploads/burgez-auge-branding-identity-design-bpo-review-art-direction-photography.jpeg"
+   "title": "DXD Studio’s MAOWOO cat food packaging turns a brand name into a cat face, because cats rule",
+   "link": "https://bpando.org/2026/12/09/welcome-to-the-meowtrix-maowoo-cat-food-packaging/",
+   "date": "2026-12-09",
+   "image": "https://bpando.org/wp-content/uploads/maowoo-cat-food-packaging-dxd-studio-bpo-review-cat-box.jpg"
   },
   {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "Come in and sit down: DNCO delivers a welcoming identity for Kettle’s Yard at 70",
-   "link": "https://www.creativeboom.com/news/come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettles-yard-at-70/",
+   "title": "Say hello to the founding partners backing independent journalism",
+   "link": "https://www.creativeboom.com/news/founding-partners-launch/",
    "date": "2026-12-16",
-   "image": "https://media.creativeboom.com/800b1ece-0646-4cb8-a7b3-91d0e1957ecd/conversions/4e743610b1f08a0825508b14b6fd8d35e29df18d-medium.webp"
+   "image": "https://media.creativeboom.com/0ba399e7-c377-48ae-81ab-e4d8c99a21b7/conversions/42b725bedff66568aa412efcf476ce4af0394bf3-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Space Doctors Brand Identity Tunes Into Culture",
-   "link": "https://abduzeedo.com/space-doctors-brand-identity-tunes-culture/",
-   "date": "2026-12-16",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/sd-hero-1600.jpg"
+   "title": "Inside Kontrapunkt’s Brand Identity for Juno the Bakery",
+   "link": "https://abduzeedo.com/inside-kontrapunkts-brand-identity-juno-bakery/",
+   "date": "2026-12-17",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_simplicity-speaks-itself-www-kontrapunkt-com.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -498,24 +426,6 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/kokuyo-design-award-winners-20265.jpg"
   },
   {
-   "source": "PRINT · Poster Design",
-   "topic": "海報設計",
-   "region": "west",
-   "title": "The Daily Heller: Bringing the Old(est) Slavic Alphabet to Virtual Life",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-laze-tripkov/",
-   "date": "2026-02-02",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/8a46b3db-cb93-4891-a3e7-df20f0af8ec6.jpg?resize=1000%2C468&#038;quality=89&#038;ssl=1"
-  },
-  {
-   "source": "PRINT · Typography",
-   "topic": "字體與排印",
-   "region": "west",
-   "title": "Gotham Variable and the Art of Evolution",
-   "link": "https://www.printmag.com/type-tuesday/gotham-variable-and-the-art-of-evolution/",
-   "date": "2026-08-18",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/08/FINAL_2677.jpg?resize=1000%2C563&#038;quality=89&#038;ssl=1"
-  },
-  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -528,28 +438,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "The Philosophy of Time Travel: Richard Kelly Prints the Book From Donnie Darko",
-   "link": "https://peopleofprint.com/publishing/the-philosophy-of-time-travel-richard-kelly-prints-the-book-from-donnie-darko/",
-   "date": "2026-12-10",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/952243572_17994018630084314_7351651970856985422_n.jpeg?resize=768%2C1024&#038;quality=89&#038;ssl=1"
+   "title": "Exhale Color: Kristen Nelson’s Aquatints on Colour, Memory and Displacement",
+   "link": "https://peopleofprint.com/printmaking/etching/exhale-color-kristen-nelsons-aquatints-on-colour-memory-and-displacement/",
+   "date": "2026-12-16",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/KristenN5.jpeg?resize=780%2C1024&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "ADC Digital Conference 2026",
-   "link": "https://www.slanted.de/adc-digital-conference-2026/",
-   "date": "2026-12-10",
+   "title": "Essenherb",
+   "link": "https://www.slanted.de/essenherb/",
+   "date": "2026-12-11",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "CDG Express",
-   "link": "https://mindsparklemag.com/website/cdg-express",
-   "date": "2026-12-11",
-   "image": "https://mindsparklemag.com/storage/media/33969/cdg-express-hand-painted-brand-guidelines-website-bruno-mindsparkle-mag-1.jpg"
+   "title": "Equinox",
+   "link": "https://mindsparklemag.com/website/equinox",
+   "date": "2026-12-16",
+   "image": "https://mindsparklemag.com/storage/media/34021/equinox-website-redesign-luxury-fitness-savoirfaire-web-design-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -564,28 +474,28 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "What’s new on BP&O: studios, guides, typefaces and more",
-   "link": "https://bpando.org/2026/12/07/whats-new-on-bpo-studios-guides-typefaces-and-more/",
-   "date": "2026-12-07",
-   "image": "https://bpando.org/wp-content/uploads/bpando-whats-new-on-bpando.jpg"
+   "title": "Auge’s new identity for smash burger chain Burgez is brash, bro-ish, and blingy – that’s why it’s brilliant",
+   "link": "https://bpando.org/2026/12/08/auge-smash-burger-burgez-brand-identity/",
+   "date": "2026-12-08",
+   "image": "https://bpando.org/wp-content/uploads/burgez-auge-branding-identity-design-bpo-review-art-direction-photography.jpeg"
   },
   {
    "source": "Creative Boom",
    "topic": "平面、插畫、品牌",
    "region": "west",
-   "title": "‘Not taking everything quite so seriously’: inside Sqwashed’s bold, comic-book collages",
-   "link": "https://www.creativeboom.com/inspiration/not-taking-everything-quite-so-seriously-inside-sqwasheds-bold-comic-book-collages/",
+   "title": "Adobe gives creative pros an ‘off switch’ for generative AI",
+   "link": "https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/",
    "date": "2026-12-16",
-   "image": "https://media.creativeboom.com/77053652-ac20-4ad9-87bf-3cdba88e8b85/conversions/7b28fb1c213ec477c11f721e9991a571895864e7-medium.webp"
+   "image": "https://media.creativeboom.com/2ad67d13-5001-4d83-820f-ba9c10256961/conversions/d8e5a0808f7452abc8f17b97d7e098fac8d67247-medium.webp"
   },
   {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Enroute by Tinloof — Minimalist E-Commerce Web Design",
-   "link": "https://abduzeedo.com/enroute-tinloof-minimalist-e-commerce-web-design/",
-   "date": "2026-12-16",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_enroute-minimal-gallery-minimal-gallery.jpg"
+   "title": "World Architecture Day: Brand Identity by Mark Brooks",
+   "link": "https://abduzeedo.com/world-architecture-day-brand-identity-mark-brooks/",
+   "date": "2026-12-17",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_world-architecture-day-brand-identity-mark-brooks.jpg"
   },
   {
    "source": "IDEA Magazine",
