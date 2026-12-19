@@ -1,6 +1,6 @@
 // 由 update_design.py 產生，請勿手動編輯
 window.DESIGN_FEED = {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
   {
    "source": "IDEA Magazine",
@@ -30,6 +30,24 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/12/kota-hiragana-cities-12-1.jpeg"
   },
   {
+   "source": "PRINT · Poster Design",
+   "topic": "海報設計",
+   "region": "west",
+   "title": "The Daily Heller: Das Plakat From Germany and Switzerland",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-das-plakat-in-germany-and-switzerland/",
+   "date": "2026-07-19",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/07/IMG_2286.jpg?resize=1000%2C750&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "PRINT · Typography",
+   "topic": "字體與排印",
+   "region": "west",
+   "title": "The Daily Heller: Everyday Design From Everywhere in Forest Hills and Beyond",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-6/",
+   "date": "2026-11-10",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/99-typeobjt-TDC-party.jpeg?resize=1000%2C526&#038;quality=89&#038;ssl=1"
+  },
+  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -42,18 +60,18 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Room Tour of a Sharing Castle: Playphic Lab’s Screen-Printed Rooms and Virtual Castle at British Council Hong Kong",
-   "link": "https://peopleofprint.com/editorial/member/room-tour-of-a-sharing-castle-playphic-labs-screen-printed-rooms-and-virtual-castle-at-british-council-hong-kong/",
-   "date": "2026-12-17",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/IG-POST_F3-1.jpg?resize=770%2C1024&#038;quality=89&#038;ssl=1"
+   "title": "The Tree: a relief printmaker’s tribute to a 268-year-old beech",
+   "link": "https://peopleofprint.com/editorial/features/the-tree-a-relief-printmakers-tribute-to-a-268-year-old-beech/",
+   "date": "2026-12-18",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/IMG_6601.jpeg?resize=1024%2C1024&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Slanted Magazine #22, #24 and #25 eBooks",
-   "link": "https://www.slanted.de/slanted-magazine-22-24-and-25-ebooks/",
-   "date": "2026-12-17",
+   "title": "PARAMETER A",
+   "link": "https://www.slanted.de/parameter-a-2/",
+   "date": "2026-12-18",
    "image": ""
   },
   {
@@ -96,10 +114,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Candela Office: Architectural Studio Web Design",
-   "link": "https://abduzeedo.com/candela-office-architectural-studio-web-design/",
-   "date": "2026-12-17",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_candela-office-minimal-gallery-minimal-gallery.jpg"
+   "title": "Industrial Design: The Polygon Concrete Rollerball Pen",
+   "link": "https://abduzeedo.com/industrial-design-polygon-concrete-rollerball-pen/",
+   "date": "2026-12-18",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_this-concrete-rollerball-pen-brings-touch-architecture-jc-torres.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -129,6 +147,24 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/09/japan-packaging-design-awards-2027-top-prize.jpg"
   },
   {
+   "source": "PRINT · Poster Design",
+   "topic": "海報設計",
+   "region": "west",
+   "title": "The Daily Heller: Posters Were Holland’s Secret Passion",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-posters-were-hollands-secret-passion/",
+   "date": "2026-04-10",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/04/IMG_51231.jpg?resize=1000%2C1000&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "PRINT · Typography",
+   "topic": "字體與排印",
+   "region": "west",
+   "title": "The Daily Heller: Findings of a Monogrammarian",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-findings-of-a-monogrammarian/",
+   "date": "2026-10-14",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/10/Screen-Shot-2026-10-13-at-10.00.30-AM.png?resize=721%2C1024&#038;quality=80&#038;ssl=1"
+  },
+  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -141,18 +177,18 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "I Met Santa At…: Hook Studio and Empress Litho Print a Book of Vintage Department Store Santa Badges",
-   "link": "https://peopleofprint.com/editorial/member/i-met-santa-at-hook-studio-and-empress-litho-print-a-book-of-vintage-department-store-santa-badges/",
+   "title": "Room Tour of a Sharing Castle: Playphic Lab’s Screen-Printed Rooms and Virtual Castle at British Council Hong Kong",
+   "link": "https://peopleofprint.com/editorial/member/room-tour-of-a-sharing-castle-playphic-labs-screen-printed-rooms-and-virtual-castle-at-british-council-hong-kong/",
    "date": "2026-12-17",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/EmprerssBook4.jpeg?resize=1024%2C768&#038;quality=89&#038;ssl=1"
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/IG-POST_F3-1.jpg?resize=770%2C1024&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Creating Space for Shared Narratives",
-   "link": "https://www.slanted.de/creating-space-for-shared-narratives/",
-   "date": "2026-12-16",
+   "title": "Slanted Magazine #22, #24 and #25 eBooks",
+   "link": "https://www.slanted.de/slanted-magazine-22-24-and-25-ebooks/",
+   "date": "2026-12-17",
    "image": ""
   },
   {
@@ -195,10 +231,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Duo Kitchen: Playful Packaging Design by Aupe Design",
-   "link": "https://abduzeedo.com/duo-kitchen-playful-packaging-design-aupe-design/",
-   "date": "2026-12-17",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_duo-kitchen-packaging-world.jpg"
+   "title": "Topographic Motion Design Behind Spotify Wrapped 2026",
+   "link": "https://abduzeedo.com/topographic-motion-design-behind-spotify-wrapped-2026/",
+   "date": "2026-12-18",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_why-spotify-looked-topographic-maps-wrapped-2026-brand-identity.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -228,6 +264,24 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/japan-tea-shizuoka-goods.jpg"
   },
   {
+   "source": "PRINT · Poster Design",
+   "topic": "海報設計",
+   "region": "west",
+   "title": "The Daily Heller: From Parody to Pride",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-from-parody-to-pride/",
+   "date": "2026-03-19",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/03/BSS_002.jpg?resize=749%2C1024&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "PRINT · Typography",
+   "topic": "字體與排印",
+   "region": "west",
+   "title": "The Lettering Artist Snooze is a Master of Type Experimentation and Process",
+   "link": "https://www.printmag.com/typography/snooze-lettering-and-calligraffiti-artist/",
+   "date": "2026-10-06",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/09/Screenshot-2026-09-29-at-12.28.53-PM.png?resize=1000%2C567&#038;quality=80&#038;ssl=1"
+  },
+  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -240,18 +294,18 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Kitchen Kawaii: Kidnichols Draws 20 Postcards to Colour In and Send",
-   "link": "https://peopleofprint.com/disciplines/illustration/kitchen-kawaii-kidnichols-draws-20-postcards-to-colour-in-and-send/",
+   "title": "I Met Santa At…: Hook Studio and Empress Litho Print a Book of Vintage Department Store Santa Badges",
+   "link": "https://peopleofprint.com/editorial/member/i-met-santa-at-hook-studio-and-empress-litho-print-a-book-of-vintage-department-store-santa-badges/",
    "date": "2026-12-17",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/KidnocholsKawaii1.jpg?resize=1024%2C768&#038;quality=89&#038;ssl=1"
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/EmprerssBook4.jpeg?resize=1024%2C768&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Pen",
-   "link": "https://www.slanted.de/pen-2/",
-   "date": "2026-12-15",
+   "title": "Creating Space for Shared Narratives",
+   "link": "https://www.slanted.de/creating-space-for-shared-narratives/",
+   "date": "2026-12-16",
    "image": ""
   },
   {
@@ -294,10 +348,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Grilli Type Unveils the Sesame Sans Typeface",
-   "link": "https://abduzeedo.com/grilli-type-unveils-sesame-sans-typeface/",
-   "date": "2026-12-17",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/sesame-hero-1600.jpg"
+   "title": "Thredy Brand Identity Puts Flossing Into Culture",
+   "link": "https://abduzeedo.com/thredy-brand-identity-puts-flossing-culture/",
+   "date": "2026-12-18",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/thredy-hero-1600.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -327,6 +381,24 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/kyoto_sokanzu_2026_en.jpeg"
   },
   {
+   "source": "PRINT · Poster Design",
+   "topic": "海報設計",
+   "region": "west",
+   "title": "The Daily Heller: Can (Typographic) Design Emote Kindness?",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-can-typographic-design-emote-kindness/",
+   "date": "2026-02-25",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/annual-FFK-2025.gif?resize=1000%2C707&#038;ssl=1"
+  },
+  {
+   "source": "PRINT · Typography",
+   "topic": "字體與排印",
+   "region": "west",
+   "title": "Lost in Translation? A Designer’s Guide to Japanese Type",
+   "link": "https://www.printmag.com/type-tuesday/lost-in-translation-a-designers-guide-to-japanese-type/",
+   "date": "2026-09-08",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/09/J-Type-101-2.jpg?resize=1000%2C750&#038;quality=89&#038;ssl=1"
+  },
+  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -339,18 +411,18 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Rivers and Birds: Atelier Goppel-Toperngpong’s Winning Design for the New Euro Banknotes",
-   "link": "https://peopleofprint.com/editorial/features/rivers-and-birds-atelier-goppel-toperngpongs-winning-design-for-the-new-euro-banknotes/",
-   "date": "2026-12-16",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/banknote-design-proposal-h-5-front-1.jpg?resize=1024%2C529&#038;quality=89&#038;ssl=1"
+   "title": "Kitchen Kawaii: Kidnichols Draws 20 Postcards to Colour In and Send",
+   "link": "https://peopleofprint.com/disciplines/illustration/kitchen-kawaii-kidnichols-draws-20-postcards-to-colour-in-and-send/",
+   "date": "2026-12-17",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/KidnocholsKawaii1.jpg?resize=1024%2C768&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Bitcoin Typefaces",
-   "link": "https://www.slanted.de/bitcoin-typefaces/",
-   "date": "2026-12-14",
+   "title": "Pen",
+   "link": "https://www.slanted.de/pen-2/",
+   "date": "2026-12-15",
    "image": ""
   },
   {
@@ -393,10 +465,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Inside Kontrapunkt’s Brand Identity for Juno the Bakery",
-   "link": "https://abduzeedo.com/inside-kontrapunkts-brand-identity-juno-bakery/",
-   "date": "2026-12-17",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_simplicity-speaks-itself-www-kontrapunkt-com.jpg"
+   "title": "Editorial Design: 35 Years of The Big Issue Magazine Covers",
+   "link": "https://abduzeedo.com/editorial-design-35-years-big-issue-magazine-covers/",
+   "date": "2026-12-18",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_from-david-shrigley-dalai-lama-celebrating-35-it-s-nice-that.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -426,6 +498,24 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/kokuyo-design-award-winners-20265.jpg"
   },
   {
+   "source": "PRINT · Poster Design",
+   "topic": "海報設計",
+   "region": "west",
+   "title": "The Daily Heller: Bringing the Old(est) Slavic Alphabet to Virtual Life",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-laze-tripkov/",
+   "date": "2026-02-02",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/8a46b3db-cb93-4891-a3e7-df20f0af8ec6.jpg?resize=1000%2C468&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "PRINT · Typography",
+   "topic": "字體與排印",
+   "region": "west",
+   "title": "Gotham Variable and the Art of Evolution",
+   "link": "https://www.printmag.com/type-tuesday/gotham-variable-and-the-art-of-evolution/",
+   "date": "2026-08-18",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/08/FINAL_2677.jpg?resize=1000%2C563&#038;quality=89&#038;ssl=1"
+  },
+  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -438,18 +528,18 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Exhale Color: Kristen Nelson’s Aquatints on Colour, Memory and Displacement",
-   "link": "https://peopleofprint.com/printmaking/etching/exhale-color-kristen-nelsons-aquatints-on-colour-memory-and-displacement/",
+   "title": "Rivers and Birds: Atelier Goppel-Toperngpong’s Winning Design for the New Euro Banknotes",
+   "link": "https://peopleofprint.com/editorial/features/rivers-and-birds-atelier-goppel-toperngpongs-winning-design-for-the-new-euro-banknotes/",
    "date": "2026-12-16",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/KristenN5.jpeg?resize=780%2C1024&#038;quality=89&#038;ssl=1"
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/banknote-design-proposal-h-5-front-1.jpg?resize=1024%2C529&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Essenherb",
-   "link": "https://www.slanted.de/essenherb/",
-   "date": "2026-12-11",
+   "title": "Bitcoin Typefaces",
+   "link": "https://www.slanted.de/bitcoin-typefaces/",
+   "date": "2026-12-14",
    "image": ""
   },
   {
@@ -492,10 +582,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "World Architecture Day: Brand Identity by Mark Brooks",
-   "link": "https://abduzeedo.com/world-architecture-day-brand-identity-mark-brooks/",
-   "date": "2026-12-17",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_world-architecture-day-brand-identity-mark-brooks.jpg"
+   "title": "Inside Firmalt Agency’s Brand Identity for Starhaus",
+   "link": "https://abduzeedo.com/inside-firmalt-agencys-brand-identity-starhaus/",
+   "date": "2026-12-18",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_starhaus-firmalt-agency.jpg"
   },
   {
    "source": "IDEA Magazine",
