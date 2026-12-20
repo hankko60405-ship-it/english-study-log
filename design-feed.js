@@ -1,6 +1,6 @@
 // 由 update_design.py 產生，請勿手動編輯
 window.DESIGN_FEED = {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
   {
    "source": "IDEA Magazine",
@@ -28,24 +28,6 @@ window.DESIGN_FEED = {
    "link": "https://spoon-tamago.com/kota-hiragana-miniature-cities/?utm_source=rss&utm_medium=rss&utm_campaign=kota-hiragana-miniature-cities",
    "date": "2026-12-05",
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/12/kota-hiragana-cities-12-1.jpeg"
-  },
-  {
-   "source": "PRINT · Poster Design",
-   "topic": "海報設計",
-   "region": "west",
-   "title": "The Daily Heller: Das Plakat From Germany and Switzerland",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-das-plakat-in-germany-and-switzerland/",
-   "date": "2026-07-19",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/07/IMG_2286.jpg?resize=1000%2C750&#038;quality=89&#038;ssl=1"
-  },
-  {
-   "source": "PRINT · Typography",
-   "topic": "字體與排印",
-   "region": "west",
-   "title": "The Daily Heller: Everyday Design From Everywhere in Forest Hills and Beyond",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-6/",
-   "date": "2026-11-10",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/99-typeobjt-TDC-party.jpeg?resize=1000%2C526&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Grafik",
@@ -114,10 +96,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Industrial Design: The Polygon Concrete Rollerball Pen",
-   "link": "https://abduzeedo.com/industrial-design-polygon-concrete-rollerball-pen/",
-   "date": "2026-12-18",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_this-concrete-rollerball-pen-brings-touch-architecture-jc-torres.jpg"
+   "title": "Typography: Shuffle Variable by Local Type Co.",
+   "link": "https://abduzeedo.com/typography-shuffle-variable-local-type-co/",
+   "date": "2026-12-20",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_shuffle.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -145,24 +127,6 @@ window.DESIGN_FEED = {
    "link": "https://spoon-tamago.com/japan-2027-packaging-design-awards/?utm_source=rss&utm_medium=rss&utm_campaign=japan-2027-packaging-design-awards",
    "date": "2026-09-20",
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/09/japan-packaging-design-awards-2027-top-prize.jpg"
-  },
-  {
-   "source": "PRINT · Poster Design",
-   "topic": "海報設計",
-   "region": "west",
-   "title": "The Daily Heller: Posters Were Holland’s Secret Passion",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-posters-were-hollands-secret-passion/",
-   "date": "2026-04-10",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/04/IMG_51231.jpg?resize=1000%2C1000&#038;quality=89&#038;ssl=1"
-  },
-  {
-   "source": "PRINT · Typography",
-   "topic": "字體與排印",
-   "region": "west",
-   "title": "The Daily Heller: Findings of a Monogrammarian",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-findings-of-a-monogrammarian/",
-   "date": "2026-10-14",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/10/Screen-Shot-2026-10-13-at-10.00.30-AM.png?resize=721%2C1024&#038;quality=80&#038;ssl=1"
   },
   {
    "source": "Grafik",
@@ -231,10 +195,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Topographic Motion Design Behind Spotify Wrapped 2026",
-   "link": "https://abduzeedo.com/topographic-motion-design-behind-spotify-wrapped-2026/",
-   "date": "2026-12-18",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_why-spotify-looked-topographic-maps-wrapped-2026-brand-identity.jpg"
+   "title": "Book Design: Gold-Foil Craft for This Is Absolutely Real",
+   "link": "https://abduzeedo.com/book-design-gold-foil-craft-absolutely-real/",
+   "date": "2026-12-19",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_this-absolutely-real-packaging-world.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -262,24 +226,6 @@ window.DESIGN_FEED = {
    "link": "https://spoon-tamago.com/japan-tea-shizuoka-branding-project/?utm_source=rss&utm_medium=rss&utm_campaign=japan-tea-shizuoka-branding-project",
    "date": "2026-04-19",
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/japan-tea-shizuoka-goods.jpg"
-  },
-  {
-   "source": "PRINT · Poster Design",
-   "topic": "海報設計",
-   "region": "west",
-   "title": "The Daily Heller: From Parody to Pride",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-from-parody-to-pride/",
-   "date": "2026-03-19",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/03/BSS_002.jpg?resize=749%2C1024&#038;quality=89&#038;ssl=1"
-  },
-  {
-   "source": "PRINT · Typography",
-   "topic": "字體與排印",
-   "region": "west",
-   "title": "The Lettering Artist Snooze is a Master of Type Experimentation and Process",
-   "link": "https://www.printmag.com/typography/snooze-lettering-and-calligraffiti-artist/",
-   "date": "2026-10-06",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/09/Screenshot-2026-09-29-at-12.28.53-PM.png?resize=1000%2C567&#038;quality=80&#038;ssl=1"
   },
   {
    "source": "Grafik",
@@ -348,10 +294,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Thredy Brand Identity Puts Flossing Into Culture",
-   "link": "https://abduzeedo.com/thredy-brand-identity-puts-flossing-culture/",
-   "date": "2026-12-18",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/thredy-hero-1600.jpg"
+   "title": "Byron 2.0 Brand Identity by Interstate Creative Partners",
+   "link": "https://abduzeedo.com/byron-20-brand-identity-interstate-creative-partners/",
+   "date": "2026-12-19",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_byron-rebrand-interstate-creative-partners.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -379,24 +325,6 @@ window.DESIGN_FEED = {
    "link": "https://spoon-tamago.com/japanese-aquarium-penguin-relationship-flowchart/?utm_source=rss&utm_medium=rss&utm_campaign=japanese-aquarium-penguin-relationship-flowchart",
    "date": "2026-04-15",
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/kyoto_sokanzu_2026_en.jpeg"
-  },
-  {
-   "source": "PRINT · Poster Design",
-   "topic": "海報設計",
-   "region": "west",
-   "title": "The Daily Heller: Can (Typographic) Design Emote Kindness?",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-can-typographic-design-emote-kindness/",
-   "date": "2026-02-25",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/annual-FFK-2025.gif?resize=1000%2C707&#038;ssl=1"
-  },
-  {
-   "source": "PRINT · Typography",
-   "topic": "字體與排印",
-   "region": "west",
-   "title": "Lost in Translation? A Designer’s Guide to Japanese Type",
-   "link": "https://www.printmag.com/type-tuesday/lost-in-translation-a-designers-guide-to-japanese-type/",
-   "date": "2026-09-08",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/09/J-Type-101-2.jpg?resize=1000%2C750&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Grafik",
@@ -465,10 +393,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Editorial Design: 35 Years of The Big Issue Magazine Covers",
-   "link": "https://abduzeedo.com/editorial-design-35-years-big-issue-magazine-covers/",
-   "date": "2026-12-18",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_from-david-shrigley-dalai-lama-celebrating-35-it-s-nice-that.jpg"
+   "title": "Design Harder Book Design by No Ideas for Erik Carter",
+   "link": "https://abduzeedo.com/design-harder-book-design-no-ideas-erik-carter/",
+   "date": "2026-12-19",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_design-harder-erik-carter-book-ideas.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -496,24 +424,6 @@ window.DESIGN_FEED = {
    "link": "https://spoon-tamago.com/winners-of-the-2026-kokuyo-design-awards/?utm_source=rss&utm_medium=rss&utm_campaign=winners-of-the-2026-kokuyo-design-awards",
    "date": "2026-04-05",
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/kokuyo-design-award-winners-20265.jpg"
-  },
-  {
-   "source": "PRINT · Poster Design",
-   "topic": "海報設計",
-   "region": "west",
-   "title": "The Daily Heller: Bringing the Old(est) Slavic Alphabet to Virtual Life",
-   "link": "https://www.printmag.com/daily-heller/the-daily-heller-laze-tripkov/",
-   "date": "2026-02-02",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/8a46b3db-cb93-4891-a3e7-df20f0af8ec6.jpg?resize=1000%2C468&#038;quality=89&#038;ssl=1"
-  },
-  {
-   "source": "PRINT · Typography",
-   "topic": "字體與排印",
-   "region": "west",
-   "title": "Gotham Variable and the Art of Evolution",
-   "link": "https://www.printmag.com/type-tuesday/gotham-variable-and-the-art-of-evolution/",
-   "date": "2026-08-18",
-   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/08/FINAL_2677.jpg?resize=1000%2C563&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Grafik",
@@ -582,10 +492,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Inside Firmalt Agency’s Brand Identity for Starhaus",
-   "link": "https://abduzeedo.com/inside-firmalt-agencys-brand-identity-starhaus/",
-   "date": "2026-12-18",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_starhaus-firmalt-agency.jpg"
+   "title": "Interactive Design for IBM Quantum Client Stories by FIELD.IO",
+   "link": "https://abduzeedo.com/interactive-design-ibm-quantum-client-stories-fieldio/",
+   "date": "2026-12-19",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_ibm-quantum-client-stories-field-io.jpg"
   },
   {
    "source": "IDEA Magazine",
