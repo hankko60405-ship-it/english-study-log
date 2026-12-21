@@ -1,6 +1,6 @@
 // 由 update_design.py 產生，請勿手動編輯
 window.DESIGN_FEED = {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
   {
    "source": "IDEA Magazine",
@@ -96,10 +96,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Typography: Shuffle Variable by Local Type Co.",
-   "link": "https://abduzeedo.com/typography-shuffle-variable-local-type-co/",
+   "title": "How Koto Reimagined the AWS Brand Identity",
+   "link": "https://abduzeedo.com/how-koto-reimagined-aws-brand-identity/",
    "date": "2026-12-20",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_shuffle.jpg"
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/aws-hero-1600.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -195,10 +195,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Book Design: Gold-Foil Craft for This Is Absolutely Real",
-   "link": "https://abduzeedo.com/book-design-gold-foil-craft-absolutely-real/",
-   "date": "2026-12-19",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_this-absolutely-real-packaging-world.jpg"
+   "title": "Best of the Week: Pentagram, Klim Type Foundry, and AREA 17",
+   "link": "https://abduzeedo.com/best-week-pentagram-klim-type-foundry-and-area-17/",
+   "date": "2026-12-20",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_best-of-week-2026-W51.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -294,10 +294,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Byron 2.0 Brand Identity by Interstate Creative Partners",
-   "link": "https://abduzeedo.com/byron-20-brand-identity-interstate-creative-partners/",
-   "date": "2026-12-19",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_byron-rebrand-interstate-creative-partners.jpg"
+   "title": "Typography: Shuffle Variable by Local Type Co.",
+   "link": "https://abduzeedo.com/typography-shuffle-variable-local-type-co/",
+   "date": "2026-12-20",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_shuffle.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -393,10 +393,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Design Harder Book Design by No Ideas for Erik Carter",
-   "link": "https://abduzeedo.com/design-harder-book-design-no-ideas-erik-carter/",
-   "date": "2026-12-19",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_design-harder-erik-carter-book-ideas.jpg"
+   "title": "Field Unit: Disciplined Minimalist Web Design",
+   "link": "https://abduzeedo.com/field-unit-disciplined-minimalist-web-design/",
+   "date": "2026-12-20",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_field-unit-minimal-gallery-minimal-gallery.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -492,10 +492,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Interactive Design for IBM Quantum Client Stories by FIELD.IO",
-   "link": "https://abduzeedo.com/interactive-design-ibm-quantum-client-stories-fieldio/",
+   "title": "Book Design: Gold-Foil Craft for This Is Absolutely Real",
+   "link": "https://abduzeedo.com/book-design-gold-foil-craft-absolutely-real/",
    "date": "2026-12-19",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_ibm-quantum-client-stories-field-io.jpg"
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_this-absolutely-real-packaging-world.jpg"
   },
   {
    "source": "IDEA Magazine",
