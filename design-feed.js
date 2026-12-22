@@ -1,6 +1,6 @@
 // 由 update_design.py 產生，請勿手動編輯
 window.DESIGN_FEED = {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "items": [
   {
    "source": "IDEA Magazine",
@@ -42,28 +42,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "The Tree: a relief printmaker’s tribute to a 268-year-old beech",
-   "link": "https://peopleofprint.com/editorial/features/the-tree-a-relief-printmakers-tribute-to-a-268-year-old-beech/",
-   "date": "2026-12-18",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/IMG_6601.jpeg?resize=1024%2C1024&#038;quality=89&#038;ssl=1"
+   "title": "Ugly Books: Colourful Sketchbooks Built on the Idea That Beauty Has No Rules",
+   "link": "https://peopleofprint.com/shop/ugly-books-colourful-sketchbooks-built-on-the-idea-that-beauty-has-no-rules/",
+   "date": "2026-12-21",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/UB-01-PLUTO_01_960x_crop_center.webp?resize=960%2C960&#038;quality=80&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "PARAMETER A",
-   "link": "https://www.slanted.de/parameter-a-2/",
-   "date": "2026-12-18",
+   "title": "BOUNCE 2027",
+   "link": "https://www.slanted.de/bounce-2027-design-conference-dublin/",
+   "date": "2026-12-21",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Pictograms assembled from machine parts speak for OBLIGE SUPPLY",
-   "link": "https://mindsparklemag.com/designs/pictograms-assembled-from-machine-parts-speak-for-oblige-supply",
-   "date": "2026-12-17",
-   "image": "https://mindsparklemag.com/storage/media/34086/oblige-supply-pictogram-signage-hard-hat-brand-identity-local-remote-mindsparkle-mag-1.jpg"
+   "title": "Tessel's glass cells rest at -196 °C until a therapy needs them",
+   "link": "https://mindsparklemag.com/designs/tessels-glass-cells-rest-at-196-c-until-a-therapy-needs-them",
+   "date": "2026-12-21",
+   "image": "https://mindsparklemag.com/storage/media/34205/tessel-cell-banking-brand-identity-logo-and-app-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -96,10 +96,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "How Koto Reimagined the AWS Brand Identity",
-   "link": "https://abduzeedo.com/how-koto-reimagined-aws-brand-identity/",
-   "date": "2026-12-20",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/aws-hero-1600.jpg"
+   "title": "Typography: The Foundry Types Releases Foundry Æterna",
+   "link": "https://abduzeedo.com/typography-foundry-types-releases-foundry-aeterna/",
+   "date": "2026-12-21",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_foundry-types-tackles-typographic-sameness-foundry-terna-brand-identity.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -141,28 +141,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Room Tour of a Sharing Castle: Playphic Lab’s Screen-Printed Rooms and Virtual Castle at British Council Hong Kong",
-   "link": "https://peopleofprint.com/editorial/member/room-tour-of-a-sharing-castle-playphic-labs-screen-printed-rooms-and-virtual-castle-at-british-council-hong-kong/",
-   "date": "2026-12-17",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/IG-POST_F3-1.jpg?resize=770%2C1024&#038;quality=89&#038;ssl=1"
+   "title": "Blaze Type: An Independent Type Foundry Drawing Letters for Today",
+   "link": "https://peopleofprint.com/disciplines/typography/blaze-type-an-independent-type-foundry-drawing-letters-for-today/",
+   "date": "2026-12-21",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/blaze-type-article-betsson-sans-18-1600x900-1.webp?resize=1024%2C576&#038;quality=80&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Slanted Magazine #22, #24 and #25 eBooks",
-   "link": "https://www.slanted.de/slanted-magazine-22-24-and-25-ebooks/",
-   "date": "2026-12-17",
+   "title": "Wassmer Reglet",
+   "link": "https://www.slanted.de/wassmer-reglet/",
+   "date": "2026-12-21",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Hagros sells Polish wool with fleece close-ups and a blocky little sheep",
-   "link": "https://mindsparklemag.com/designs/hagros-sells-polish-wool-with-fleece-close-ups-and-a-blocky-little-sheep",
-   "date": "2026-12-16",
-   "image": "https://mindsparklemag.com/storage/media/34104/hagros-polish-sheep-wool-brand-identity-cover-mindsparkle-mag-1.jpg"
+   "title": "A keyhole formed between two R's unlocks Rudin's heirloom jewellery",
+   "link": "https://mindsparklemag.com/designs/a-keyhole-formed-between-two-rs-unlocks-rudins-heirloom-jewellery",
+   "date": "2026-12-21",
+   "image": "https://mindsparklemag.com/storage/media/34119/rudin-fine-jewellery-red-brand-identity-monogram-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -195,10 +195,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Best of the Week: Pentagram, Klim Type Foundry, and AREA 17",
-   "link": "https://abduzeedo.com/best-week-pentagram-klim-type-foundry-and-area-17/",
-   "date": "2026-12-20",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_best-of-week-2026-W51.jpg"
+   "title": "Dentally Brand Identity Turns Practice Data Into Flow",
+   "link": "https://abduzeedo.com/dentally-brand-identity-turns-practice-data-flow/",
+   "date": "2026-12-21",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/dentally-hero-1600.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -240,28 +240,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "I Met Santa At…: Hook Studio and Empress Litho Print a Book of Vintage Department Store Santa Badges",
-   "link": "https://peopleofprint.com/editorial/member/i-met-santa-at-hook-studio-and-empress-litho-print-a-book-of-vintage-department-store-santa-badges/",
-   "date": "2026-12-17",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/EmprerssBook4.jpeg?resize=1024%2C768&#038;quality=89&#038;ssl=1"
+   "title": "The Tree: a relief printmaker’s tribute to a 268-year-old beech",
+   "link": "https://peopleofprint.com/editorial/features/the-tree-a-relief-printmakers-tribute-to-a-268-year-old-beech/",
+   "date": "2026-12-18",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/IMG_6601.jpeg?resize=1024%2C1024&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Creating Space for Shared Narratives",
-   "link": "https://www.slanted.de/creating-space-for-shared-narratives/",
-   "date": "2026-12-16",
+   "title": "PARAMETER A",
+   "link": "https://www.slanted.de/parameter-a-2/",
+   "date": "2026-12-18",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Biblo turns an open book into the door to Denmark's digital libraries",
-   "link": "https://mindsparklemag.com/designs/biblo-turns-an-open-book-into-the-door-to-denmarks-digital-libraries",
-   "date": "2026-12-16",
-   "image": "https://mindsparklemag.com/storage/media/34078/biblo-library-app-icons-visual-identity-e-types-mindsparkle-mag-1.jpg"
+   "title": "Pictograms assembled from machine parts speak for OBLIGE SUPPLY",
+   "link": "https://mindsparklemag.com/designs/pictograms-assembled-from-machine-parts-speak-for-oblige-supply",
+   "date": "2026-12-17",
+   "image": "https://mindsparklemag.com/storage/media/34086/oblige-supply-pictogram-signage-hard-hat-brand-identity-local-remote-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -294,10 +294,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Typography: Shuffle Variable by Local Type Co.",
-   "link": "https://abduzeedo.com/typography-shuffle-variable-local-type-co/",
-   "date": "2026-12-20",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_shuffle.jpg"
+   "title": "North Sea Jazz 50: Kinetic Brand Identity by Studio Dumbar",
+   "link": "https://abduzeedo.com/north-sea-jazz-50-kinetic-brand-identity-studio-dumbar/",
+   "date": "2026-12-21",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_north-sea-jazz-50-studiodumbar-com.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -339,28 +339,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Kitchen Kawaii: Kidnichols Draws 20 Postcards to Colour In and Send",
-   "link": "https://peopleofprint.com/disciplines/illustration/kitchen-kawaii-kidnichols-draws-20-postcards-to-colour-in-and-send/",
+   "title": "Room Tour of a Sharing Castle: Playphic Lab’s Screen-Printed Rooms and Virtual Castle at British Council Hong Kong",
+   "link": "https://peopleofprint.com/editorial/member/room-tour-of-a-sharing-castle-playphic-labs-screen-printed-rooms-and-virtual-castle-at-british-council-hong-kong/",
    "date": "2026-12-17",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/KidnocholsKawaii1.jpg?resize=1024%2C768&#038;quality=89&#038;ssl=1"
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/IG-POST_F3-1.jpg?resize=770%2C1024&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Pen",
-   "link": "https://www.slanted.de/pen-2/",
-   "date": "2026-12-15",
+   "title": "Slanted Magazine #22, #24 and #25 eBooks",
+   "link": "https://www.slanted.de/slanted-magazine-22-24-and-25-ebooks/",
+   "date": "2026-12-17",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Michael Clasen: Selling Type Like a Fashion Label",
-   "link": "https://mindsparklemag.com/designs/michael-clasen-selling-type-like-a-fashion-label",
+   "title": "Hagros sells Polish wool with fleece close-ups and a blocky little sheep",
+   "link": "https://mindsparklemag.com/designs/hagros-sells-polish-wool-with-fleece-close-ups-and-a-blocky-little-sheep",
    "date": "2026-12-16",
-   "image": "https://mindsparklemag.com/storage/media/33977/michael-clasen-kimera-type-foundry-founder-with-kmr-apparat-interview-mindsparkle-mag-1.jpg"
+   "image": "https://mindsparklemag.com/storage/media/34104/hagros-polish-sheep-wool-brand-identity-cover-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -393,10 +393,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Field Unit: Disciplined Minimalist Web Design",
-   "link": "https://abduzeedo.com/field-unit-disciplined-minimalist-web-design/",
+   "title": "How Koto Reimagined the AWS Brand Identity",
+   "link": "https://abduzeedo.com/how-koto-reimagined-aws-brand-identity/",
    "date": "2026-12-20",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_field-unit-minimal-gallery-minimal-gallery.jpg"
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/aws-hero-1600.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -438,28 +438,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Rivers and Birds: Atelier Goppel-Toperngpong’s Winning Design for the New Euro Banknotes",
-   "link": "https://peopleofprint.com/editorial/features/rivers-and-birds-atelier-goppel-toperngpongs-winning-design-for-the-new-euro-banknotes/",
-   "date": "2026-12-16",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/banknote-design-proposal-h-5-front-1.jpg?resize=1024%2C529&#038;quality=89&#038;ssl=1"
+   "title": "I Met Santa At…: Hook Studio and Empress Litho Print a Book of Vintage Department Store Santa Badges",
+   "link": "https://peopleofprint.com/editorial/member/i-met-santa-at-hook-studio-and-empress-litho-print-a-book-of-vintage-department-store-santa-badges/",
+   "date": "2026-12-17",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/EmprerssBook4.jpeg?resize=1024%2C768&#038;quality=89&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Bitcoin Typefaces",
-   "link": "https://www.slanted.de/bitcoin-typefaces/",
-   "date": "2026-12-14",
+   "title": "Creating Space for Shared Narratives",
+   "link": "https://www.slanted.de/creating-space-for-shared-narratives/",
+   "date": "2026-12-16",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Equinox",
-   "link": "https://mindsparklemag.com/website/equinox",
+   "title": "Biblo turns an open book into the door to Denmark's digital libraries",
+   "link": "https://mindsparklemag.com/designs/biblo-turns-an-open-book-into-the-door-to-denmarks-digital-libraries",
    "date": "2026-12-16",
-   "image": "https://mindsparklemag.com/storage/media/34021/equinox-website-redesign-luxury-fitness-savoirfaire-web-design-mindsparkle-mag-1.jpg"
+   "image": "https://mindsparklemag.com/storage/media/34078/biblo-library-app-icons-visual-identity-e-types-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -492,10 +492,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Book Design: Gold-Foil Craft for This Is Absolutely Real",
-   "link": "https://abduzeedo.com/book-design-gold-foil-craft-absolutely-real/",
-   "date": "2026-12-19",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_this-absolutely-real-packaging-world.jpg"
+   "title": "Best of the Week: Pentagram, Klim Type Foundry, and AREA 17",
+   "link": "https://abduzeedo.com/best-week-pentagram-klim-type-foundry-and-area-17/",
+   "date": "2026-12-20",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_best-of-week-2026-W51.jpg"
   },
   {
    "source": "IDEA Magazine",
