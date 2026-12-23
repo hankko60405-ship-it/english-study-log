@@ -1,6 +1,6 @@
 // 由 update_design.py 產生，請勿手動編輯
 window.DESIGN_FEED = {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
   {
    "source": "IDEA Magazine",
@@ -30,6 +30,24 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/12/kota-hiragana-cities-12-1.jpeg"
   },
   {
+   "source": "PRINT · Poster Design",
+   "topic": "海報設計",
+   "region": "west",
+   "title": "The Daily Heller: Das Plakat From Germany and Switzerland",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-das-plakat-in-germany-and-switzerland/",
+   "date": "2026-07-19",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/07/IMG_2286.jpg?resize=1000%2C750&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "PRINT · Typography",
+   "topic": "字體與排印",
+   "region": "west",
+   "title": "The Daily Heller: Everyday Design From Everywhere in Forest Hills and Beyond",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-6/",
+   "date": "2026-11-10",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/99-typeobjt-TDC-party.jpeg?resize=1000%2C526&#038;quality=89&#038;ssl=1"
+  },
+  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -42,28 +60,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Ugly Books: Colourful Sketchbooks Built on the Idea That Beauty Has No Rules",
-   "link": "https://peopleofprint.com/shop/ugly-books-colourful-sketchbooks-built-on-the-idea-that-beauty-has-no-rules/",
-   "date": "2026-12-21",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/UB-01-PLUTO_01_960x_crop_center.webp?resize=960%2C960&#038;quality=80&#038;ssl=1"
+   "title": "Say Hello: 20 Printmakers, Designers and Publishers From Our New Community",
+   "link": "https://peopleofprint.com/editorial/features/say-hello-20-printmakers-designers-and-publishers-from-our-new-community/",
+   "date": "2026-12-22",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/LeneMembershowcase.webp?resize=1024%2C682&#038;quality=80&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "BOUNCE 2027",
-   "link": "https://www.slanted.de/bounce-2027-design-conference-dublin/",
-   "date": "2026-12-21",
-   "image": ""
+   "title": "Slanted Winter Break 2026 / 2027 + Warehouse Sale",
+   "link": "https://www.slanted.de/slanted-winter-break-2026-2027-warehouse-sale/",
+   "date": "2026-12-22",
+   "image": "https://s.w.org/images/core/emoji/15.0.3/72x72/1f609.png"
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Tessel's glass cells rest at -196 °C until a therapy needs them",
-   "link": "https://mindsparklemag.com/designs/tessels-glass-cells-rest-at-196-c-until-a-therapy-needs-them",
-   "date": "2026-12-21",
-   "image": "https://mindsparklemag.com/storage/media/34205/tessel-cell-banking-brand-identity-logo-and-app-mindsparkle-mag-1.jpg"
+   "title": "A connect-the-dots calendar reveals a lucky charm every month",
+   "link": "https://mindsparklemag.com/designs/a-connect-the-dots-calendar-reveals-a-lucky-charm-every-month",
+   "date": "2026-12-22",
+   "image": "https://mindsparklemag.com/storage/media/34136/calendario-ltda-2027-connect-the-dots-calendar-polar-cover-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -78,10 +96,10 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "Blackletter, burgers and British eccentricity: Interstate gives Byron a new lease of life",
-   "link": "https://bpando.org/2026/12/17/byron-burgers-britishness-interstate/",
-   "date": "2026-12-17",
-   "image": "https://bpando.org/wp-content/uploads/byron-interstate-brand-identity-design-bpo-review-logo-wordmark-black-1024x576.avif"
+   "title": "Gorgeously gloopy type and a charming little “goat sucker”: Saint-Urbain’s beautiful, mildly unhinged identity for Casa Macha",
+   "link": "https://bpando.org/2026/12/22/saint-urbain-casa-macha-salsa/",
+   "date": "2026-12-22",
+   "image": "https://bpando.org/wp-content/uploads/casa-macha-saint-urbain-brand-identity-design-bpo-review-wordmark-logo-1024x576.avif"
   },
   {
    "source": "Creative Boom",
@@ -96,10 +114,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Typography: The Foundry Types Releases Foundry Æterna",
-   "link": "https://abduzeedo.com/typography-foundry-types-releases-foundry-aeterna/",
-   "date": "2026-12-21",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_foundry-types-tackles-typographic-sameness-foundry-terna-brand-identity.jpg"
+   "title": "DNCO’s 70th Anniversary Graphic Design for Kettle’s Yard",
+   "link": "https://abduzeedo.com/dncos-70th-anniversary-graphic-design-kettles-yard/",
+   "date": "2026-12-22",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_dnco-s-warm-70th-anniversary-identity-kettle-creative-boom.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -129,6 +147,24 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/09/japan-packaging-design-awards-2027-top-prize.jpg"
   },
   {
+   "source": "PRINT · Poster Design",
+   "topic": "海報設計",
+   "region": "west",
+   "title": "The Daily Heller: Posters Were Holland’s Secret Passion",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-posters-were-hollands-secret-passion/",
+   "date": "2026-04-10",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/04/IMG_51231.jpg?resize=1000%2C1000&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "PRINT · Typography",
+   "topic": "字體與排印",
+   "region": "west",
+   "title": "The Daily Heller: Findings of a Monogrammarian",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-findings-of-a-monogrammarian/",
+   "date": "2026-10-14",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/10/Screen-Shot-2026-10-13-at-10.00.30-AM.png?resize=721%2C1024&#038;quality=80&#038;ssl=1"
+  },
+  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -141,17 +177,17 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Blaze Type: An Independent Type Foundry Drawing Letters for Today",
-   "link": "https://peopleofprint.com/disciplines/typography/blaze-type-an-independent-type-foundry-drawing-letters-for-today/",
-   "date": "2026-12-21",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/blaze-type-article-betsson-sans-18-1600x900-1.webp?resize=1024%2C576&#038;quality=80&#038;ssl=1"
+   "title": "Over 125 Years of Speedball Putting the Right Tools in Artists’ Hands",
+   "link": "https://peopleofprint.com/shop/over-125-years-of-speedball-putting-the-right-tools-in-artists-hands/",
+   "date": "2026-12-22",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-13.50.44.png?ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Wassmer Reglet",
-   "link": "https://www.slanted.de/wassmer-reglet/",
+   "title": "BOUNCE 2027",
+   "link": "https://www.slanted.de/bounce-2027-design-conference-dublin/",
    "date": "2026-12-21",
    "image": ""
   },
@@ -159,10 +195,10 @@ window.DESIGN_FEED = {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "A keyhole formed between two R's unlocks Rudin's heirloom jewellery",
-   "link": "https://mindsparklemag.com/designs/a-keyhole-formed-between-two-rs-unlocks-rudins-heirloom-jewellery",
-   "date": "2026-12-21",
-   "image": "https://mindsparklemag.com/storage/media/34119/rudin-fine-jewellery-red-brand-identity-monogram-mindsparkle-mag-1.jpg"
+   "title": "Greenlock",
+   "link": "https://mindsparklemag.com/website/greenlock",
+   "date": "2026-12-22",
+   "image": "https://mindsparklemag.com/storage/media/34160/greenlock-wealth-oversight-website-home-page-obel-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -177,10 +213,10 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "Bold Scandinavia’s sharp, smart, and site-specific new identity for Stockholm art gallery Bonniers Konsthall",
-   "link": "https://bpando.org/2026/12/16/bold-scandinavia-art-gallery-bonniers-konsthall/",
-   "date": "2026-12-16",
-   "image": "https://bpando.org/wp-content/uploads/bold-scandinavia-bonniers-konsthall-brand-identity-design-bpo-review-wordmark-orange-1024x576.avif"
+   "title": "Blackletter, burgers and British eccentricity: Interstate gives Byron a new lease of life",
+   "link": "https://bpando.org/2026/12/17/byron-burgers-britishness-interstate/",
+   "date": "2026-12-17",
+   "image": "https://bpando.org/wp-content/uploads/byron-interstate-brand-identity-design-bpo-review-logo-wordmark-black-1024x576.avif"
   },
   {
    "source": "Creative Boom",
@@ -195,10 +231,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Dentally Brand Identity Turns Practice Data Into Flow",
-   "link": "https://abduzeedo.com/dentally-brand-identity-turns-practice-data-flow/",
-   "date": "2026-12-21",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/dentally-hero-1600.jpg"
+   "title": "Packaging: Luso Brand Identity by Bulletproof",
+   "link": "https://abduzeedo.com/packaging-luso-brand-identity-bulletproof/",
+   "date": "2026-12-22",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/luso-hero-1600.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -228,6 +264,24 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/japan-tea-shizuoka-goods.jpg"
   },
   {
+   "source": "PRINT · Poster Design",
+   "topic": "海報設計",
+   "region": "west",
+   "title": "The Daily Heller: From Parody to Pride",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-from-parody-to-pride/",
+   "date": "2026-03-19",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/03/BSS_002.jpg?resize=749%2C1024&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "PRINT · Typography",
+   "topic": "字體與排印",
+   "region": "west",
+   "title": "The Lettering Artist Snooze is a Master of Type Experimentation and Process",
+   "link": "https://www.printmag.com/typography/snooze-lettering-and-calligraffiti-artist/",
+   "date": "2026-10-06",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/09/Screenshot-2026-09-29-at-12.28.53-PM.png?resize=1000%2C567&#038;quality=80&#038;ssl=1"
+  },
+  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -240,28 +294,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "The Tree: a relief printmaker’s tribute to a 268-year-old beech",
-   "link": "https://peopleofprint.com/editorial/features/the-tree-a-relief-printmakers-tribute-to-a-268-year-old-beech/",
-   "date": "2026-12-18",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/IMG_6601.jpeg?resize=1024%2C1024&#038;quality=89&#038;ssl=1"
+   "title": "Zetafonts Turns 25 and Teams Up with David Carson",
+   "link": "https://peopleofprint.com/disciplines/typography/zetafonts-turns-25-and-teams-up-with-david-carson/",
+   "date": "2026-12-22",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-13.23.58.png?resize=1024%2C507&#038;quality=80&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "PARAMETER A",
-   "link": "https://www.slanted.de/parameter-a-2/",
-   "date": "2026-12-18",
+   "title": "Wassmer Reglet",
+   "link": "https://www.slanted.de/wassmer-reglet/",
+   "date": "2026-12-21",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Pictograms assembled from machine parts speak for OBLIGE SUPPLY",
-   "link": "https://mindsparklemag.com/designs/pictograms-assembled-from-machine-parts-speak-for-oblige-supply",
-   "date": "2026-12-17",
-   "image": "https://mindsparklemag.com/storage/media/34086/oblige-supply-pictogram-signage-hard-hat-brand-identity-local-remote-mindsparkle-mag-1.jpg"
+   "title": "Tessel's glass cells rest at -196 °C until a therapy needs them",
+   "link": "https://mindsparklemag.com/designs/tessels-glass-cells-rest-at-196-c-until-a-therapy-needs-them",
+   "date": "2026-12-21",
+   "image": "https://mindsparklemag.com/storage/media/34205/tessel-cell-banking-brand-identity-logo-and-app-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -276,10 +330,10 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "Studio Bookmark’s identity for Death Valley Nails is a sumptuous exercise in all that’s esoteric and beautiful",
-   "link": "https://bpando.org/2026/12/10/studio-bookmark-death-valley-nails-brand-identity-design/",
-   "date": "2026-12-10",
-   "image": "https://bpando.org/wp-content/uploads/Studio-Bookmark-Death-Valley-nails-brand-identity-design-bpo-review-body-lotion.jpg"
+   "title": "Bold Scandinavia’s sharp, smart, and site-specific new identity for Stockholm art gallery Bonniers Konsthall",
+   "link": "https://bpando.org/2026/12/16/bold-scandinavia-art-gallery-bonniers-konsthall/",
+   "date": "2026-12-16",
+   "image": "https://bpando.org/wp-content/uploads/bold-scandinavia-bonniers-konsthall-brand-identity-design-bpo-review-wordmark-orange-1024x576.avif"
   },
   {
    "source": "Creative Boom",
@@ -294,10 +348,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "North Sea Jazz 50: Kinetic Brand Identity by Studio Dumbar",
-   "link": "https://abduzeedo.com/north-sea-jazz-50-kinetic-brand-identity-studio-dumbar/",
-   "date": "2026-12-21",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_north-sea-jazz-50-studiodumbar-com.jpg"
+   "title": "Julie Richoz: Minimalist Portfolio Web Design",
+   "link": "https://abduzeedo.com/julie-richoz-minimalist-portfolio-web-design/",
+   "date": "2026-12-22",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_julie-richoz-minimal-gallery-minimal-gal_v2.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -327,6 +381,24 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/kyoto_sokanzu_2026_en.jpeg"
   },
   {
+   "source": "PRINT · Poster Design",
+   "topic": "海報設計",
+   "region": "west",
+   "title": "The Daily Heller: Can (Typographic) Design Emote Kindness?",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-can-typographic-design-emote-kindness/",
+   "date": "2026-02-25",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/annual-FFK-2025.gif?resize=1000%2C707&#038;ssl=1"
+  },
+  {
+   "source": "PRINT · Typography",
+   "topic": "字體與排印",
+   "region": "west",
+   "title": "Lost in Translation? A Designer’s Guide to Japanese Type",
+   "link": "https://www.printmag.com/type-tuesday/lost-in-translation-a-designers-guide-to-japanese-type/",
+   "date": "2026-09-08",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/09/J-Type-101-2.jpg?resize=1000%2C750&#038;quality=89&#038;ssl=1"
+  },
+  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -339,28 +411,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "Room Tour of a Sharing Castle: Playphic Lab’s Screen-Printed Rooms and Virtual Castle at British Council Hong Kong",
-   "link": "https://peopleofprint.com/editorial/member/room-tour-of-a-sharing-castle-playphic-labs-screen-printed-rooms-and-virtual-castle-at-british-council-hong-kong/",
-   "date": "2026-12-17",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/IG-POST_F3-1.jpg?resize=770%2C1024&#038;quality=89&#038;ssl=1"
+   "title": "Manhole Covers of the World – A Printed Celebration of the Designs Beneath Our Feet",
+   "link": "https://peopleofprint.com/disciplines/graphic-design/manhole-covers-of-the-world-a-printed-celebration-of-the-designs-beneath-our-feet/",
+   "date": "2026-12-22",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/MHCbookvisuals2.webp?resize=1024%2C680&#038;quality=80&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Slanted Magazine #22, #24 and #25 eBooks",
-   "link": "https://www.slanted.de/slanted-magazine-22-24-and-25-ebooks/",
-   "date": "2026-12-17",
+   "title": "PARAMETER A",
+   "link": "https://www.slanted.de/parameter-a-2/",
+   "date": "2026-12-18",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Hagros sells Polish wool with fleece close-ups and a blocky little sheep",
-   "link": "https://mindsparklemag.com/designs/hagros-sells-polish-wool-with-fleece-close-ups-and-a-blocky-little-sheep",
-   "date": "2026-12-16",
-   "image": "https://mindsparklemag.com/storage/media/34104/hagros-polish-sheep-wool-brand-identity-cover-mindsparkle-mag-1.jpg"
+   "title": "A keyhole formed between two R's unlocks Rudin's heirloom jewellery",
+   "link": "https://mindsparklemag.com/designs/a-keyhole-formed-between-two-rs-unlocks-rudins-heirloom-jewellery",
+   "date": "2026-12-21",
+   "image": "https://mindsparklemag.com/storage/media/34119/rudin-fine-jewellery-red-brand-identity-monogram-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -375,10 +447,10 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "DXD Studio’s MAOWOO cat food packaging turns a brand name into a cat face, because cats rule",
-   "link": "https://bpando.org/2026/12/09/welcome-to-the-meowtrix-maowoo-cat-food-packaging/",
-   "date": "2026-12-09",
-   "image": "https://bpando.org/wp-content/uploads/maowoo-cat-food-packaging-dxd-studio-bpo-review-cat-box.jpg"
+   "title": "Studio Bookmark’s identity for Death Valley Nails is a sumptuous exercise in all that’s esoteric and beautiful",
+   "link": "https://bpando.org/2026/12/10/studio-bookmark-death-valley-nails-brand-identity-design/",
+   "date": "2026-12-10",
+   "image": "https://bpando.org/wp-content/uploads/Studio-Bookmark-Death-Valley-nails-brand-identity-design-bpo-review-body-lotion.jpg"
   },
   {
    "source": "Creative Boom",
@@ -393,10 +465,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "How Koto Reimagined the AWS Brand Identity",
-   "link": "https://abduzeedo.com/how-koto-reimagined-aws-brand-identity/",
-   "date": "2026-12-20",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/aws-hero-1600.jpg"
+   "title": "Paper Palette: Sustainable Packaging Design by AROS Group",
+   "link": "https://abduzeedo.com/paper-palette-sustainable-packaging-design-aros-group/",
+   "date": "2026-12-22",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_can-you-design-makeup-palette-using-paper-dieline.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -426,6 +498,24 @@ window.DESIGN_FEED = {
    "image": "https://spoon-tamago.com/wp-content/uploads/2026/04/kokuyo-design-award-winners-20265.jpg"
   },
   {
+   "source": "PRINT · Poster Design",
+   "topic": "海報設計",
+   "region": "west",
+   "title": "The Daily Heller: Bringing the Old(est) Slavic Alphabet to Virtual Life",
+   "link": "https://www.printmag.com/daily-heller/the-daily-heller-laze-tripkov/",
+   "date": "2026-02-02",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/02/8a46b3db-cb93-4891-a3e7-df20f0af8ec6.jpg?resize=1000%2C468&#038;quality=89&#038;ssl=1"
+  },
+  {
+   "source": "PRINT · Typography",
+   "topic": "字體與排印",
+   "region": "west",
+   "title": "Gotham Variable and the Art of Evolution",
+   "link": "https://www.printmag.com/type-tuesday/gotham-variable-and-the-art-of-evolution/",
+   "date": "2026-08-18",
+   "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/08/FINAL_2677.jpg?resize=1000%2C563&#038;quality=89&#038;ssl=1"
+  },
+  {
    "source": "Grafik",
    "topic": "平面設計",
    "region": "west",
@@ -438,28 +528,28 @@ window.DESIGN_FEED = {
    "source": "People of Print",
    "topic": "印刷與平面",
    "region": "west",
-   "title": "I Met Santa At…: Hook Studio and Empress Litho Print a Book of Vintage Department Store Santa Badges",
-   "link": "https://peopleofprint.com/editorial/member/i-met-santa-at-hook-studio-and-empress-litho-print-a-book-of-vintage-department-store-santa-badges/",
-   "date": "2026-12-17",
-   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/EmprerssBook4.jpeg?resize=1024%2C768&#038;quality=89&#038;ssl=1"
+   "title": "border_less EDITIONS Pop-Up: Screen Printed Artist Editions at Galeri Bosfor, Istanbul",
+   "link": "https://peopleofprint.com/editorial/features/border_less-editions-pop-up-screen-printed-artist-editions-at-galeri-bosfor-istanbul/",
+   "date": "2026-12-22",
+   "image": "https://i0.wp.com/peopleofprint.com/wp-content/uploads/2026/12/DSC3906d-1.webp?resize=769%2C1024&#038;quality=80&#038;ssl=1"
   },
   {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Creating Space for Shared Narratives",
-   "link": "https://www.slanted.de/creating-space-for-shared-narratives/",
-   "date": "2026-12-16",
+   "title": "Slanted Magazine #22, #24 and #25 eBooks",
+   "link": "https://www.slanted.de/slanted-magazine-22-24-and-25-ebooks/",
+   "date": "2026-12-17",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Biblo turns an open book into the door to Denmark's digital libraries",
-   "link": "https://mindsparklemag.com/designs/biblo-turns-an-open-book-into-the-door-to-denmarks-digital-libraries",
-   "date": "2026-12-16",
-   "image": "https://mindsparklemag.com/storage/media/34078/biblo-library-app-icons-visual-identity-e-types-mindsparkle-mag-1.jpg"
+   "title": "Pictograms assembled from machine parts speak for OBLIGE SUPPLY",
+   "link": "https://mindsparklemag.com/designs/pictograms-assembled-from-machine-parts-speak-for-oblige-supply",
+   "date": "2026-12-17",
+   "image": "https://mindsparklemag.com/storage/media/34086/oblige-supply-pictogram-signage-hard-hat-brand-identity-local-remote-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -474,10 +564,10 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "Auge’s new identity for smash burger chain Burgez is brash, bro-ish, and blingy – that’s why it’s brilliant",
-   "link": "https://bpando.org/2026/12/08/auge-smash-burger-burgez-brand-identity/",
-   "date": "2026-12-08",
-   "image": "https://bpando.org/wp-content/uploads/burgez-auge-branding-identity-design-bpo-review-art-direction-photography.jpeg"
+   "title": "DXD Studio’s MAOWOO cat food packaging turns a brand name into a cat face, because cats rule",
+   "link": "https://bpando.org/2026/12/09/welcome-to-the-meowtrix-maowoo-cat-food-packaging/",
+   "date": "2026-12-09",
+   "image": "https://bpando.org/wp-content/uploads/maowoo-cat-food-packaging-dxd-studio-bpo-review-cat-box.jpg"
   },
   {
    "source": "Creative Boom",
@@ -492,10 +582,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Best of the Week: Pentagram, Klim Type Foundry, and AREA 17",
-   "link": "https://abduzeedo.com/best-week-pentagram-klim-type-foundry-and-area-17/",
-   "date": "2026-12-20",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_best-of-week-2026-W51.jpg"
+   "title": "Book Design: Point of Reference Studio’s A Sign Is...",
+   "link": "https://abduzeedo.com/book-design-point-reference-studios-sign/",
+   "date": "2026-12-22",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_jeffrey-ludlow-writing-sign-book-that-sp_v2.jpg"
   },
   {
    "source": "IDEA Magazine",
