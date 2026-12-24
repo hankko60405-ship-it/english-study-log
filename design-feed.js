@@ -1,6 +1,6 @@
 // 由 update_design.py 產生，請勿手動編輯
 window.DESIGN_FEED = {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
   {
    "source": "IDEA Magazine",
@@ -69,19 +69,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Slanted Winter Break 2026 / 2027 + Warehouse Sale",
-   "link": "https://www.slanted.de/slanted-winter-break-2026-2027-warehouse-sale/",
-   "date": "2026-12-22",
-   "image": "https://s.w.org/images/core/emoji/15.0.3/72x72/1f609.png"
+   "title": "Guapísima",
+   "link": "https://www.slanted.de/guapisima/",
+   "date": "2026-12-23",
+   "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "A connect-the-dots calendar reveals a lucky charm every month",
-   "link": "https://mindsparklemag.com/designs/a-connect-the-dots-calendar-reveals-a-lucky-charm-every-month",
-   "date": "2026-12-22",
-   "image": "https://mindsparklemag.com/storage/media/34136/calendario-ltda-2027-connect-the-dots-calendar-polar-cover-mindsparkle-mag-1.jpg"
+   "title": "Tree.Arecibo.Studio",
+   "link": "https://mindsparklemag.com/website/treearecibostudio",
+   "date": "2026-12-23",
+   "image": "https://mindsparklemag.com/storage/media/34246/tree-arecibo-studio-typographic-christmas-tree-generator-website-design-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -96,10 +96,10 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "Gorgeously gloopy type and a charming little “goat sucker”: Saint-Urbain’s beautiful, mildly unhinged identity for Casa Macha",
-   "link": "https://bpando.org/2026/12/22/saint-urbain-casa-macha-salsa/",
-   "date": "2026-12-22",
-   "image": "https://bpando.org/wp-content/uploads/casa-macha-saint-urbain-brand-identity-design-bpo-review-wordmark-logo-1024x576.avif"
+   "title": "Oveja & Remi’s Piropo hot sauce packaging makes the first move with a pair of fanged lips",
+   "link": "https://bpando.org/2026/12/23/fire-power-piropo-hot-sauce-packaging/",
+   "date": "2026-12-23",
+   "image": "https://bpando.org/wp-content/uploads/piropo-hot-sauce-packaging-oveja-remi-bpo-review-fanged-lips-jar.jpg"
   },
   {
    "source": "Creative Boom",
@@ -114,10 +114,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "DNCO’s 70th Anniversary Graphic Design for Kettle’s Yard",
-   "link": "https://abduzeedo.com/dncos-70th-anniversary-graphic-design-kettles-yard/",
-   "date": "2026-12-22",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_dnco-s-warm-70th-anniversary-identity-kettle-creative-boom.jpg"
+   "title": "Typography: Production Type Revives 1950 Serif Vendôme Nouveau",
+   "link": "https://abduzeedo.com/typography-production-type-revives-1950-serif-vendome-nouveau/",
+   "date": "2026-12-23",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_production-type-s-vendme-nouveau-revives-1950-brand-identity.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -186,19 +186,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "BOUNCE 2027",
-   "link": "https://www.slanted.de/bounce-2027-design-conference-dublin/",
-   "date": "2026-12-21",
-   "image": ""
+   "title": "Slanted Winter Break 2026 / 2027 + Warehouse Sale",
+   "link": "https://www.slanted.de/slanted-winter-break-2026-2027-warehouse-sale/",
+   "date": "2026-12-22",
+   "image": "https://s.w.org/images/core/emoji/15.0.3/72x72/1f609.png"
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Greenlock",
-   "link": "https://mindsparklemag.com/website/greenlock",
-   "date": "2026-12-22",
-   "image": "https://mindsparklemag.com/storage/media/34160/greenlock-wealth-oversight-website-home-page-obel-mindsparkle-mag-1.jpg"
+   "title": "Layers of living: the shifting identity behind home brand Omodo",
+   "link": "https://mindsparklemag.com/designs/layers-of-living-the-shifting-identity-behind-home-brand-omodo",
+   "date": "2026-12-23",
+   "image": "https://mindsparklemag.com/storage/media/34184/omodo-home-design-brand-gradient-packaging-cover-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -213,10 +213,10 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "Blackletter, burgers and British eccentricity: Interstate gives Byron a new lease of life",
-   "link": "https://bpando.org/2026/12/17/byron-burgers-britishness-interstate/",
-   "date": "2026-12-17",
-   "image": "https://bpando.org/wp-content/uploads/byron-interstate-brand-identity-design-bpo-review-logo-wordmark-black-1024x576.avif"
+   "title": "Gorgeously gloopy type and a charming little “goat sucker”: Saint-Urbain’s beautiful, mildly unhinged identity for Casa Macha",
+   "link": "https://bpando.org/2026/12/22/saint-urbain-casa-macha-salsa/",
+   "date": "2026-12-22",
+   "image": "https://bpando.org/wp-content/uploads/casa-macha-saint-urbain-brand-identity-design-bpo-review-wordmark-logo-1024x576.avif"
   },
   {
    "source": "Creative Boom",
@@ -231,10 +231,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Packaging: Luso Brand Identity by Bulletproof",
-   "link": "https://abduzeedo.com/packaging-luso-brand-identity-bulletproof/",
-   "date": "2026-12-22",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/luso-hero-1600.jpg"
+   "title": "Herd Wisconsin Brand Identity Turns Dots Into a Cast",
+   "link": "https://abduzeedo.com/herd-wisconsin-brand-identity-turns-dots-cast/",
+   "date": "2026-12-23",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/herd-hero-1600.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -303,8 +303,8 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Wassmer Reglet",
-   "link": "https://www.slanted.de/wassmer-reglet/",
+   "title": "BOUNCE 2027",
+   "link": "https://www.slanted.de/bounce-2027-design-conference-dublin/",
    "date": "2026-12-21",
    "image": ""
   },
@@ -312,10 +312,10 @@ window.DESIGN_FEED = {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Tessel's glass cells rest at -196 °C until a therapy needs them",
-   "link": "https://mindsparklemag.com/designs/tessels-glass-cells-rest-at-196-c-until-a-therapy-needs-them",
-   "date": "2026-12-21",
-   "image": "https://mindsparklemag.com/storage/media/34205/tessel-cell-banking-brand-identity-logo-and-app-mindsparkle-mag-1.jpg"
+   "title": "A connect-the-dots calendar reveals a lucky charm every month",
+   "link": "https://mindsparklemag.com/designs/a-connect-the-dots-calendar-reveals-a-lucky-charm-every-month",
+   "date": "2026-12-22",
+   "image": "https://mindsparklemag.com/storage/media/34136/calendario-ltda-2027-connect-the-dots-calendar-polar-cover-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -330,10 +330,10 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "Bold Scandinavia’s sharp, smart, and site-specific new identity for Stockholm art gallery Bonniers Konsthall",
-   "link": "https://bpando.org/2026/12/16/bold-scandinavia-art-gallery-bonniers-konsthall/",
-   "date": "2026-12-16",
-   "image": "https://bpando.org/wp-content/uploads/bold-scandinavia-bonniers-konsthall-brand-identity-design-bpo-review-wordmark-orange-1024x576.avif"
+   "title": "Blackletter, burgers and British eccentricity: Interstate gives Byron a new lease of life",
+   "link": "https://bpando.org/2026/12/17/byron-burgers-britishness-interstate/",
+   "date": "2026-12-17",
+   "image": "https://bpando.org/wp-content/uploads/byron-interstate-brand-identity-design-bpo-review-logo-wordmark-black-1024x576.avif"
   },
   {
    "source": "Creative Boom",
@@ -348,10 +348,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Julie Richoz: Minimalist Portfolio Web Design",
-   "link": "https://abduzeedo.com/julie-richoz-minimalist-portfolio-web-design/",
-   "date": "2026-12-22",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_julie-richoz-minimal-gallery-minimal-gal_v2.jpg"
+   "title": "Editorial New: Interactive Type Web Design by Locomotive",
+   "link": "https://abduzeedo.com/editorial-new-interactive-type-web-design-locomotive/",
+   "date": "2026-12-23",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_editorial-new-locomotive.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -420,19 +420,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "PARAMETER A",
-   "link": "https://www.slanted.de/parameter-a-2/",
-   "date": "2026-12-18",
+   "title": "Wassmer Reglet",
+   "link": "https://www.slanted.de/wassmer-reglet/",
+   "date": "2026-12-21",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "A keyhole formed between two R's unlocks Rudin's heirloom jewellery",
-   "link": "https://mindsparklemag.com/designs/a-keyhole-formed-between-two-rs-unlocks-rudins-heirloom-jewellery",
-   "date": "2026-12-21",
-   "image": "https://mindsparklemag.com/storage/media/34119/rudin-fine-jewellery-red-brand-identity-monogram-mindsparkle-mag-1.jpg"
+   "title": "Greenlock",
+   "link": "https://mindsparklemag.com/website/greenlock",
+   "date": "2026-12-22",
+   "image": "https://mindsparklemag.com/storage/media/34160/greenlock-wealth-oversight-website-home-page-obel-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -447,10 +447,10 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "Studio Bookmark’s identity for Death Valley Nails is a sumptuous exercise in all that’s esoteric and beautiful",
-   "link": "https://bpando.org/2026/12/10/studio-bookmark-death-valley-nails-brand-identity-design/",
-   "date": "2026-12-10",
-   "image": "https://bpando.org/wp-content/uploads/Studio-Bookmark-Death-Valley-nails-brand-identity-design-bpo-review-body-lotion.jpg"
+   "title": "Bold Scandinavia’s sharp, smart, and site-specific new identity for Stockholm art gallery Bonniers Konsthall",
+   "link": "https://bpando.org/2026/12/16/bold-scandinavia-art-gallery-bonniers-konsthall/",
+   "date": "2026-12-16",
+   "image": "https://bpando.org/wp-content/uploads/bold-scandinavia-bonniers-konsthall-brand-identity-design-bpo-review-wordmark-orange-1024x576.avif"
   },
   {
    "source": "Creative Boom",
@@ -465,10 +465,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Paper Palette: Sustainable Packaging Design by AROS Group",
-   "link": "https://abduzeedo.com/paper-palette-sustainable-packaging-design-aros-group/",
-   "date": "2026-12-22",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_can-you-design-makeup-palette-using-paper-dieline.jpg"
+   "title": "POV Budapest: Kinetic Brand Identity by CM.SUPPLY",
+   "link": "https://abduzeedo.com/pov-budapest-kinetic-brand-identity-cmsupply/",
+   "date": "2026-12-23",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_pov-budapest-back-third-edition-identity-made-brand-identity.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -537,19 +537,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Slanted Magazine #22, #24 and #25 eBooks",
-   "link": "https://www.slanted.de/slanted-magazine-22-24-and-25-ebooks/",
-   "date": "2026-12-17",
+   "title": "PARAMETER A",
+   "link": "https://www.slanted.de/parameter-a-2/",
+   "date": "2026-12-18",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Pictograms assembled from machine parts speak for OBLIGE SUPPLY",
-   "link": "https://mindsparklemag.com/designs/pictograms-assembled-from-machine-parts-speak-for-oblige-supply",
-   "date": "2026-12-17",
-   "image": "https://mindsparklemag.com/storage/media/34086/oblige-supply-pictogram-signage-hard-hat-brand-identity-local-remote-mindsparkle-mag-1.jpg"
+   "title": "Tessel's glass cells rest at -196 °C until a therapy needs them",
+   "link": "https://mindsparklemag.com/designs/tessels-glass-cells-rest-at-196-c-until-a-therapy-needs-them",
+   "date": "2026-12-21",
+   "image": "https://mindsparklemag.com/storage/media/34205/tessel-cell-banking-brand-identity-logo-and-app-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -564,10 +564,10 @@ window.DESIGN_FEED = {
    "source": "BP&O",
    "topic": "品牌識別評論",
    "region": "west",
-   "title": "DXD Studio’s MAOWOO cat food packaging turns a brand name into a cat face, because cats rule",
-   "link": "https://bpando.org/2026/12/09/welcome-to-the-meowtrix-maowoo-cat-food-packaging/",
-   "date": "2026-12-09",
-   "image": "https://bpando.org/wp-content/uploads/maowoo-cat-food-packaging-dxd-studio-bpo-review-cat-box.jpg"
+   "title": "Studio Bookmark’s identity for Death Valley Nails is a sumptuous exercise in all that’s esoteric and beautiful",
+   "link": "https://bpando.org/2026/12/10/studio-bookmark-death-valley-nails-brand-identity-design/",
+   "date": "2026-12-10",
+   "image": "https://bpando.org/wp-content/uploads/Studio-Bookmark-Death-Valley-nails-brand-identity-design-bpo-review-body-lotion.jpg"
   },
   {
    "source": "Creative Boom",
@@ -582,10 +582,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Book Design: Point of Reference Studio’s A Sign Is...",
-   "link": "https://abduzeedo.com/book-design-point-reference-studios-sign/",
+   "title": "DNCO’s 70th Anniversary Graphic Design for Kettle’s Yard",
+   "link": "https://abduzeedo.com/dncos-70th-anniversary-graphic-design-kettles-yard/",
    "date": "2026-12-22",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_jeffrey-ludlow-writing-sign-book-that-sp_v2.jpg"
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_dnco-s-warm-70th-anniversary-identity-kettle-creative-boom.jpg"
   },
   {
    "source": "IDEA Magazine",
