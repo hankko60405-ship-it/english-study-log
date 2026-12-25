@@ -1,6 +1,6 @@
 // 由 update_design.py 產生，請勿手動編輯
 window.DESIGN_FEED = {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
   {
    "source": "IDEA Magazine",
@@ -69,19 +69,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Guapísima",
-   "link": "https://www.slanted.de/guapisima/",
-   "date": "2026-12-23",
+   "title": "CoFo Cinema1909",
+   "link": "https://www.slanted.de/cofo-cinema1909/",
+   "date": "2026-12-24",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Tree.Arecibo.Studio",
-   "link": "https://mindsparklemag.com/website/treearecibostudio",
-   "date": "2026-12-23",
-   "image": "https://mindsparklemag.com/storage/media/34246/tree-arecibo-studio-typographic-christmas-tree-generator-website-design-mindsparkle-mag-1.jpg"
+   "title": "A single line runs through Canva's Cut Through report",
+   "link": "https://mindsparklemag.com/designs/a-single-line-runs-through-canvas-cut-through-report",
+   "date": "2026-12-24",
+   "image": "https://mindsparklemag.com/storage/media/34187/canva-cut-through-report-covers-editorial-brand-identity-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -114,10 +114,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Typography: Production Type Revives 1950 Serif Vendôme Nouveau",
-   "link": "https://abduzeedo.com/typography-production-type-revives-1950-serif-vendome-nouveau/",
-   "date": "2026-12-23",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_production-type-s-vendme-nouveau-revives-1950-brand-identity.jpg"
+   "title": "Graphic Design: U.I.WD. Adapts the Analogue Technical Sheet",
+   "link": "https://abduzeedo.com/graphic-design-uiwd-adapts-analogue-technical-sheet/",
+   "date": "2026-12-25",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_why-u-i-wd-based-archive-s-brand-identity.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -186,19 +186,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Slanted Winter Break 2026 / 2027 + Warehouse Sale",
-   "link": "https://www.slanted.de/slanted-winter-break-2026-2027-warehouse-sale/",
-   "date": "2026-12-22",
-   "image": "https://s.w.org/images/core/emoji/15.0.3/72x72/1f609.png"
+   "title": "Guapísima",
+   "link": "https://www.slanted.de/guapisima/",
+   "date": "2026-12-23",
+   "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Layers of living: the shifting identity behind home brand Omodo",
-   "link": "https://mindsparklemag.com/designs/layers-of-living-the-shifting-identity-behind-home-brand-omodo",
-   "date": "2026-12-23",
-   "image": "https://mindsparklemag.com/storage/media/34184/omodo-home-design-brand-gradient-packaging-cover-mindsparkle-mag-1.jpg"
+   "title": "Meysam Motazedi",
+   "link": "https://mindsparklemag.com/website/meysam-motazedi",
+   "date": "2026-12-24",
+   "image": "https://mindsparklemag.com/storage/media/34258/meysam-motazedi-filmmaker-photographer-portfolio-website-design-hero-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -231,10 +231,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Herd Wisconsin Brand Identity Turns Dots Into a Cast",
-   "link": "https://abduzeedo.com/herd-wisconsin-brand-identity-turns-dots-cast/",
-   "date": "2026-12-23",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/herd-hero-1600.jpg"
+   "title": "Nike Digital Design System: Scalable UI/UX Craft by Instrument",
+   "link": "https://abduzeedo.com/nike-digital-design-system-scalable-uiux-craft-instrument/",
+   "date": "2026-12-24",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_nike-digital-design-system-www-instrument-com.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -303,19 +303,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "BOUNCE 2027",
-   "link": "https://www.slanted.de/bounce-2027-design-conference-dublin/",
-   "date": "2026-12-21",
-   "image": ""
+   "title": "Slanted Winter Break 2026 / 2027 + Warehouse Sale",
+   "link": "https://www.slanted.de/slanted-winter-break-2026-2027-warehouse-sale/",
+   "date": "2026-12-22",
+   "image": "https://s.w.org/images/core/emoji/15.0.3/72x72/1f609.png"
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "A connect-the-dots calendar reveals a lucky charm every month",
-   "link": "https://mindsparklemag.com/designs/a-connect-the-dots-calendar-reveals-a-lucky-charm-every-month",
-   "date": "2026-12-22",
-   "image": "https://mindsparklemag.com/storage/media/34136/calendario-ltda-2027-connect-the-dots-calendar-polar-cover-mindsparkle-mag-1.jpg"
+   "title": "Tree.Arecibo.Studio",
+   "link": "https://mindsparklemag.com/website/treearecibostudio",
+   "date": "2026-12-23",
+   "image": "https://mindsparklemag.com/storage/media/34246/tree-arecibo-studio-typographic-christmas-tree-generator-website-design-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -348,10 +348,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Editorial New: Interactive Type Web Design by Locomotive",
-   "link": "https://abduzeedo.com/editorial-new-interactive-type-web-design-locomotive/",
-   "date": "2026-12-23",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_editorial-new-locomotive.jpg"
+   "title": "Impossible Toronto Editorial Design by Blok Design",
+   "link": "https://abduzeedo.com/impossible-toronto-editorial-design-blok-design/",
+   "date": "2026-12-24",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_impossible-toronto-on-the-courtyard-blok-design.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -420,8 +420,8 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Wassmer Reglet",
-   "link": "https://www.slanted.de/wassmer-reglet/",
+   "title": "BOUNCE 2027",
+   "link": "https://www.slanted.de/bounce-2027-design-conference-dublin/",
    "date": "2026-12-21",
    "image": ""
   },
@@ -429,10 +429,10 @@ window.DESIGN_FEED = {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Greenlock",
-   "link": "https://mindsparklemag.com/website/greenlock",
-   "date": "2026-12-22",
-   "image": "https://mindsparklemag.com/storage/media/34160/greenlock-wealth-oversight-website-home-page-obel-mindsparkle-mag-1.jpg"
+   "title": "Layers of living: the shifting identity behind home brand Omodo",
+   "link": "https://mindsparklemag.com/designs/layers-of-living-the-shifting-identity-behind-home-brand-omodo",
+   "date": "2026-12-23",
+   "image": "https://mindsparklemag.com/storage/media/34184/omodo-home-design-brand-gradient-packaging-cover-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -465,10 +465,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "POV Budapest: Kinetic Brand Identity by CM.SUPPLY",
-   "link": "https://abduzeedo.com/pov-budapest-kinetic-brand-identity-cmsupply/",
-   "date": "2026-12-23",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_pov-budapest-back-third-edition-identity-made-brand-identity.jpg"
+   "title": "Nordiska Museet Brand Identity by Bold Scandinavia",
+   "link": "https://abduzeedo.com/nordiska-museet-brand-identity-bold-scandinavia/",
+   "date": "2026-12-24",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_nordiska-museet-bold-scandinavia.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -537,19 +537,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "PARAMETER A",
-   "link": "https://www.slanted.de/parameter-a-2/",
-   "date": "2026-12-18",
+   "title": "Wassmer Reglet",
+   "link": "https://www.slanted.de/wassmer-reglet/",
+   "date": "2026-12-21",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Tessel's glass cells rest at -196 °C until a therapy needs them",
-   "link": "https://mindsparklemag.com/designs/tessels-glass-cells-rest-at-196-c-until-a-therapy-needs-them",
-   "date": "2026-12-21",
-   "image": "https://mindsparklemag.com/storage/media/34205/tessel-cell-banking-brand-identity-logo-and-app-mindsparkle-mag-1.jpg"
+   "title": "A connect-the-dots calendar reveals a lucky charm every month",
+   "link": "https://mindsparklemag.com/designs/a-connect-the-dots-calendar-reveals-a-lucky-charm-every-month",
+   "date": "2026-12-22",
+   "image": "https://mindsparklemag.com/storage/media/34136/calendario-ltda-2027-connect-the-dots-calendar-polar-cover-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -582,10 +582,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "DNCO’s 70th Anniversary Graphic Design for Kettle’s Yard",
-   "link": "https://abduzeedo.com/dncos-70th-anniversary-graphic-design-kettles-yard/",
-   "date": "2026-12-22",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_dnco-s-warm-70th-anniversary-identity-kettle-creative-boom.jpg"
+   "title": "Jurabein: Illustrated Packaging Design by Studio Pistache",
+   "link": "https://abduzeedo.com/jurabein-illustrated-packaging-design-studio-pistache/",
+   "date": "2026-12-24",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_jurabein-packaging-world.jpg"
   },
   {
    "source": "IDEA Magazine",
