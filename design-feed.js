@@ -1,6 +1,6 @@
 // 由 update_design.py 產生，請勿手動編輯
 window.DESIGN_FEED = {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "items": [
   {
    "source": "IDEA Magazine",
@@ -69,19 +69,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "CoFo Cinema1909",
-   "link": "https://www.slanted.de/cofo-cinema1909/",
-   "date": "2026-12-24",
+   "title": "Martin Waldbauer",
+   "link": "https://www.slanted.de/martin-waldbauer/",
+   "date": "2026-12-25",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "A single line runs through Canva's Cut Through report",
-   "link": "https://mindsparklemag.com/designs/a-single-line-runs-through-canvas-cut-through-report",
-   "date": "2026-12-24",
-   "image": "https://mindsparklemag.com/storage/media/34187/canva-cut-through-report-covers-editorial-brand-identity-mindsparkle-mag-1.jpg"
+   "title": "Top 10: Beauty Brand Identities",
+   "link": "https://mindsparklemag.com/designs/top-10-beauty-brand-identities",
+   "date": "2026-12-25",
+   "image": "https://mindsparklemag.com/storage/media/34315/top-10-beauty-brand-identities-cover-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -114,10 +114,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Graphic Design: U.I.WD. Adapts the Analogue Technical Sheet",
-   "link": "https://abduzeedo.com/graphic-design-uiwd-adapts-analogue-technical-sheet/",
+   "title": "Terrane Bench: Sculpted Bronze Industrial Design by Brodie Neill",
+   "link": "https://abduzeedo.com/terrane-bench-sculpted-bronze-industrial-design-brodie-neill/",
    "date": "2026-12-25",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_why-u-i-wd-based-archive-s-brand-identity.jpg"
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_brodie-neill-s-beautiful-terrane-bench-core77.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -186,19 +186,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Guapísima",
-   "link": "https://www.slanted.de/guapisima/",
-   "date": "2026-12-23",
+   "title": "CoFo Cinema1909",
+   "link": "https://www.slanted.de/cofo-cinema1909/",
+   "date": "2026-12-24",
    "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Meysam Motazedi",
-   "link": "https://mindsparklemag.com/website/meysam-motazedi",
+   "title": "A single line runs through Canva's Cut Through report",
+   "link": "https://mindsparklemag.com/designs/a-single-line-runs-through-canvas-cut-through-report",
    "date": "2026-12-24",
-   "image": "https://mindsparklemag.com/storage/media/34258/meysam-motazedi-filmmaker-photographer-portfolio-website-design-hero-mindsparkle-mag-1.jpg"
+   "image": "https://mindsparklemag.com/storage/media/34187/canva-cut-through-report-covers-editorial-brand-identity-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -231,10 +231,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Nike Digital Design System: Scalable UI/UX Craft by Instrument",
-   "link": "https://abduzeedo.com/nike-digital-design-system-scalable-uiux-craft-instrument/",
-   "date": "2026-12-24",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_nike-digital-design-system-www-instrument-com.jpg"
+   "title": "Daechung Park Brand Identity by studio fnt in Seoul",
+   "link": "https://abduzeedo.com/daechung-park-brand-identity-studio-fnt-seoul/",
+   "date": "2026-12-25",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_daechung-park-studio-fnt.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -303,19 +303,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Slanted Winter Break 2026 / 2027 + Warehouse Sale",
-   "link": "https://www.slanted.de/slanted-winter-break-2026-2027-warehouse-sale/",
-   "date": "2026-12-22",
-   "image": "https://s.w.org/images/core/emoji/15.0.3/72x72/1f609.png"
+   "title": "Guapísima",
+   "link": "https://www.slanted.de/guapisima/",
+   "date": "2026-12-23",
+   "image": ""
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Tree.Arecibo.Studio",
-   "link": "https://mindsparklemag.com/website/treearecibostudio",
-   "date": "2026-12-23",
-   "image": "https://mindsparklemag.com/storage/media/34246/tree-arecibo-studio-typographic-christmas-tree-generator-website-design-mindsparkle-mag-1.jpg"
+   "title": "Meysam Motazedi",
+   "link": "https://mindsparklemag.com/website/meysam-motazedi",
+   "date": "2026-12-24",
+   "image": "https://mindsparklemag.com/storage/media/34258/meysam-motazedi-filmmaker-photographer-portfolio-website-design-hero-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -348,10 +348,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Impossible Toronto Editorial Design by Blok Design",
-   "link": "https://abduzeedo.com/impossible-toronto-editorial-design-blok-design/",
-   "date": "2026-12-24",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_impossible-toronto-on-the-courtyard-blok-design.jpg"
+   "title": "Work & Co Book Design by Order Marks Twelve Years",
+   "link": "https://abduzeedo.com/work-co-book-design-order-marks-twelve-years/",
+   "date": "2026-12-25",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_work-and-co-book-order.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -420,19 +420,19 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "BOUNCE 2027",
-   "link": "https://www.slanted.de/bounce-2027-design-conference-dublin/",
-   "date": "2026-12-21",
-   "image": ""
+   "title": "Slanted Winter Break 2026 / 2027 + Warehouse Sale",
+   "link": "https://www.slanted.de/slanted-winter-break-2026-2027-warehouse-sale/",
+   "date": "2026-12-22",
+   "image": "https://s.w.org/images/core/emoji/15.0.3/72x72/1f609.png"
   },
   {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "Layers of living: the shifting identity behind home brand Omodo",
-   "link": "https://mindsparklemag.com/designs/layers-of-living-the-shifting-identity-behind-home-brand-omodo",
+   "title": "Tree.Arecibo.Studio",
+   "link": "https://mindsparklemag.com/website/treearecibostudio",
    "date": "2026-12-23",
-   "image": "https://mindsparklemag.com/storage/media/34184/omodo-home-design-brand-gradient-packaging-cover-mindsparkle-mag-1.jpg"
+   "image": "https://mindsparklemag.com/storage/media/34246/tree-arecibo-studio-typographic-christmas-tree-generator-website-design-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -465,10 +465,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Nordiska Museet Brand Identity by Bold Scandinavia",
-   "link": "https://abduzeedo.com/nordiska-museet-brand-identity-bold-scandinavia/",
-   "date": "2026-12-24",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_nordiska-museet-bold-scandinavia.jpg"
+   "title": "Burgez: Gold-Foil Brand Identity by Auge Design",
+   "link": "https://abduzeedo.com/burgez-gold-foil-brand-identity-auge-design/",
+   "date": "2026-12-25",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_burgez-smash-burger-branding-packaging-auge.jpg"
   },
   {
    "source": "IDEA Magazine",
@@ -537,8 +537,8 @@ window.DESIGN_FEED = {
    "source": "Slanted",
    "topic": "字體與編排",
    "region": "west",
-   "title": "Wassmer Reglet",
-   "link": "https://www.slanted.de/wassmer-reglet/",
+   "title": "BOUNCE 2027",
+   "link": "https://www.slanted.de/bounce-2027-design-conference-dublin/",
    "date": "2026-12-21",
    "image": ""
   },
@@ -546,10 +546,10 @@ window.DESIGN_FEED = {
    "source": "Mindsparkle Mag",
    "topic": "品牌與平面",
    "region": "west",
-   "title": "A connect-the-dots calendar reveals a lucky charm every month",
-   "link": "https://mindsparklemag.com/designs/a-connect-the-dots-calendar-reveals-a-lucky-charm-every-month",
-   "date": "2026-12-22",
-   "image": "https://mindsparklemag.com/storage/media/34136/calendario-ltda-2027-connect-the-dots-calendar-polar-cover-mindsparkle-mag-1.jpg"
+   "title": "Layers of living: the shifting identity behind home brand Omodo",
+   "link": "https://mindsparklemag.com/designs/layers-of-living-the-shifting-identity-behind-home-brand-omodo",
+   "date": "2026-12-23",
+   "image": "https://mindsparklemag.com/storage/media/34184/omodo-home-design-brand-gradient-packaging-cover-mindsparkle-mag-1.jpg"
   },
   {
    "source": "Typewolf",
@@ -582,10 +582,10 @@ window.DESIGN_FEED = {
    "source": "Abduzeedo",
    "topic": "平面與視覺靈感",
    "region": "west",
-   "title": "Jurabein: Illustrated Packaging Design by Studio Pistache",
-   "link": "https://abduzeedo.com/jurabein-illustrated-packaging-design-studio-pistache/",
-   "date": "2026-12-24",
-   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_jurabein-packaging-world.jpg"
+   "title": "Ojala: Hand-Painted Street-Food Brand Identity by Wedge",
+   "link": "https://abduzeedo.com/ojala-hand-painted-street-food-brand-identity-wedge/",
+   "date": "2026-12-25",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_illustration-type-wedge-s-ojala-packaging-was-it-s-nice-that.jpg"
   },
   {
    "source": "IDEA Magazine",
